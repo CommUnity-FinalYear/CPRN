@@ -58,6 +58,9 @@ async def authenticate_google_user(db: AsyncSession, token: str) -> tuple[User, 
     if not email:
         raise HTTPException(status_code=400, detail="Google authentication did not provide an email")
         
+    if not token_info.get("email_verified"):
+        raise HTTPException(status_code=400, detail="Google account email is not verified")
+        
     user = await get_user_by_email(db, email)
     
     if user:
