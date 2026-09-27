@@ -11,6 +11,7 @@ class ProblemBase(BaseModel):
     project_type: str
     timeline: Optional[str] = None
     image_url: Optional[str] = None
+    document_url: Optional[str] = None
 
 class ProblemCreate(ProblemBase):
     pass
@@ -23,6 +24,7 @@ class ProblemUpdate(BaseModel):
     project_type: Optional[str] = None
     timeline: Optional[str] = None
     image_url: Optional[str] = None
+    document_url: Optional[str] = None
 
 class ProblemStatsResponse(BaseModel):
     likes: int

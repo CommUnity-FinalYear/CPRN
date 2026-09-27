@@ -1,5 +1,5 @@
 from sqlalchemy.orm import Mapped, mapped_column, relationship
-from sqlalchemy import String, Integer, ForeignKey, Text, DateTime, Float
+from sqlalchemy import String, Integer, ForeignKey, Text, DateTime, Float, Table, Column
 from sqlalchemy.sql import func
 from .database import Base
 from datetime import datetime
@@ -18,11 +18,35 @@ class User(Base):
     
     auth_provider: Mapped[Optional[str]] = mapped_column(String(50), nullable=True, default="local")
     google_provider_id: Mapped[Optional[str]] = mapped_column(String(255), unique=True, nullable=True, index=True)
+    is_email_verified: Mapped[bool] = mapped_column(default=False)
     
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), onupdate=func.now())
 
     problems: Mapped[List["Problem"]] = relationship(back_populates="author")
+    
+    following: Mapped[List["User"]] = relationship(
+        "User",
+        secondary="follows",
+        primaryjoin="User.id==follows.c.follower_id",
+        secondaryjoin="User.id==follows.c.followed_id",
+        back_populates="followers"
+    )
+    followers: Mapped[List["User"]] = relationship(
+        "User",
+        secondary="follows",
+        primaryjoin="User.id==follows.c.followed_id",
+        secondaryjoin="User.id==follows.c.follower_id",
+        back_populates="following"
+    )
+    comments: Mapped[List["Comment"]] = relationship(back_populates="author")
+
+follows_table = Table(
+    "follows",
+    Base.metadata,
+    Column("follower_id", ForeignKey("users.id", ondelete="CASCADE"), primary_key=True),
+    Column("followed_id", ForeignKey("users.id", ondelete="CASCADE"), primary_key=True),
+)
 
 class Problem(Base):
     __tablename__ = "problems"
@@ -36,6 +60,7 @@ class Problem(Base):
     project_type: Mapped[str] = mapped_column(String(50)) # 'paid' or 'open_source'
     timeline: Mapped[Optional[str]] = mapped_column(String(100), nullable=True)
     image_url: Mapped[Optional[str]] = mapped_column(String(255), nullable=True)
+    document_url: Mapped[Optional[str]] = mapped_column(String(500), nullable=True)
     
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), onupdate=func.now())
@@ -84,4 +109,47 @@ class Message(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
     
     thread: Mapped["MessageThread"] = relationship(back_populates="messages")
+    sender: Mapped["User"] = relationship(foreign_keys=[sender_id])
+
+class Comment(Base):
+    __tablename__ = "comments"
+
+    id: Mapped[int] = mapped_column(primary_key=True, index=True)
+    problem_id: Mapped[int] = mapped_column(ForeignKey("problems.id", ondelete="CASCADE"))
+    author_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"))
+    content: Mapped[str] = mapped_column(Text)
+    
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), onupdate=func.now())
+
+    problem: Mapped["Problem"] = relationship()
+    author: Mapped["User"] = relationship(back_populates="comments")
+
+class DirectConversation(Base):
+    """A 1-to-1 chat between two users (user_a_id < user_b_id for uniqueness)."""
+    __tablename__ = "direct_conversations"
+
+    id: Mapped[int] = mapped_column(primary_key=True, index=True)
+    user_a_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"))
+    user_b_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"))
+    last_message_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), nullable=True)
+
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+    user_a: Mapped["User"] = relationship(foreign_keys=[user_a_id])
+    user_b: Mapped["User"] = relationship(foreign_keys=[user_b_id])
+    direct_messages: Mapped[List["DirectMessage"]] = relationship(back_populates="conversation", cascade="all, delete-orphan", order_by="DirectMessage.created_at")
+
+class DirectMessage(Base):
+    __tablename__ = "direct_messages"
+
+    id: Mapped[int] = mapped_column(primary_key=True, index=True)
+    conversation_id: Mapped[int] = mapped_column(ForeignKey("direct_conversations.id", ondelete="CASCADE"))
+    sender_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"))
+    content: Mapped[str] = mapped_column(Text)
+    is_read: Mapped[bool] = mapped_column(default=False)
+
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+    conversation: Mapped["DirectConversation"] = relationship(back_populates="direct_messages")
     sender: Mapped["User"] = relationship(foreign_keys=[sender_id])

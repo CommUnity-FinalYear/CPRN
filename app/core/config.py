@@ -22,6 +22,12 @@ class Settings(BaseSettings):
     GOOGLE_CLIENT_SECRET: Optional[str] = None
     GOOGLE_REDIRECT_URI: Optional[str] = None
 
+
+    # Email — Resend (https://resend.com)
+    RESEND_API_KEY: Optional[str] = None          # Get free API key at resend.com
+    EMAILS_FROM_NAME: str = "CommUnity"
+    EMAILS_FROM_EMAIL: str = "onboarding@resend.dev"  # Use your verified domain in prod
+
     # Storage
     STORAGE_TYPE: str = "local"
     UPLOAD_DIR: str = "uploads"

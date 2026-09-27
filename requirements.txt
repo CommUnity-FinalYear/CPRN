@@ -1,6 +1,6 @@
 fastapi>=0.110.0
 uvicorn>=0.27.1
-sqlalchemy>=2.0.27
+sqlalchemy[asyncio]>=2.0.27
 psycopg2-binary>=2.9.9
 asyncpg>=0.29.0
 alembic>=1.13.1
@@ -16,3 +16,4 @@ structlog>=24.1.0
 pytest>=8.1.1
 google-auth>=2.28.1
 requests>=2.31.0
+resend>=2.0.0

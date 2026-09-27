@@ -39,3 +39,4 @@ async def verify_google_token(token: str) -> dict:
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Invalid Google Authentication Token",
         )
+

@@ -11,7 +11,7 @@ import os
 
 from app import database
 from app.core.config import settings
-from app.api.routers import auth, problems, messages, uploads
+from app.api.routers import auth, problems, messages, uploads, users, dm, stats
 
 # Configure structlog
 structlog.configure(
@@ -61,6 +61,9 @@ app.include_router(auth.router, prefix=settings.API_V1_STR)
 app.include_router(problems.router, prefix=settings.API_V1_STR)
 app.include_router(messages.router, prefix=settings.API_V1_STR)
 app.include_router(uploads.router, prefix=settings.API_V1_STR)
+app.include_router(users.router, prefix=settings.API_V1_STR)
+app.include_router(dm.router, prefix=settings.API_V1_STR)
+app.include_router(stats.router, prefix=settings.API_V1_STR)
 
 
 @app.get("/")
