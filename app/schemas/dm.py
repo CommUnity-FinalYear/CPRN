@@ -1,11 +1,11 @@
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, Field
 from datetime import datetime
 from typing import List, Optional
-from app.schemas.user import UserResponse
+from app.schemas.user import PublicUserResponse
 
 
 class DirectMessageBase(BaseModel):
-    content: str
+    content: str = Field(min_length=1, max_length=5000)
 
 
 class DirectMessageCreate(DirectMessageBase):
@@ -18,7 +18,7 @@ class DirectMessageResponse(DirectMessageBase):
     sender_id: int
     is_read: bool
     created_at: datetime
-    sender: UserResponse
+    sender: PublicUserResponse
 
     model_config = ConfigDict(from_attributes=True)
 
@@ -29,8 +29,8 @@ class DirectConversationResponse(BaseModel):
     user_b_id: int
     last_message_at: Optional[datetime] = None
     created_at: datetime
-    user_a: UserResponse
-    user_b: UserResponse
+    user_a: PublicUserResponse
+    user_b: PublicUserResponse
     last_message: Optional[DirectMessageResponse] = None
     unread_count: int = 0
 

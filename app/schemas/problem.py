@@ -1,9 +1,52 @@
-from pydantic import BaseModel, ConfigDict
-from typing import Optional, List
+from pydantic import BaseModel, ConfigDict, Field
+from typing import Optional, Literal
 from datetime import datetime
-from .user import UserResponse
+from .user import PublicUserResponse
 
-class ProblemBase(BaseModel):
+# Categories offered by the UI (also enforced by the API on create/update).
+Category = Literal[
+    "healthcare", "education", "fintech", "b2b services",
+    "technology", "design", "science", "marketing", "lifestyle",
+]
+ProjectType = Literal["paid", "open_source"]
+
+
+class ProblemCreate(BaseModel):
+    """Strict input schema. `moderation_status` is intentionally NOT accepted from clients – it is set only by
+    the moderation service."""
+    title: str = Field(min_length=3, max_length=255)
+    description: str = Field(min_length=10, max_length=5000)
+    details: Optional[str] = Field(default=None, max_length=20000)
+    category: Category
+    project_type: ProjectType
+    timeline: Optional[str] = Field(default=None, max_length=100)
+    image_url: Optional[str] = Field(default=None, max_length=255)
+    document_url: Optional[str] = Field(default=None, max_length=500)
+
+
+class ProblemUpdate(BaseModel):
+    title: Optional[str] = Field(default=None, min_length=3, max_length=255)
+    description: Optional[str] = Field(default=None, min_length=10, max_length=5000)
+    details: Optional[str] = Field(default=None, max_length=20000)
+    category: Optional[Category] = None
+    project_type: Optional[ProjectType] = None
+    timeline: Optional[str] = Field(default=None, max_length=100)
+    image_url: Optional[str] = Field(default=None, max_length=255)
+    document_url: Optional[str] = Field(default=None, max_length=500)
+
+
+class ProblemStatsResponse(BaseModel):
+    likes: int
+    comments: int
+    views: int
+
+    model_config = ConfigDict(from_attributes=True)
+
+
+class ProblemResponse(BaseModel):
+    """Lenient output schema – must be able to serialise legacy rows (e.g. old seed data)."""
+    id: int
+    user_id: int
     title: str
     description: str
     details: Optional[str] = None
@@ -12,34 +55,12 @@ class ProblemBase(BaseModel):
     timeline: Optional[str] = None
     image_url: Optional[str] = None
     document_url: Optional[str] = None
-
-class ProblemCreate(ProblemBase):
-    pass
-
-class ProblemUpdate(BaseModel):
-    title: Optional[str] = None
-    description: Optional[str] = None
-    details: Optional[str] = None
-    category: Optional[str] = None
-    project_type: Optional[str] = None
-    timeline: Optional[str] = None
-    image_url: Optional[str] = None
-    document_url: Optional[str] = None
-
-class ProblemStatsResponse(BaseModel):
-    likes: int
-    comments: int
-    views: int
-    
-    model_config = ConfigDict(from_attributes=True)
-
-class ProblemResponse(ProblemBase):
-    id: int
-    user_id: int
     created_at: datetime
     updated_at: datetime
-    
-    author: UserResponse
+    moderation_status: str = "approved"
+    liked_by_me: bool = False
+
+    author: PublicUserResponse
     stats: Optional[ProblemStatsResponse] = None
 
     model_config = ConfigDict(from_attributes=True)

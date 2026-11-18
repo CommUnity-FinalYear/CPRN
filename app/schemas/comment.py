@@ -1,12 +1,15 @@
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, Field
 from datetime import datetime
-from app.schemas.user import UserResponse
+from app.schemas.user import PublicUserResponse
+
 
 class CommentBase(BaseModel):
-    content: str
+    content: str = Field(min_length=1, max_length=2000)
+
 
 class CommentCreate(CommentBase):
     pass
+
 
 class CommentResponse(CommentBase):
     id: int
@@ -14,6 +17,7 @@ class CommentResponse(CommentBase):
     author_id: int
     created_at: datetime
     updated_at: datetime
-    author: UserResponse
+    moderation_status: str = "approved"
+    author: PublicUserResponse
 
     model_config = ConfigDict(from_attributes=True)

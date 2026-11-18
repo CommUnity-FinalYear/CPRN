@@ -1,117 +1,86 @@
+"""Demo data for LOCAL DEVELOPMENT ONLY.
+
+    SEED_DEMO_PASSWORD='choose-a-password' python seed.py
+
+Safety (the previous version ran `TRUNCATE problems CASCADE` and used a fixed password):
+  * never deletes or truncates anything – it only INSERTS rows that do not exist yet (safe to re-run);
+  * refuses to run when ENVIRONMENT=production;
+  * needs SEED_DEMO_PASSWORD to be set explicitly (no built-in password);
+  * demo users are e-mail-verified, because there is no mailbox behind the example.com addresses.
+"""
 import asyncio
 import os
-from sqlalchemy.ext.asyncio import AsyncSession
-from app.database import AsyncSessionLocal
-from app.services import auth_service
-from app.models import Problem, User
-from app.schemas.user import UserCreate
+import sys
+
+from sqlalchemy.future import select
+
+from app.core.config import settings
+from app.core.security import get_password_hash
+from app.database import AsyncSessionLocal, engine
+from app.models import Problem, ProblemStats, User
 
 CATEGORIES = [
-    "healthcare",
-    "education",
-    "fintech",
-    "b2b services",
-    "technology",
-    "design",
-    "science",
-    "marketing",
-    "lifestyle"
+    "healthcare", "education", "fintech", "b2b services", "technology", "design", "science", "marketing", "lifestyle",
 ]
 
 USERS_DATA = [
-    {
-        "name": "Alice Wonderland",
-        "email": "alice@example.com",
-        "password": "password123",
-        "poster_type": "individual",
-        "avatar_url": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80",
-        "bio": "I am a passionate developer and designer.",
-    },
-    {
-        "name": "Bob Builder",
-        "email": "bob@example.com",
-        "password": "password123",
-        "poster_type": "individual",
-        "avatar_url": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?auto=format&fit=crop&w=150&q=80",
-        "bio": "Building the future one block at a time.",
-    },
-    {
-        "name": "Charlie Chaplin",
-        "email": "charlie@example.com",
-        "password": "password123",
-        "poster_type": "individual",
-        "avatar_url": "https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=150&q=80",
-        "bio": "Comedy and coding are my passions.",
-    },
+    {"name": "Alice Wonderland", "email": "alice@example.com", "role": "community", "poster_type": "individual"},
+    {"name": "Bob Builder", "email": "bob@example.com", "role": "student", "poster_type": "individual"},
+    {"name": "Charlie Chaplin", "email": "charlie@example.com", "role": "student", "poster_type": "individual"},
+    {"name": "Dana Expert", "email": "dana.expert@example.com", "role": "expert", "poster_type": "individual"},
+    {"name": "Admin Demo", "email": "admin.demo@example.com", "role": "admin", "poster_type": "individual"},
 ]
 
-async def seed():
+
+async def seed() -> None:
+    if settings.ENVIRONMENT == "production":
+        sys.exit("refusing to seed demo data when ENVIRONMENT=production")
+    password = os.environ.get("SEED_DEMO_PASSWORD", "")
+    if len(password) < 8:
+        sys.exit("set SEED_DEMO_PASSWORD (at least 8 characters) to seed demo accounts")
+
     async with AsyncSessionLocal() as db:
-        users = []
-        for u_data in USERS_DATA:
-            # Check if user exists
-            from sqlalchemy.future import select
-            result = await db.execute(select(User).where(User.email == u_data["email"]))
-            user = result.scalars().first()
+        users = {}
+        added_users = 0
+        for u in USERS_DATA:
+            user = (await db.execute(select(User).where(User.email == u["email"]))).scalars().first()
             if not user:
-                user_create = UserCreate(
-                    email=u_data["email"],
-                    password=u_data["password"],
-                    name=u_data["name"],
-                    poster_type=u_data["poster_type"]
+                user = User(
+                    name=u["name"], email=u["email"], password_hash=get_password_hash(password),
+                    poster_type=u["poster_type"], auth_provider="local", is_email_verified=True, role=u["role"],
                 )
-                user = await auth_service.create_user_direct(db, user_create)
-                user.avatar_url = u_data["avatar_url"]
-                user.bio = u_data["bio"]
-                await db.commit()
-            users.append(user)
+                db.add(user)
+                await db.flush()
+                added_users += 1
+            users[u["email"]] = user
 
-        # Optionally clear existing problems to avoid duplicates when re-seeding
-        from sqlalchemy import text
-        await db.execute(text("TRUNCATE problems CASCADE"))
-        
-        COVER_IMAGES = [
-            "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80", # Tech chip
-            "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80", # Coding
-            "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80", # Office desk
-            "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80", # Data visualization
-            "https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=800&q=80", # People collaborating
-            "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80", # Business team
-            "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80", # Meeting
-            "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80", # Consultation
-            "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80", # Analytics
-            "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80", # Students/Team
-            "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80", # Desk workspace
-            "https://images.unsplash.com/photo-1530893609608-31a920943958?auto=format&fit=crop&w=800&q=80", # Science/Tech
-        ]
-
-        # Create problems
-        problem_count = 0
-        for category_idx, category in enumerate(CATEGORIES):
-            for i in range(4):
-                user = users[i % len(users)]
-                title = f"Innovative {category.capitalize()} Project {i+1}"
-                description = f"This is an amazing project in the {category} space. We are looking for talented individuals to collaborate."
-                details = f"Detailed description for {title}. This project aims to revolutionize the way we think about {category}. It involves deep tech and high impact."
-                
-                # Cycle through the beautiful Unsplash images
-                image_url = COVER_IMAGES[problem_count % len(COVER_IMAGES)]
-                
+        owner = users["alice@example.com"]
+        added_problems = 0
+        for category in CATEGORIES:
+            for i in range(2):
+                title = f"Demo: {category.capitalize()} problem {i + 1}"
+                exists = (await db.execute(select(Problem.id).where(Problem.title == title, Problem.user_id == owner.id))).first()
+                if exists:
+                    continue
                 problem = Problem(
                     title=title,
-                    description=description,
-                    details=details,
+                    description=f"A demonstration problem in the {category} space, used to try out the feed and proposals.",
+                    details=f"Detailed text for {title}. Local development seed data - not real content.",
                     category=category,
-                    project_type="collaboration" if i % 2 == 0 else "freelance",
-                    timeline="3 months",
-                    image_url=image_url,
-                    user_id=user.id
+                    project_type="paid" if i % 2 == 0 else "open_source",
+                    timeline="3-months",
+                    user_id=owner.id,
+                    moderation_status="approved",
                 )
                 db.add(problem)
-                problem_count += 1
-        
+                await db.flush()
+                db.add(ProblemStats(problem_id=problem.id, likes=0, comments=0, views=0))
+                added_problems += 1
+
         await db.commit()
-        print(f"Seed complete. Added {len(users)} users and {problem_count} problems.")
+        print(f"Seed complete (nothing deleted). Added {added_users} users and {added_problems} problems.")
+    await engine.dispose()
+
 
 if __name__ == "__main__":
     asyncio.run(seed())

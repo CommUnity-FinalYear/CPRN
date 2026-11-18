@@ -1,68 +1,53 @@
+import hashlib
+from datetime import datetime, timedelta, timezone
+
+import structlog
+from fastapi import HTTPException, status
+from jose import jwt, JWTError
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.future import select
-from fastapi import HTTPException, status
+
+from app.core.config import settings
+from app.core.oauth import verify_google_token
+from app.core.security import create_access_token, get_password_hash, verify_password
 from app.models import User
 from app.schemas.user import UserCreate
-from app.core.security import get_password_hash, verify_password, create_access_token
-from app.core.oauth import verify_google_token
-import structlog
 
 logger = structlog.get_logger()
 
+# Used to make failed logins for unknown e-mails take as long as for known ones (no user enumeration by timing).
+_DUMMY_HASH = get_password_hash("dummy-password-for-timing-equalisation")
+
+
 async def get_user_by_email(db: AsyncSession, email: str) -> User | None:
-    result = await db.execute(select(User).where(User.email == email))
+    result = await db.execute(select(User).where(User.email == email.lower()))
     return result.scalars().first()
 
-def generate_pending_registration_token(name: str, email: str, password: str, poster_type: str, org_name: str = None) -> str:
-    """Encode registration data in a JWT. No DB write happens yet."""
-    hashed_password = get_password_hash(password)
-    expire = datetime.now(timezone.utc) + timedelta(hours=24)
-    to_encode = {
-        "exp": expire,
-        "sub": email,
-        "type": "pending_registration",
-        "name": name,
-        "password_hash": hashed_password,
-        "poster_type": poster_type,
-        "org_name": org_name,
-    }
-    return jwt.encode(to_encode, settings.SECRET_KEY, algorithm=settings.ALGORITHM)
 
-async def register_user(db: AsyncSession, user_in: UserCreate) -> str:
-    """Validate email is not taken, then return a signed pending-registration token."""
-    email = user_in.email.lower()
-    existing_user = await get_user_by_email(db, email)
-    if existing_user:
-        raise HTTPException(
-            status_code=status.HTTP_400_BAD_REQUEST,
-            detail="The user with this email already exists in the system.",
-        )
-    return generate_pending_registration_token(
-        name=user_in.name,
-        email=email,
-        password=user_in.password,
-        poster_type=user_in.poster_type,
-        org_name=user_in.org_name,
-    )
+# ───────────────────────────── registration & login ─────────────────────────────
 
 async def create_user_direct(db: AsyncSession, user_in: UserCreate) -> User:
-    """Create user immediately in DB without email verification flow."""
+    """Create a local account.
+
+    The account starts with `is_email_verified = False`: nobody has proven they own the address yet. A
+    verification link is e-mailed by the router. Until verified, the account is just a *claim* on that address –
+    see `authenticate_google_user` for why that matters.
+    """
     email = user_in.email.lower()
-    existing_user = await get_user_by_email(db, email)
-    if existing_user:
+    if await get_user_by_email(db, email):
         raise HTTPException(
             status_code=status.HTTP_400_BAD_REQUEST,
             detail="An account with this email already exists.",
         )
-    hashed_password = get_password_hash(user_in.password)
     user = User(
         name=user_in.name,
         email=email,
-        password_hash=hashed_password,
+        password_hash=get_password_hash(user_in.password),
         poster_type=user_in.poster_type,
         org_name=user_in.org_name,
         auth_provider="local",
-        is_email_verified=True,
+        is_email_verified=False,
+        role=user_in.role,   # schema restricts this to community | student
     )
     db.add(user)
     await db.commit()
@@ -71,144 +56,120 @@ async def create_user_direct(db: AsyncSession, user_in: UserCreate) -> User:
 
 
 async def authenticate_user(db: AsyncSession, email: str, password: str) -> User | None:
-    user = await get_user_by_email(db, email.lower())
-    if not user:
-        return None
-    if user.auth_provider != "local" and not user.password_hash:
-        # User created via OAuth, cannot login via password unless they set one
+    user = await get_user_by_email(db, email)
+    if not user or not user.password_hash:
+        verify_password(password, _DUMMY_HASH)  # equalise timing
         return None
     if not verify_password(password, user.password_hash):
         return None
     return user
 
+
 async def authenticate_google_user(db: AsyncSession, token: str) -> tuple[User, str]:
     token_info = await verify_google_token(token)
-    email = token_info.get("email").lower()
-    name = token_info.get("name")
-    
-    if not name and email:
-        name = email.split('@')[0]
-        
-    avatar_url = token_info.get("picture")
-    google_provider_id = token_info.get("sub")
-    
+    email = (token_info.get("email") or "").lower()
     if not email:
         raise HTTPException(status_code=400, detail="Google authentication did not provide an email")
-        
     if not token_info.get("email_verified"):
         raise HTTPException(status_code=400, detail="Google account email is not verified")
-        
+
+    name = token_info.get("name") or email.split("@")[0]
+    avatar_url = token_info.get("picture")
+    google_provider_id = token_info.get("sub")
+
     user = await get_user_by_email(db, email)
-    
+
     if user:
-        # Link account if not already linked
+        if user.google_provider_id and user.google_provider_id != google_provider_id:
+            raise HTTPException(status_code=409, detail="A different Google account is already linked to this email")
         if not user.google_provider_id:
+            if user.password_hash and not user.is_email_verified:
+                # ACCOUNT PRE-HIJACKING DEFENCE.
+                # This local account was created with a password but its e-mail was never verified, so whoever
+                # set that password may not own the address. Google has just proven that the person signing in
+                # does. Keep the account (and its data) but discard the unproven password so that nobody who
+                # pre-registered the address can still log in.
+                logger.warning("unverified_local_password_discarded_on_google_link", user_id=user.id)
+                user.password_hash = None
             user.google_provider_id = google_provider_id
-            if user.auth_provider == "local":
-                user.auth_provider = "local_and_google"
-            await db.commit()
-            await db.refresh(user)
+            user.auth_provider = "local_and_google" if user.password_hash else "google"
+        user.is_email_verified = True   # Google verified this address
+        await db.commit()
+        await db.refresh(user)
     else:
-        # Create new user based on Google info
         user = User(
             name=name,
             email=email,
-            password_hash=None, # No password for Google users by default
-            poster_type="individual", # Default, can be changed by user later
+            password_hash=None,
+            poster_type="individual",
             avatar_url=avatar_url,
             auth_provider="google",
-            google_provider_id=google_provider_id
+            google_provider_id=google_provider_id,
+            is_email_verified=True,
+            role="community",
         )
         db.add(user)
         await db.commit()
         await db.refresh(user)
-        
-    access_token = create_access_token(subject=str(user.id))
-    return user, access_token
+
+    return user, create_access_token(subject=str(user.id))
 
 
-from jose import jwt, JWTError
-from datetime import datetime, timedelta, timezone
-from app.core.config import settings
+# ───────────────────────────── e-mail verification ─────────────────────────────
 
 def generate_email_verification_token(email: str) -> str:
     expire = datetime.now(timezone.utc) + timedelta(hours=24)
-    to_encode = {"exp": expire, "sub": email, "type": "email_verification"}
+    to_encode = {"exp": expire, "sub": email.lower(), "type": "email_verification"}
     return jwt.encode(to_encode, settings.SECRET_KEY, algorithm=settings.ALGORITHM)
+
 
 async def verify_email(db: AsyncSession, token: str) -> User | None:
-    """Handle two cases:
-    1. pending_registration token → create the user, mark verified, return user.
-    2. email_verification token (legacy re-send) → find existing user, mark verified.
-    """
+    """Mark the address as verified. Only `email_verification` tokens are accepted."""
     try:
         payload = jwt.decode(token, settings.SECRET_KEY, algorithms=[settings.ALGORITHM])
-        token_type = payload.get("type")
-        email: str = payload.get("sub")
-        if not email:
-            return None
     except JWTError:
         return None
-
-    if token_type == "pending_registration":
-        # Check if user was already created (double-click guard)
-        existing = await get_user_by_email(db, email)
-        if existing:
-            if not existing.is_email_verified:
-                existing.is_email_verified = True
-                await db.commit()
-                await db.refresh(existing)
-            return existing
-
-        # Create user now — only on verified click
-        user = User(
-            name=payload.get("name"),
-            email=email,
-            password_hash=payload.get("password_hash"),
-            poster_type=payload.get("poster_type", "individual"),
-            org_name=payload.get("org_name"),
-            auth_provider="local",
-            is_email_verified=True,
-        )
-        db.add(user)
-        await db.commit()
-        await db.refresh(user)
-        return user
-
-    elif token_type == "email_verification":
-        user = await get_user_by_email(db, email)
-        if not user:
-            return None
+    if payload.get("type") != "email_verification" or not payload.get("sub"):
+        return None
+    user = await get_user_by_email(db, payload["sub"])
+    if not user:
+        return None
+    if not user.is_email_verified:
         user.is_email_verified = True
         await db.commit()
-        return user
+        await db.refresh(user)
+    return user
 
-    return None
 
-def generate_password_reset_token(email: str) -> str:
+# ───────────────────────────── password reset ─────────────────────────────
+
+def _pw_fingerprint(user: User) -> str:
+    """Short fingerprint of the current password hash. Embedded in reset tokens so a token stops working as soon
+    as the password changes (i.e. reset links are single-use)."""
+    return hashlib.sha256((user.password_hash or "").encode()).hexdigest()[:16]
+
+
+def generate_password_reset_token(user: User) -> str:
     expire = datetime.now(timezone.utc) + timedelta(hours=1)
-    to_encode = {"exp": expire, "sub": email, "type": "password_reset"}
+    to_encode = {"exp": expire, "sub": user.email, "type": "password_reset", "ph": _pw_fingerprint(user)}
     return jwt.encode(to_encode, settings.SECRET_KEY, algorithm=settings.ALGORITHM)
+
 
 async def reset_password(db: AsyncSession, token: str, new_password: str) -> bool:
     try:
         payload = jwt.decode(token, settings.SECRET_KEY, algorithms=[settings.ALGORITHM])
-        if payload.get("type") != "password_reset":
-            return False
-        email: str = payload.get("sub")
-        if email is None:
-            return False
     except JWTError:
         return False
-        
-    user = await get_user_by_email(db, email)
-    if not user:
+    if payload.get("type") != "password_reset" or not payload.get("sub"):
         return False
-        
-    # Check if they logged in with Google/OAuth and do not have a password
-    if user.auth_provider != "local" and not user.password_hash:
-        user.auth_provider = f"local_and_{user.auth_provider}"
-        
+
+    user = await get_user_by_email(db, payload["sub"])
+    if not user or payload.get("ph") != _pw_fingerprint(user):
+        return False   # unknown user, or the token was already used / password changed since it was issued
+
+    if user.google_provider_id and not user.password_hash:
+        user.auth_provider = "local_and_google"
     user.password_hash = get_password_hash(new_password)
+    user.is_email_verified = True    # the reset link was delivered to the mailbox, so ownership is proven
     await db.commit()
     return True

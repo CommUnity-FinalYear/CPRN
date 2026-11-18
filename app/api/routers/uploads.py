@@ -1,31 +1,21 @@
-from fastapi import APIRouter, Depends, HTTPException, UploadFile, File, status
+from fastapi import APIRouter, Depends, UploadFile, File
 from app.schemas.upload import UploadResponse
 from app.services.storage_service import storage_service
-from app.dependencies.auth import get_current_active_user
+from app.dependencies.auth import get_verified_user
+from app.core.rate_limit import rate_limit
 from app.models import User
 
 router = APIRouter(prefix="/upload", tags=["Uploads"])
 
-ALLOWED_IMAGE_TYPES = ["image/jpeg", "image/png", "image/gif"]
-ALLOWED_DOC_TYPES = ["application/pdf", "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "application/vnd.openxmlformats-officedocument.presentationml.presentation"]
-MAX_FILE_SIZE = 10 * 1024 * 1024 # 10 MB
 
-@router.post("", response_model=UploadResponse)
+@router.post("", response_model=UploadResponse, dependencies=[Depends(rate_limit("upload", 40, 3600))])
 async def upload_file(
     file: UploadFile = File(...),
-    current_user: User = Depends(get_current_active_user)
+    current_user: User = Depends(get_verified_user),
 ):
-    # Validate MIME type (basic validation)
-    if file.content_type not in ALLOWED_IMAGE_TYPES and file.content_type not in ALLOWED_DOC_TYPES:
-        raise HTTPException(status_code=400, detail="Invalid file type. Only images (PNG, JPG, GIF) and documents (PDF, DOCX, PPTX) are allowed.")
-        
-    # Read file size
-    file.file.seek(0, 2)
-    file_size = file.file.tell()
-    file.file.seek(0)
-    
-    if file_size > MAX_FILE_SIZE:
-        raise HTTPException(status_code=400, detail="File size exceeds maximum limit of 10MB.")
-        
-    url = await storage_service.save_file(file)
+    """Upload an image (PNG/JPG/GIF) or document (PDF/DOCX/PPTX), max UPLOAD_MAX_BYTES.
+
+    The type is determined from the file's content signature, not from the Content-Type header or file name,
+    and the stored extension comes from that detection. No malware scanning is performed."""
+    url = await storage_service.save_upload(file)
     return {"url": url}

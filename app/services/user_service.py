@@ -1,8 +1,8 @@
+from sqlalchemy import delete, func, insert, select
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy.future import select
 from fastapi import HTTPException, status
-from app.models import User
-from app.schemas.user import UserUpdate, ChangePasswordRequest
+from app.models import User, follows_table
+from app.schemas.user import UserUpdate
 from app.core.security import verify_password, get_password_hash
 import structlog
 
@@ -15,6 +15,8 @@ async def get_user_by_id(db: AsyncSession, user_id: int) -> User | None:
 
 
 async def update_user(db: AsyncSession, user: User, user_in: UserUpdate) -> User:
+    # UserUpdate only declares name / org_name / avatar_url / poster_type, so a client can never change its own
+    # role, e-mail, verification flag or auth provider through this path.
     update_data = user_in.model_dump(exclude_unset=True)
     for field, value in update_data.items():
         setattr(user, field, value)
@@ -43,36 +45,24 @@ async def change_password(
     user.password_hash = get_password_hash(new_password)
     await db.commit()
 
-from sqlalchemy.orm import selectinload
-
-async def get_user_with_follows(db: AsyncSession, user_id: int) -> User | None:
-    result = await db.execute(
-        select(User)
-        .options(selectinload(User.followers), selectinload(User.following))
-        .where(User.id == user_id)
-    )
-    return result.scalars().first()
 
 async def toggle_follow(db: AsyncSession, follower_id: int, followed_id: int) -> dict:
+    """Follow / unfollow. Works directly on the association table: exactly one row per (follower, followed)."""
     if follower_id == followed_id:
         raise HTTPException(status_code=400, detail="Cannot follow yourself")
-    
-    follower = await get_user_with_follows(db, follower_id)
-    followed = await get_user_with_follows(db, followed_id)
-    
-    if not follower or not followed:
+    if not await get_user_by_id(db, followed_id):
         raise HTTPException(status_code=404, detail="User not found")
-        
-    is_following = any(u.id == followed_id for u in follower.following)
-    
-    if is_following:
-        follower.following = [u for u in follower.following if u.id != followed_id]
-        followed.followers = [u for u in followed.followers if u.id != follower_id]
-        status = "unfollowed"
+
+    cond = (follows_table.c.follower_id == follower_id) & (follows_table.c.followed_id == followed_id)
+    existing = (await db.execute(select(follows_table.c.follower_id).where(cond))).first()
+    if existing:
+        await db.execute(delete(follows_table).where(cond))
+        result = "unfollowed"
     else:
-        follower.following.append(followed)
-        followed.followers.append(follower)
-        status = "followed"
-        
+        await db.execute(insert(follows_table).values(follower_id=follower_id, followed_id=followed_id))
+        result = "followed"
     await db.commit()
-    return {"status": status, "followers_count": len(followed.followers)}
+    count = (
+        await db.execute(select(func.count()).select_from(follows_table).where(follows_table.c.followed_id == followed_id))
+    ).scalar_one()
+    return {"status": result, "followers_count": count}

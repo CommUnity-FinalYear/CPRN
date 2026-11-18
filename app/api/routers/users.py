@@ -1,9 +1,9 @@
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.ext.asyncio import AsyncSession
 from app.database import get_db
-from app.schemas.user import UserResponse, UserUpdate, ChangePasswordRequest
+from app.schemas.user import UserResponse, PublicUserResponse, UserUpdate, ChangePasswordRequest
 from app.services import user_service
-from app.dependencies.auth import get_current_active_user
+from app.dependencies.auth import get_current_active_user, get_verified_user
 from app.models import User
 import structlog
 
@@ -14,7 +14,7 @@ router = APIRouter(prefix="/users", tags=["Users"])
 
 @router.get("/me", response_model=UserResponse)
 async def get_my_profile(current_user: User = Depends(get_current_active_user)):
-    """Return the currently authenticated user's profile."""
+    """Return the currently authenticated user's own account (includes e-mail)."""
     return current_user
 
 
@@ -24,9 +24,8 @@ async def update_my_profile(
     current_user: User = Depends(get_current_active_user),
     db: AsyncSession = Depends(get_db),
 ):
-    """Update the currently authenticated user's profile (name, org_name, avatar_url)."""
-    updated = await user_service.update_user(db, current_user, user_in)
-    return updated
+    """Update name, org_name, avatar_url or poster_type. Role, e-mail and verification cannot be changed here."""
+    return await user_service.update_user(db, current_user, user_in)
 
 
 @router.post("/me/change-password", status_code=status.HTTP_200_OK)
@@ -40,12 +39,12 @@ async def change_password(
     return {"message": "Password changed successfully"}
 
 
-@router.get("/{user_id}", response_model=UserResponse)
+@router.get("/{user_id}", response_model=PublicUserResponse)
 async def get_user_profile(
     user_id: int,
     db: AsyncSession = Depends(get_db),
 ):
-    """Get a public user profile by ID."""
+    """Public profile by ID. Never includes the e-mail address."""
     user = await user_service.get_user_by_id(db, user_id)
     if not user:
         raise HTTPException(status_code=404, detail="User not found")
@@ -55,7 +54,7 @@ async def get_user_profile(
 @router.post("/{user_id}/follow", status_code=status.HTTP_200_OK)
 async def toggle_follow_user(
     user_id: int,
-    current_user: User = Depends(get_current_active_user),
+    current_user: User = Depends(get_verified_user),
     db: AsyncSession = Depends(get_db),
 ):
     """Toggle follow/unfollow a user."""
