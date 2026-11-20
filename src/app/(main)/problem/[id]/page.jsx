@@ -11,6 +11,8 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { SendProposalModal } from "@/components/feed/send-proposal-modal";
 import { cn } from "@/lib/utils";
 import { mapProblem } from "@/lib/mappers";
+import { ProposalCard } from "@/components/proposals/proposal-card";
+import { MODERATION_STATUS } from "@/lib/roles";
 
 export default function ProblemDetailsPage() {
   const params = useParams();
@@ -23,6 +25,8 @@ export default function ProblemDetailsPage() {
   const [loading, setLoading] = useState(true);
   const [newComment, setNewComment] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [proposals, setProposals] = useState(null);
+  const [commentError, setCommentError] = useState("");
 
   useEffect(() => {
     async function loadData() {
@@ -42,8 +46,17 @@ export default function ProblemDetailsPage() {
     loadData();
   }, [id]);
 
+  // Proposals are visible to the problem's author, experts and administrators (the API enforces this too).
+  useEffect(() => {
+    if (!me || !problem) return;
+    const isOwner = me.id === problem.author.id;
+    if (!(isOwner || me.role === "expert" || me.role === "admin")) return;
+    fetchApi(`/api/proposals?problem_id=${id}`).then(setProposals).catch(() => setProposals([]));
+  }, [me, problem, id]);
+
   const handlePostComment = async () => {
     if (!newComment.trim()) return;
+    setCommentError("");
     setIsSubmitting(true);
     try {
       const res = await fetchApi(`/api/problems/${id}/comments`, {
@@ -52,12 +65,18 @@ export default function ProblemDetailsPage() {
       });
       setComments([res, ...comments]);
       setNewComment("");
-      setProblem(p => ({ ...p, stats: { ...p.stats, comments: p.stats.comments + 1 } }));
+      // only published comments are counted; a held comment is shown to its author with a notice
+      if (res.moderation_status === "approved") {
+        setProblem(p => ({ ...p, stats: { ...p.stats, comments: p.stats.comments + 1 } }));
+      } else {
+        setCommentError("Your comment was held for a moderator to review. Only you can see it until then.");
+      }
     } catch (err) {
       console.error("Failed to post comment:", err);
-      // If unauthorized, they should be redirected to login.
-      if (err.message.includes("401")) {
+      if (err.status === 401) {
         router.push("/auth/login");
+      } else {
+        setCommentError(err.message || "Could not post your comment.");
       }
     } finally {
       setIsSubmitting(false);
@@ -85,6 +104,12 @@ export default function ProblemDetailsPage() {
       <article className="pt-0 pb-4">
         <div className="flex flex-col gap-3">
           
+          {problem.moderation_status && problem.moderation_status !== "approved" && (
+            <div role="status" className={`rounded-lg px-3 py-2 text-sm font-medium ${MODERATION_STATUS[problem.moderation_status]?.cls || ""}`}>
+              {MODERATION_STATUS[problem.moderation_status]?.label}. Only you and the moderators can see this problem until it is released.
+            </div>
+          )}
+
           {/* Author Header */}
           <div className="flex items-center justify-between w-full">
             <Link href={`/profile/${problem.author.id}`} className="flex items-center gap-3 hover:opacity-80 transition-opacity">
@@ -166,6 +191,16 @@ export default function ProblemDetailsPage() {
         </div>
       </article>
 
+      {/* Proposals (problem author, experts, administrators) */}
+      {proposals && (
+        <section className="flex flex-col gap-4" aria-label="Proposals">
+          <h3 className="text-[18px] font-bold tracking-tight">Proposals ({proposals.length})</h3>
+          {proposals.length === 0
+            ? <p className="text-sm text-muted-foreground">No proposals yet.</p>
+            : proposals.map((p) => <ProposalCard key={p.id} proposal={p} showProblem={false} />)}
+        </section>
+      )}
+
       {/* Comments Section */}
       <div className="space-y-6 mt-4 w-full pb-12">
         <h3 className="text-[18px] font-bold tracking-tight">Comments ({problem.stats.comments})</h3>
@@ -192,6 +227,8 @@ export default function ProblemDetailsPage() {
           </div>
         </div>
 
+        {commentError && <p role="alert" className="text-sm text-amber-700 dark:text-amber-300">{commentError}</p>}
+
         {/* Comment Thread */}
         <div className="flex flex-col gap-8 pt-4">
           {comments.map((comment) => (
@@ -213,6 +250,9 @@ export default function ProblemDetailsPage() {
                   <span className="text-[13px] text-muted-foreground">
                     {new Date(comment.created_at).toLocaleDateString()}
                   </span>
+                  {comment.moderation_status && comment.moderation_status !== "approved" && (
+                    <span className="text-xs rounded px-1.5 py-0.5 bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-300">held for review</span>
+                  )}
                 </div>
                 <p className="text-[15px] leading-relaxed text-foreground/90 mt-0.5">
                   {comment.content}

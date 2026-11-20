@@ -49,6 +49,8 @@ export function RegisterForm({
 }) {
   const { register, googleLogin, loading } = useAuth();
   const [error, setError] = useState('');
+  // Only these two roles can be chosen at sign-up. Experts and administrators are granted by an administrator.
+  const [role, setRole] = useState('community');
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -59,7 +61,7 @@ export function RegisterForm({
     const password = formData.get('password');
     
     try {
-      await register(email, password, name);
+      await register(email, password, name, 'individual', null, role);
     } catch (err) {
       setError(err.message || 'Registration failed');
     }
@@ -99,7 +101,20 @@ export function RegisterForm({
               </Field>
               <Field>
                 <FieldLabel htmlFor="password">Password</FieldLabel>
-                <Input id="password" name="password" type="password" required disabled={loading} />
+                <Input id="password" name="password" type="password" minLength={8} required disabled={loading} />
+              </Field>
+              <Field>
+                <FieldLabel>I am joining as</FieldLabel>
+                <div className="grid grid-cols-2 gap-2">
+                  {[['community', 'Community member', 'I want to post a problem'], ['student', 'Student', 'I want to solve problems']].map(([v, label, hint]) => (
+                    <label key={v} className={`cursor-pointer rounded-lg border p-3 text-sm transition-colors ${role === v ? 'border-primary bg-primary/5' : 'border-input hover:bg-muted/40'}`}>
+                      <input type="radio" name="role" value={v} checked={role === v} onChange={() => setRole(v)} className="sr-only" disabled={loading} />
+                      <span className="block font-semibold">{label}</span>
+                      <span className="block text-xs text-muted-foreground">{hint}</span>
+                    </label>
+                  ))}
+                </div>
+                <FieldDescription>Experts and administrators are added by the CommUnity team.</FieldDescription>
               </Field>
               {error && (
                 <div className="text-sm text-destructive font-medium">{error}</div>

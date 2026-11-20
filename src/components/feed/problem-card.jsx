@@ -5,10 +5,11 @@ import { MessageSquare, MoreVertical, BadgeCheck, Heart } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
 import { fetchApi } from "@/lib/api";
+import { MODERATION_STATUS } from "@/lib/roles";
 
 export function ProblemCard({ problem }) {
   const [likes, setLikes] = useState(problem.stats?.likes ?? 0);
-  const [liked, setLiked] = useState(false);
+  const [liked, setLiked] = useState(!!problem.liked_by_me);
   const [liking, setLiking] = useState(false);
 
   const handleLike = async (e) => {
@@ -18,8 +19,9 @@ export function ProblemCard({ problem }) {
     setLiking(true);
     try {
       const res = await fetchApi(`/api/problems/${problem.id}/like`, { method: "POST" });
+      // the server is the source of truth: one like per user, a second click removes it
       setLikes(res.likes);
-      setLiked((prev) => !prev);
+      setLiked(!!res.liked);
     } catch {
       // silently fail (e.g. not logged in)
     } finally {
@@ -56,6 +58,13 @@ export function ProblemCard({ problem }) {
           </div>
         </Link>
       </div>
+
+      {/* Held / sent-back content is only ever shown to its own author (and administrators) */}
+      {problem.moderation_status && problem.moderation_status !== "approved" && (
+        <div className={`mb-3 inline-flex w-fit rounded-md px-2 py-1 text-xs font-medium ${MODERATION_STATUS[problem.moderation_status]?.cls || ""}`} role="status">
+          {MODERATION_STATUS[problem.moderation_status]?.label || problem.moderation_status}
+        </div>
+      )}
 
       {/* Title + Description */}
       <div className="w-full mb-3.5">

@@ -62,12 +62,12 @@ export function AuthProvider({ children }) {
     }
   };
 
-  const register = async (email, password, name, posterType = 'individual', orgName = null) => {
+  const register = async (email, password, name, posterType = 'individual', orgName = null, role = 'community') => {
     setLoading(true);
     try {
       const response = await fetchApi('/api/auth/register', {
         method: 'POST',
-        body: JSON.stringify({ email, password, name, poster_type: posterType, org_name: orgName }),
+        body: JSON.stringify({ email, password, name, poster_type: posterType, org_name: orgName, role }),
       });
       // Backend now returns a JWT directly — auto-login the user
       const accessToken = response.access_token;
@@ -113,7 +113,7 @@ export function AuthProvider({ children }) {
   // Protected routes check
   useEffect(() => {
     if (!loading && !user) {
-      const protectedPaths = ['/create', '/messages'];
+      const protectedPaths = ['/create', '/messages', '/teams', '/proposals', '/review', '/admin', '/feedback'];
       if (protectedPaths.some(p => pathname.startsWith(p))) {
         router.push('/auth/login');
       }

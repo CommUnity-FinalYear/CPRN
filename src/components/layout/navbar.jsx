@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { useAuth } from "@/contexts/auth-context";
+import { canPostProblems, ROLE_LABEL } from "@/lib/roles";
 
 function UserMenu({ user, logout }) {
   const [open, setOpen] = useState(false);
@@ -54,6 +55,7 @@ function UserMenu({ user, logout }) {
           <div className="px-4 py-3 border-b">
             <p className="text-sm font-semibold truncate">{user?.name}</p>
             <p className="text-xs text-muted-foreground truncate">{user?.email}</p>
+            <p className="mt-1 text-[11px] font-medium text-primary">{ROLE_LABEL[user?.role] || "Member"}</p>
           </div>
           <div className="py-1">
             <Link
@@ -72,6 +74,19 @@ function UserMenu({ user, logout }) {
               <Settings className="h-4 w-4 text-muted-foreground" />
               Settings
             </Link>
+            {user?.role === "student" && (
+              <>
+                <Link href="/teams" onClick={() => setOpen(false)} className="flex items-center gap-3 px-4 py-2.5 text-sm hover:bg-muted/60 transition-colors">My teams</Link>
+                <Link href="/proposals" onClick={() => setOpen(false)} className="flex items-center gap-3 px-4 py-2.5 text-sm hover:bg-muted/60 transition-colors">My proposals</Link>
+              </>
+            )}
+            {user?.role === "expert" && (
+              <Link href="/review" onClick={() => setOpen(false)} className="flex items-center gap-3 px-4 py-2.5 text-sm hover:bg-muted/60 transition-colors">Review proposals</Link>
+            )}
+            {user?.role === "admin" && (
+              <Link href="/admin" onClick={() => setOpen(false)} className="flex items-center gap-3 px-4 py-2.5 text-sm hover:bg-muted/60 transition-colors">Administration</Link>
+            )}
+            <Link href="/feedback" onClick={() => setOpen(false)} className="flex items-center gap-3 px-4 py-2.5 text-sm hover:bg-muted/60 transition-colors">Give feedback</Link>
           </div>
           <div className="border-t py-1">
             <button
@@ -90,6 +105,13 @@ function UserMenu({ user, logout }) {
 
 export function Navbar() {
   const { user, logout } = useAuth();
+  const router = useRouter();
+
+  const handleSearch = (e) => {
+    e.preventDefault();
+    const q = new FormData(e.currentTarget).get("q")?.toString().trim();
+    router.push(q ? `/?q=${encodeURIComponent(q)}` : "/");
+  };
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -104,14 +126,17 @@ export function Navbar() {
 
         {/* Search Bar */}
         <div className="flex flex-1 items-center justify-center px-2 md:px-6 lg:px-12">
-          <div className="relative w-full max-w-[650px]">
+          <form onSubmit={handleSearch} role="search" className="relative w-full max-w-[650px]">
             <Search className="absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground/70" />
             <Input
               type="search"
-              placeholder="Search CommUnity..."
+              name="q"
+              maxLength={200}
+              aria-label="Search problems"
+              placeholder="Search problems..."
               className="h-10 w-full rounded-full border border-transparent bg-muted/60 pl-10 pr-4 text-[15px] font-medium transition-all hover:bg-muted/80 focus-visible:border-border focus-visible:bg-background focus-visible:ring-0 focus-visible:ring-offset-0 shadow-sm"
             />
-          </div>
+          </form>
         </div>
 
         {/* Right Actions */}
@@ -128,12 +153,14 @@ export function Navbar() {
 
           {user ? (
             <>
-              <Link
-                href="/create"
-                className="hidden md:flex items-center justify-center h-[34px] rounded-full px-5 bg-[#2a2a2a] hover:bg-[#3a3a3a] text-white shadow-sm transition-colors font-bold text-[14.5px]"
-              >
-                Post
-              </Link>
+              {canPostProblems(user) && (
+                <Link
+                  href="/create"
+                  className="hidden md:flex items-center justify-center h-[34px] rounded-full px-5 bg-[#2a2a2a] hover:bg-[#3a3a3a] text-white shadow-sm transition-colors font-bold text-[14.5px]"
+                >
+                  Post
+                </Link>
+              )}
               <UserMenu user={user} logout={logout} />
             </>
           ) : (

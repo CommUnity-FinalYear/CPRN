@@ -7,29 +7,38 @@ export default async function FeedPage({ searchParams }) {
   const params = await searchParams;
   const sort = params?.sort;
   const category = params?.category;
+  const q = typeof params?.q === "string" ? params.q.trim().slice(0, 200) : "";
 
   const queryParams = new URLSearchParams();
   if (category) queryParams.append('category', category);
   if (sort) queryParams.append('sort', sort);
+  if (q) queryParams.append('q', q);
 
   let displayProblems = [];
+  let loadFailed = false;
   try {
     const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000'}/api/problems?${queryParams.toString()}`, {
-      cache: 'no-store'
+      cache: 'no-store',
+      signal: AbortSignal.timeout(10000),
     });
     if (res.ok) {
       const data = await res.json();
       displayProblems = data.map(mapProblem);
+    } else {
+      loadFailed = true;
     }
   } catch (error) {
+    loadFailed = true;
     console.error("Failed to fetch problems:", error);
   }
 
   let heading = "Main Feed";
-  if (category) {
+  if (q) {
+    heading = `Results for “${q}”`;
+  } else if (category) {
     heading = category.split(' ').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
   } else if (sort === "popular") {
-    heading = "Popular";
+    heading = "Most Liked";
   } else if (sort === "likes") {
     heading = "Most Liked";
   } else if (sort === "comments") {
@@ -46,15 +55,19 @@ export default async function FeedPage({ searchParams }) {
           </Suspense>
         </div>
       </div>
-      
+
       <div className="flex flex-col gap-4">
-        {displayProblems.length > 0 ? (
+        {loadFailed ? (
+          <div className="text-center py-12 text-destructive bg-destructive/5 rounded-2xl border border-dashed border-destructive/30" role="alert">
+            Could not load problems right now. Please try again in a moment.
+          </div>
+        ) : displayProblems.length > 0 ? (
           displayProblems.map((problem) => (
             <ProblemCard key={problem.id} problem={problem} />
           ))
         ) : (
           <div className="text-center py-12 text-muted-foreground bg-muted/20 rounded-2xl border border-dashed">
-            No problems found in this category yet.
+            {q ? "No problems match your search." : "No problems found in this category yet."}
           </div>
         )}
       </div>
