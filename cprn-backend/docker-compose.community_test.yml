@@ -1,0 +1,64 @@
+# Isolated CommUnity test stack.
+#
+# SAFETY: this file is meant to be used ONLY through scripts/ct-docker.sh, which pins the
+# compose project name to "community_test". Every resource below is uniquely named
+# (community_test_*) and nothing is shared with, or mounted from, any other project
+# (in particular the unrelated "skillproof" project on the same Docker Desktop).
+#
+# Host ports (all bound to 127.0.0.1 only):  db 15444 · api 18000
+# No Redis: CommUnity does not use it.
+name: community_test
+
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: community_test_db
+    environment:
+      POSTGRES_USER: ${CT_POSTGRES_USER:?set in .env.community_test}
+      POSTGRES_PASSWORD: ${CT_POSTGRES_PASSWORD:?set in .env.community_test}
+      POSTGRES_DB: ${CT_POSTGRES_DB:?set in .env.community_test}
+    ports:
+      - "127.0.0.1:15444:5432"
+    volumes:
+      - community_test_pgdata:/var/lib/postgresql/data
+    networks:
+      - community_test_net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+    image: community_test-api:local
+    container_name: community_test_api
+    profiles: ["api"]          # only started when explicitly requested: ct-docker.sh --profile api up
+    environment:
+      DATABASE_URL: postgresql+asyncpg://${CT_POSTGRES_USER}:${CT_POSTGRES_PASSWORD}@db:5432/${CT_POSTGRES_DB}
+      SECRET_KEY: ${CT_SECRET_KEY:?set in .env.community_test}
+      FRONTEND_URL: http://localhost:13000
+      UPLOAD_DIR: /data/uploads
+    command: >
+      sh -c "alembic upgrade head &&
+             uvicorn app.main:app --host 0.0.0.0 --port 8000"
+    ports:
+      - "127.0.0.1:18000:8000"
+    volumes:
+      - community_test_uploads:/data/uploads
+    networks:
+      - community_test_net
+    depends_on:
+      db:
+        condition: service_healthy
+
+networks:
+  community_test_net:
+    name: community_test_net
+
+volumes:
+  community_test_pgdata:
+    name: community_test_pgdata
+  community_test_uploads:
+    name: community_test_uploads

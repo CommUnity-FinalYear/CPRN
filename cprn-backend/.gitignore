@@ -1,0 +1,26 @@
+# Secrets / local config  (never commit real credentials)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# User-uploaded files (runtime data, not source)
+uploads/*
+!uploads/.gitkeep
+
+# Local editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# pytest scratch
+.pytest_uploads/

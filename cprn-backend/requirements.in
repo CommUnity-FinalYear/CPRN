@@ -1,0 +1,22 @@
+# DIRECT runtime dependencies (human-edited). The full, exact lock is requirements.txt (generated from this file
+# in a clean virtualenv on Python 3.11, 2026-11-18):  pip install -r requirements.in && pip freeze > requirements.txt
+fastapi==0.164.0
+starlette==1.10.0
+uvicorn==0.54.0
+SQLAlchemy[asyncio]==2.1.9
+asyncpg==0.32.0
+psycopg2-binary==2.9.13
+alembic==1.20.1
+pydantic==2.14.3
+pydantic-settings==2.16.3
+email-validator==2.4.0
+python-multipart==0.0.34
+passlib==1.7.4
+bcrypt==4.0.1
+python-jose==3.5.0
+cryptography==50.0.2
+httpx==0.28.1
+structlog==26.1.0
+google-auth==2.62.2
+requests==2.34.2
+resend==2.54.0
