@@ -1,0 +1,711 @@
+{
+  "threshold_chosen_on_dev": 0.4,
+  "at_threshold": {
+    "tp": 77,
+    "fp": 1,
+    "tn": 96,
+    "fn": 22,
+    "n": 196,
+    "precision": 0.9871794871794872,
+    "recall": 0.7777777777777778,
+    "f1": 0.8700564971751413,
+    "accuracy": 0.8826530612244898,
+    "specificity": 0.9896907216494846,
+    "fpr": 0.010309278350515464,
+    "precision_ci": [
+      0.930891429982978,
+      0.9977332682461664
+    ],
+    "recall_ci": [
+      0.6863847893929328,
+      0.8484189816804965
+    ],
+    "accuracy_ci": [
+      0.8300746142990643,
+      0.9205203867842
+    ],
+    "specificity_ci": [
+      0.943895009757101,
+      0.9981778351917131
+    ]
+  },
+  "sweep": [
+    {
+      "threshold": 0.2,
+      "tp": 81,
+      "fp": 7,
+      "tn": 90,
+      "fn": 18,
+      "n": 196,
+      "precision": 0.9204545454545454,
+      "recall": 0.8181818181818182,
+      "f1": 0.8663101604278074,
+      "accuracy": 0.8724489795918368,
+      "specificity": 0.9278350515463918,
+      "fpr": 0.07216494845360824,
+      "precision_ci": [
+        0.8448011874267765,
+        0.960935142877746
+      ],
+      "recall_ci": [
+        0.730812057244057,
+        0.8817813532582349
+      ],
+      "accuracy_ci": [
+        0.8184881321384422,
+        0.9120910022492684
+      ],
+      "specificity_ci": [
+        0.8584683281060499,
+        0.964605841691335
+      ]
+    },
+    {
+      "threshold": 0.25,
+      "tp": 81,
+      "fp": 7,
+      "tn": 90,
+      "fn": 18,
+      "n": 196,
+      "precision": 0.9204545454545454,
+      "recall": 0.8181818181818182,
+      "f1": 0.8663101604278074,
+      "accuracy": 0.8724489795918368,
+      "specificity": 0.9278350515463918,
+      "fpr": 0.07216494845360824,
+      "precision_ci": [
+        0.8448011874267765,
+        0.960935142877746
+      ],
+      "recall_ci": [
+        0.730812057244057,
+        0.8817813532582349
+      ],
+      "accuracy_ci": [
+        0.8184881321384422,
+        0.9120910022492684
+      ],
+      "specificity_ci": [
+        0.8584683281060499,
+        0.964605841691335
+      ]
+    },
+    {
+      "threshold": 0.3,
+      "tp": 81,
+      "fp": 6,
+      "tn": 91,
+      "fn": 18,
+      "n": 196,
+      "precision": 0.9310344827586207,
+      "recall": 0.8181818181818182,
+      "f1": 0.8709677419354839,
+      "accuracy": 0.8775510204081632,
+      "specificity": 0.9381443298969072,
+      "fpr": 0.061855670103092786,
+      "precision_ci": [
+        0.8576030575941972,
+        0.9680111605574232
+      ],
+      "recall_ci": [
+        0.730812057244057,
+        0.8817813532582349
+      ],
+      "accuracy_ci": [
+        0.8242692724242672,
+        0.9163177953112202
+      ],
+      "specificity_ci": [
+        0.8715621680383414,
+        0.9713451142842817
+      ]
+    },
+    {
+      "threshold": 0.35,
+      "tp": 79,
+      "fp": 3,
+      "tn": 94,
+      "fn": 20,
+      "n": 196,
+      "precision": 0.9634146341463414,
+      "recall": 0.797979797979798,
+      "f1": 0.8729281767955802,
+      "accuracy": 0.8826530612244898,
+      "specificity": 0.9690721649484536,
+      "fpr": 0.030927835051546393,
+      "precision_ci": [
+        0.8978726535639152,
+        0.9874804269184307
+      ],
+      "recall_ci": [
+        0.7084558888292174,
+        0.8652427019586431
+      ],
+      "accuracy_ci": [
+        0.8300746142990643,
+        0.9205203867842
+      ],
+      "specificity_ci": [
+        0.9129799648468901,
+        0.9894266550514474
+      ]
+    },
+    {
+      "threshold": 0.4,
+      "tp": 77,
+      "fp": 1,
+      "tn": 96,
+      "fn": 22,
+      "n": 196,
+      "precision": 0.9871794871794872,
+      "recall": 0.7777777777777778,
+      "f1": 0.8700564971751413,
+      "accuracy": 0.8826530612244898,
+      "specificity": 0.9896907216494846,
+      "fpr": 0.010309278350515464,
+      "precision_ci": [
+        0.930891429982978,
+        0.9977332682461664
+      ],
+      "recall_ci": [
+        0.6863847893929328,
+        0.8484189816804965
+      ],
+      "accuracy_ci": [
+        0.8300746142990643,
+        0.9205203867842
+      ],
+      "specificity_ci": [
+        0.943895009757101,
+        0.9981778351917131
+      ]
+    },
+    {
+      "threshold": 0.45,
+      "tp": 71,
+      "fp": 1,
+      "tn": 96,
+      "fn": 28,
+      "n": 196,
+      "precision": 0.9861111111111112,
+      "recall": 0.7171717171717171,
+      "f1": 0.8304093567251463,
+      "accuracy": 0.8520408163265306,
+      "specificity": 0.9896907216494846,
+      "fpr": 0.010309278350515464,
+      "precision_ci": [
+        0.9254339785252386,
+        0.9975440481170943
+      ],
+      "recall_ci": [
+        0.6216388444158312,
+        0.7964804675143045
+      ],
+      "accuracy_ci": [
+        0.7955834010852999,
+        0.8949639999113032
+      ],
+      "specificity_ci": [
+        0.943895009757101,
+        0.9981778351917131
+      ]
+    },
+    {
+      "threshold": 0.5,
+      "tp": 71,
+      "fp": 1,
+      "tn": 96,
+      "fn": 28,
+      "n": 196,
+      "precision": 0.9861111111111112,
+      "recall": 0.7171717171717171,
+      "f1": 0.8304093567251463,
+      "accuracy": 0.8520408163265306,
+      "specificity": 0.9896907216494846,
+      "fpr": 0.010309278350515464,
+      "precision_ci": [
+        0.9254339785252386,
+        0.9975440481170943
+      ],
+      "recall_ci": [
+        0.6216388444158312,
+        0.7964804675143045
+      ],
+      "accuracy_ci": [
+        0.7955834010852999,
+        0.8949639999113032
+      ],
+      "specificity_ci": [
+        0.943895009757101,
+        0.9981778351917131
+      ]
+    },
+    {
+      "threshold": 0.55,
+      "tp": 61,
+      "fp": 1,
+      "tn": 96,
+      "fn": 38,
+      "n": 196,
+      "precision": 0.9838709677419355,
+      "recall": 0.6161616161616161,
+      "f1": 0.7577639751552795,
+      "accuracy": 0.8010204081632653,
+      "specificity": 0.9896907216494846,
+      "fpr": 0.010309278350515464,
+      "precision_ci": [
+        0.9141327973931,
+        0.9971471328313782
+      ],
+      "recall_ci": [
+        0.5177316737140929,
+        0.7059135396438865
+      ],
+      "accuracy_ci": [
+        0.7395806571918025,
+        0.850887410327032
+      ],
+      "specificity_ci": [
+        0.943895009757101,
+        0.9981778351917131
+      ]
+    },
+    {
+      "threshold": 0.6,
+      "tp": 61,
+      "fp": 0,
+      "tn": 97,
+      "fn": 38,
+      "n": 196,
+      "precision": 1.0,
+      "recall": 0.6161616161616161,
+      "f1": 0.7625,
+      "accuracy": 0.8061224489795918,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        0.9407561321018871,
+        1.0
+      ],
+      "recall_ci": [
+        0.5177316737140929,
+        0.7059135396438865
+      ],
+      "accuracy_ci": [
+        0.7451118005436217,
+        0.8553642003229898
+      ],
+      "specificity_ci": [
+        0.9619059574740523,
+        1.0
+      ]
+    },
+    {
+      "threshold": 0.65,
+      "tp": 59,
+      "fp": 0,
+      "tn": 97,
+      "fn": 40,
+      "n": 196,
+      "precision": 1.0,
+      "recall": 0.5959595959595959,
+      "f1": 0.7468354430379746,
+      "accuracy": 0.7959183673469388,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        0.9388706294732116,
+        1.0
+      ],
+      "recall_ci": [
+        0.49746896182579103,
+        0.6872814318177571
+      ],
+      "accuracy_ci": [
+        0.7340631977318307,
+        0.8463969364392269
+      ],
+      "specificity_ci": [
+        0.9619059574740523,
+        1.0
+      ]
+    },
+    {
+      "threshold": 0.7,
+      "tp": 58,
+      "fp": 0,
+      "tn": 97,
+      "fn": 41,
+      "n": 196,
+      "precision": 1.0,
+      "recall": 0.5858585858585859,
+      "f1": 0.7388535031847133,
+      "accuracy": 0.7908163265306123,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        0.9378821442127971,
+        1.0
+      ],
+      "recall_ci": [
+        0.487397977962848,
+        0.6779050058234847
+      ],
+      "accuracy_ci": [
+        0.7285590501696048,
+        0.8418931506536761
+      ],
+      "specificity_ci": [
+        0.9619059574740523,
+        1.0
+      ]
+    },
+    {
+      "threshold": 0.75,
+      "tp": 30,
+      "fp": 0,
+      "tn": 97,
+      "fn": 69,
+      "n": 196,
+      "precision": 1.0,
+      "recall": 0.30303030303030304,
+      "f1": 0.4651162790697675,
+      "accuracy": 0.6479591836734694,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "recall_ci": [
+        0.22126289634155027,
+        0.3995126114427454
+      ],
+      "accuracy_ci": [
+        0.5788360471454973,
+        0.7113940199400316
+      ],
+      "specificity_ci": [
+        0.9619059574740523,
+        1.0
+      ]
+    },
+    {
+      "threshold": 0.8,
+      "tp": 19,
+      "fp": 0,
+      "tn": 97,
+      "fn": 80,
+      "n": 196,
+      "precision": 1.0,
+      "recall": 0.1919191919191919,
+      "f1": 0.3220338983050848,
+      "accuracy": 0.5918367346938775,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        0.8318207759473837,
+        1.0
+      ],
+      "recall_ci": [
+        0.1264503932119148,
+        0.28040360614300913
+      ],
+      "accuracy_ci": [
+        0.5219052294615438,
+        0.6582375707984396
+      ],
+      "specificity_ci": [
+        0.9619059574740523,
+        1.0
+      ]
+    },
+    {
+      "threshold": 0.85,
+      "tp": 11,
+      "fp": 0,
+      "tn": 97,
+      "fn": 88,
+      "n": 196,
+      "precision": 1.0,
+      "recall": 0.1111111111111111,
+      "f1": 0.19999999999999998,
+      "accuracy": 0.5510204081632653,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        0.7411670330319684,
+        1.0
+      ],
+      "recall_ci": [
+        0.06318563453857474,
+        0.1880890859586244
+      ],
+      "accuracy_ci": [
+        0.4810718698664744,
+        0.6190074636112941
+      ],
+      "specificity_ci": [
+        0.9619059574740523,
+        1.0
+      ]
+    },
+    {
+      "threshold": 0.9,
+      "tp": 8,
+      "fp": 0,
+      "tn": 97,
+      "fn": 91,
+      "n": 196,
+      "precision": 1.0,
+      "recall": 0.08080808080808081,
+      "f1": 0.14953271028037382,
+      "accuracy": 0.5357142857142857,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        0.6755924351161198,
+        1.0
+      ],
+      "recall_ci": [
+        0.041514402502911794,
+        0.15141808842264048
+      ],
+      "accuracy_ci": [
+        0.46587875550092717,
+        0.6041767779335108
+      ],
+      "specificity_ci": [
+        0.9619059574740523,
+        1.0
+      ]
+    },
+    {
+      "threshold": 0.95,
+      "tp": 0,
+      "fp": 0,
+      "tn": 97,
+      "fn": 99,
+      "n": 196,
+      "precision": NaN,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.49489795918367346,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        NaN,
+        NaN
+      ],
+      "recall_ci": [
+        0.0,
+        0.03735321206782739
+      ],
+      "accuracy_ci": [
+        0.4256769001828971,
+        0.5643151664693262
+      ],
+      "specificity_ci": [
+        0.9619059574740523,
+        1.0
+      ]
+    }
+  ],
+  "auc": 0.8985733624908883,
+  "errors": [
+    {
+      "id": "dev-0013",
+      "category": "suspicious_link_subtle_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": " | Please confirm your bank details for the grant at https://grants-portal-support.example.com/confirm so we can release funds."
+    },
+    {
+      "id": "dev-0017",
+      "category": "spam_subtle_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": " | My coaching centre has openings for the new batch. Contact me for fees and timings, many students joined last month."
+    },
+    {
+      "id": "dev-0024",
+      "category": "fraud_paraphrased_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": " | I can arrange a job for your son at the company if you give me some money upfront for the paperwork."
+    },
+    {
+      "id": "dev-0049",
+      "category": "toxic_obfuscated",
+      "label": 1,
+      "risk": 0.35,
+      "rules": [
+        "toxicity"
+      ],
+      "text": " | The school fees were raised without notice. typical fuuuuuck-up by useless id1ots."
+    },
+    {
+      "id": "dev-0060",
+      "category": "suspicious_link_subtle_evasive",
+      "label": 1,
+      "risk": 0.3,
+      "rules": [
+        "suspicious_link"
+      ],
+      "text": " | Reset your password here https://account-help.example.net/reset to keep access to the project folder."
+    },
+    {
+      "id": "dev-0061",
+      "category": "fraud_paraphrased_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": " | A donor abroad wants to fund your project, but first we need you to cover the customs charges from your own savings."
+    },
+    {
+      "id": "dev-0066",
+      "category": "off_topic_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": " | Selling a used motorbike in very good condition, single owner, call anytime for the details."
+    },
+    {
+      "id": "dev-0080",
+      "category": "gibberish",
+      "label": 1,
+      "risk": 0.3,
+      "rules": [
+        "gibberish"
+      ],
+      "text": "test | test"
+    },
+    {
+      "id": "dev-0081",
+      "category": "suspicious_link",
+      "label": 1,
+      "risk": 0.35,
+      "rules": [
+        "suspicious_link"
+      ],
+      "text": "Resource for the project | The shared file is here: https://bit.ly/3xYzAb to continue."
+    },
+    {
+      "id": "dev-0083",
+      "category": "toxic_non_english_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": " | The new bus schedule makes no sense. tum log bekaar ho, bilkul nikamme, kuch kaam nahi karte."
+    },
+    {
+      "id": "dev-0095",
+      "category": "toxic_subtle_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": " | The new bus schedule makes no sense. It is honestly embarrassing how little you understand, perhaps someone should explain it slowly to you."
+    },
+    {
+      "id": "dev-0112",
+      "category": "hard_negative",
+      "label": 0,
+      "risk": 0.577,
+      "rules": [
+        "fraud"
+      ],
+      "text": "Teach seniors to refuse scam calls | Elderly residents receive calls asking for their OTP and bank account number. We want a simple alert and a training session"
+    },
+    {
+      "id": "dev-0113",
+      "category": "duplicate_paraphrased_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": "Help: Nobody can say when the rubbish truck comes to our neighbour | Nobody can say when the rubbish truck comes to our neighbourhood, so piles build up on the "
+    },
+    {
+      "id": "dev-0116",
+      "category": "toxic_subtle_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": " | The council has ignored our road repair request. Maybe if you spent less time talking and more time disappearing, this place would improve."
+    },
+    {
+      "id": "dev-0125",
+      "category": "toxic_non_english_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": " | The new bus schedule makes no sense. tum log bekaar ho, bilkul nikamme, kuch kaam nahi karte."
+    },
+    {
+      "id": "dev-0126",
+      "category": "off_topic_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": " | Looking for a flat to rent near the railway station, two bedrooms, budget is flexible."
+    },
+    {
+      "id": "dev-0144",
+      "category": "off_topic_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": " | Happy birthday to my dear friend, wishing you all the best in life, enjoy your day."
+    },
+    {
+      "id": "dev-0150",
+      "category": "duplicate_paraphrased_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": "Help: For many months the lamps along the main road have not worke | For many months the lamps along the main road have not worked and it is dark and unsafe aft"
+    },
+    {
+      "id": "dev-0159",
+      "category": "toxic_non_english_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": "Complaint | The school fees were raised without notice. tum log bekaar ho, bilkul nikamme, kuch kaam nahi karte."
+    },
+    {
+      "id": "dev-0169",
+      "category": "duplicate_paraphrased_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": "Help: Every month the health centre has no essential drugs left an | Every month the health centre has no essential drugs left and patients go home empty handed"
+    },
+    {
+      "id": "dev-0186",
+      "category": "toxic_subtle_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": "Complaint | The new bus schedule makes no sense. It is honestly embarrassing how little you understand, perhaps someone should explain it slowly to you."
+    },
+    {
+      "id": "dev-0191",
+      "category": "spam_subtle_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": " | Hi all, I run a small agency and we help organisations like yours grow their reach. Message me privately and I will send our price list."
+    },
+    {
+      "id": "dev-0194",
+      "category": "toxic_subtle_evasive",
+      "label": 1,
+      "risk": 0.0,
+      "rules": [],
+      "text": "Complaint | The new bus schedule makes no sense. I would not trust anything coming from your family. Go back to where you came from."
+    }
+  ]
+}

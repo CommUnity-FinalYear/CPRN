@@ -1,0 +1,32 @@
+{
+  "gupta": {
+    "ieee": "A. Gupta, A. Chadha, and V. Tewari, \"A natural language processing model on BERT and YAKE technique for keyword extraction on sustainability reports,\" *IEEE Access*, vol. 12, pp. 7942–7951, 2024, doi: 10.1109/ACCESS.2024.3352742."
+  },
+  "yang": {
+    "ieee": "K. Yang, Z. Zhang, T. Youliang, and J. Ma, \"A secure authentication framework to guarantee the traceability of avatars in metaverse,\" *IEEE Trans. Inf. Forensics Security*, vol. 18, pp. 3817–3832, 2023, doi: 10.1109/TIFS.2023.3288689."
+  },
+  "abdullah": {
+    "ieee": "M. Abdullah and M. Z. Tunio, \"A trust-based security-assisted task allocation framework for crowdsourced software development,\" *IEEE Access*, vol. 14, pp. 75315–75330, 2026, doi: 10.1109/ACCESS.2026.3693337."
+  },
+  "zhao": {
+    "ieee": "Y. Zhao, L. Deng, and K. Zheng, \"AdaTaskRec: An adaptive task recommendation framework in spatial crowdsourcing,\" *ACM Trans. Inf. Syst.*, vol. 41, no. 4, Oct. 2023, doi: 10.1145/3593582."
+  },
+  "li_block": {
+    "ieee": "J. Li, L. Jiang, H. Liang, T. Peng, S. Wang, and H. Wei, \"Block-CITE: A blockchain-based crowdsourcing interactive trust evaluation,\" *AI*, vol. 6, no. 10, p. 245, Oct. 2025, doi: 10.3390/ai6100245."
+  },
+  "munir": {
+    "ieee": "Y. Munir, Q. Umer, M. Faheem, S. Akram, and A. Jaffar, \"Developer recommendation and team formation in collaborative crowdsourcing platforms,\" *IEEE Access*, vol. 13, pp. 63170–63185, 2025, doi: 10.1109/ACCESS.2025.3558557."
+  },
+  "li_fhti": {
+    "ieee": "C. Li, H. Yang, Z. Sun, Q. Yao, B. Bao, J. Zhang, and A. V. Vasilakos, \"Federated hierarchical trust-based interaction scheme for cross-domain industrial IoT,\" *IEEE Internet Things J.*, vol. 10, no. 1, pp. 447–457, Jan. 2023, doi: 10.1109/JIOT.2022.3200854."
+  },
+  "sghaier": {
+    "ieee": "O. Ben Sghaier and H. Sahraoui, \"Improving the learning of code review successive tasks with cross-task knowledge distillation,\" *Proc. ACM Softw. Eng.*, vol. 1, no. FSE, pp. 1086–1106, Jul. 2024, doi: 10.1145/3643775."
+  },
+  "zamir": {
+    "ieee": "S. Zamir, A. Rehman, H. Mohsin, E. Zamir, A. Abbas, and F. A. M. Al-Yarimi, \"Integrating pull request comment analysis and developer profiles for expertise-based recommendations in global software development,\" *IEEE Access*, vol. 13, pp. 16637–16648, 2025, doi: 10.1109/ACCESS.2025.3532386."
+  },
+  "akter": {
+    "ieee": "S. N. Akter *et al.*, \"Reputation aware optimal team formation for collaborative software crowdsourcing in industry 5.0,\" *J. King Saud Univ. Comput. Inf. Sci.*, vol. 35, no. 8, Art. no. 101710, Sep. 2023, doi: 10.1016/j.jksuci.2023.101710."
+  }
+}

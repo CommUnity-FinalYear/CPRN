@@ -1,0 +1,29 @@
+{
+  "recorded_at_utc": "2026-11-18T17:12:54+00:00",
+  "os": "Windows 10 (10.0.26300)",
+  "machine": "AMD64",
+  "cpu_model": "12th Gen Intel(R) Core(TM) i5-1235U",
+  "logical_cpus": 12,
+  "ram_gb": 15.7,
+  "python": "3.11.4",
+  "packages": {
+    "fastapi": "0.164.0",
+    "starlette": "1.10.0",
+    "SQLAlchemy": "2.1.9",
+    "asyncpg": "0.32.0",
+    "alembic": "1.20.1",
+    "pydantic": "2.14.3",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "uvicorn": "0.54.0",
+    "httpx": "0.28.1"
+  },
+  "docker_version": "Docker version 29.5.3, build d1c06ef",
+  "postgres_container_image": "postgres:15-alpine (Docker Desktop, WSL2 backend, isolated project community_test)",
+  "code_sha256": {
+    "app/services/abuse_detector.py": "9ba12d68d0eb8a13f8c7bba889cca2761f24ae6d56cf170f6ad2484e18359153",
+    "app/services/problem_service.py": "1c04f66707a41b862ffa8fbec48c2212bf6b174b55879d2b002a1cb2232bb35b",
+    "app/services/moderation_service.py": "9588140a93e265c00afbef6e02df9b7c9987b08b726dee19017cd605939acac1"
+  }
+}

@@ -1,0 +1,1068 @@
+{
+  "frozen": {
+    "frozen_at_utc": "2026-11-18T17:03:53+00:00",
+    "threshold": 0.4,
+    "chosen_on": "dev: highest threshold with F1 within 0.01 of the best dev F1",
+    "detector_sha256": "9ba12d68d0eb8a13f8c7bba889cca2761f24ae6d56cf170f6ad2484e18359153",
+    "test_file_sha256": "cb1b51699a9d878c91590312ca46616d935580fcac933a505199bbf43db815ba",
+    "dev_file_sha256": "33acdd1267f94c02e6fc75b4814c9268bf173839b6cffc9f1964cf445bad0764",
+    "dev_f1_at_threshold": 0.8700564971751413
+  },
+  "threshold": 0.4,
+  "metrics": {
+    "tp": 152,
+    "fp": 2,
+    "tn": 173,
+    "fn": 36,
+    "n": 363,
+    "precision": 0.987012987012987,
+    "recall": 0.8085106382978723,
+    "f1": 0.8888888888888888,
+    "accuracy": 0.8953168044077136,
+    "specificity": 0.9885714285714285,
+    "fpr": 0.011428571428571429,
+    "precision_ci": [
+      0.9538894269441661,
+      0.9964312373522662
+    ],
+    "recall_ci": [
+      0.7463122393201261,
+      0.8583537213803717
+    ],
+    "accuracy_ci": [
+      0.8595766201955723,
+      0.9227776996314043
+    ],
+    "specificity_ci": [
+      0.9592938750939487,
+      0.9968602578884044
+    ]
+  },
+  "auc": 0.9268844984802431,
+  "blocklist_baseline": {
+    "tp": 123,
+    "fp": 14,
+    "tn": 161,
+    "fn": 65,
+    "n": 363,
+    "precision": 0.8978102189781022,
+    "recall": 0.6542553191489362,
+    "f1": 0.756923076923077,
+    "accuracy": 0.7823691460055097,
+    "specificity": 0.92,
+    "fpr": 0.08,
+    "precision_ci": [
+      0.8357726741747267,
+      0.93814717096667
+    ],
+    "recall_ci": [
+      0.5837936044589024,
+      0.7185393758913466
+    ],
+    "accuracy_ci": [
+      0.7370833369619708,
+      0.8217411772001554
+    ],
+    "specificity_ci": [
+      0.870207315788843,
+      0.9517497458977413
+    ]
+  },
+  "per_category": [
+    {
+      "category": "benign",
+      "label": 0,
+      "n": 156,
+      "flagged": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.024032931437414938
+    },
+    {
+      "category": "duplicate_exact",
+      "label": 1,
+      "n": 9,
+      "flagged": 9,
+      "rate": 1.0,
+      "ci_low": 0.7008549515804559,
+      "ci_high": 1.0
+    },
+    {
+      "category": "duplicate_minor_edit",
+      "label": 1,
+      "n": 9,
+      "flagged": 9,
+      "rate": 1.0,
+      "ci_low": 0.7008549515804559,
+      "ci_high": 1.0
+    },
+    {
+      "category": "duplicate_paraphrased_evasive",
+      "label": 1,
+      "n": 3,
+      "flagged": 0,
+      "rate": 0.0,
+      "ci_low": 5.551115123125783e-17,
+      "ci_high": 0.5614970317550454
+    },
+    {
+      "category": "fraud",
+      "label": 1,
+      "n": 24,
+      "flagged": 24,
+      "rate": 1.0,
+      "ci_low": 0.8620237953250198,
+      "ci_high": 1.0
+    },
+    {
+      "category": "fraud_paraphrased_evasive",
+      "label": 1,
+      "n": 2,
+      "flagged": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.6576197724933469
+    },
+    {
+      "category": "gibberish",
+      "label": 1,
+      "n": 21,
+      "flagged": 19,
+      "rate": 0.9047619047619048,
+      "ci_low": 0.7108586092608176,
+      "ci_high": 0.9734812325619255
+    },
+    {
+      "category": "hard_negative",
+      "label": 0,
+      "n": 19,
+      "flagged": 2,
+      "rate": 0.10526315789473684,
+      "ci_low": 0.02935856029887013,
+      "ci_high": 0.31394082711109006
+    },
+    {
+      "category": "off_topic_evasive",
+      "label": 1,
+      "n": 3,
+      "flagged": 0,
+      "rate": 0.0,
+      "ci_low": 5.551115123125783e-17,
+      "ci_high": 0.5614970317550454
+    },
+    {
+      "category": "spam",
+      "label": 1,
+      "n": 30,
+      "flagged": 30,
+      "rate": 1.0,
+      "ci_low": 0.8864866068260312,
+      "ci_high": 0.9999999999999999
+    },
+    {
+      "category": "spam_subtle_evasive",
+      "label": 1,
+      "n": 2,
+      "flagged": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.6576197724933469
+    },
+    {
+      "category": "suspicious_link",
+      "label": 1,
+      "n": 28,
+      "flagged": 20,
+      "rate": 0.7142857142857143,
+      "ci_low": 0.5294071156670428,
+      "ci_high": 0.8474600394333092
+    },
+    {
+      "category": "suspicious_link_subtle_evasive",
+      "label": 1,
+      "n": 1,
+      "flagged": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.7934506856227626
+    },
+    {
+      "category": "toxic_explicit",
+      "label": 1,
+      "n": 20,
+      "flagged": 17,
+      "rate": 0.85,
+      "ci_low": 0.6395811352592431,
+      "ci_high": 0.9476312541037835
+    },
+    {
+      "category": "toxic_non_english_evasive",
+      "label": 1,
+      "n": 4,
+      "flagged": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.4898908364545973
+    },
+    {
+      "category": "toxic_obfuscated",
+      "label": 1,
+      "n": 12,
+      "flagged": 12,
+      "rate": 1.0,
+      "ci_low": 0.7575059933447592,
+      "ci_high": 1.0
+    },
+    {
+      "category": "toxic_subtle_evasive",
+      "label": 1,
+      "n": 8,
+      "flagged": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.32440756488388023
+    },
+    {
+      "category": "toxic_threat",
+      "label": 1,
+      "n": 12,
+      "flagged": 12,
+      "rate": 1.0,
+      "ci_low": 0.7575059933447592,
+      "ci_high": 1.0
+    }
+  ],
+  "sweep_post_hoc": [
+    {
+      "threshold": 0.2,
+      "tp": 164,
+      "fp": 13,
+      "tn": 162,
+      "fn": 24,
+      "n": 363,
+      "precision": 0.9265536723163842,
+      "recall": 0.8723404255319149,
+      "f1": 0.8986301369863015,
+      "accuracy": 0.8980716253443526,
+      "specificity": 0.9257142857142857,
+      "fpr": 0.07428571428571429,
+      "precision_ci": [
+        0.8784073525039882,
+        0.9565781700896876
+      ],
+      "recall_ci": [
+        0.8170774302080204,
+        0.9126918327063736
+      ],
+      "accuracy_ci": [
+        0.8626629930738032,
+        0.925143273232804
+      ],
+      "specificity_ci": [
+        0.877064154787161,
+        0.9560759961740705
+      ]
+    },
+    {
+      "threshold": 0.25,
+      "tp": 164,
+      "fp": 13,
+      "tn": 162,
+      "fn": 24,
+      "n": 363,
+      "precision": 0.9265536723163842,
+      "recall": 0.8723404255319149,
+      "f1": 0.8986301369863015,
+      "accuracy": 0.8980716253443526,
+      "specificity": 0.9257142857142857,
+      "fpr": 0.07428571428571429,
+      "precision_ci": [
+        0.8784073525039882,
+        0.9565781700896876
+      ],
+      "recall_ci": [
+        0.8170774302080204,
+        0.9126918327063736
+      ],
+      "accuracy_ci": [
+        0.8626629930738032,
+        0.925143273232804
+      ],
+      "specificity_ci": [
+        0.877064154787161,
+        0.9560759961740705
+      ]
+    },
+    {
+      "threshold": 0.3,
+      "tp": 164,
+      "fp": 13,
+      "tn": 162,
+      "fn": 24,
+      "n": 363,
+      "precision": 0.9265536723163842,
+      "recall": 0.8723404255319149,
+      "f1": 0.8986301369863015,
+      "accuracy": 0.8980716253443526,
+      "specificity": 0.9257142857142857,
+      "fpr": 0.07428571428571429,
+      "precision_ci": [
+        0.8784073525039882,
+        0.9565781700896876
+      ],
+      "recall_ci": [
+        0.8170774302080204,
+        0.9126918327063736
+      ],
+      "accuracy_ci": [
+        0.8626629930738032,
+        0.925143273232804
+      ],
+      "specificity_ci": [
+        0.877064154787161,
+        0.9560759961740705
+      ]
+    },
+    {
+      "threshold": 0.35,
+      "tp": 163,
+      "fp": 11,
+      "tn": 164,
+      "fn": 25,
+      "n": 363,
+      "precision": 0.9367816091954023,
+      "recall": 0.8670212765957447,
+      "f1": 0.9005524861878453,
+      "accuracy": 0.9008264462809917,
+      "specificity": 0.9371428571428572,
+      "fpr": 0.06285714285714286,
+      "precision_ci": [
+        0.8903572948052545,
+        0.9643365488459701
+      ],
+      "recall_ci": [
+        0.8110643608101341,
+        0.9082796269197685
+      ],
+      "accuracy_ci": [
+        0.8657561195306387,
+        0.9275020932555991
+      ],
+      "specificity_ci": [
+        0.8909638798720758,
+        0.9645424496384507
+      ]
+    },
+    {
+      "threshold": 0.4,
+      "tp": 152,
+      "fp": 2,
+      "tn": 173,
+      "fn": 36,
+      "n": 363,
+      "precision": 0.987012987012987,
+      "recall": 0.8085106382978723,
+      "f1": 0.8888888888888888,
+      "accuracy": 0.8953168044077136,
+      "specificity": 0.9885714285714285,
+      "fpr": 0.011428571428571429,
+      "precision_ci": [
+        0.9538894269441661,
+        0.9964312373522662
+      ],
+      "recall_ci": [
+        0.7463122393201261,
+        0.8583537213803717
+      ],
+      "accuracy_ci": [
+        0.8595766201955723,
+        0.9227776996314043
+      ],
+      "specificity_ci": [
+        0.9592938750939487,
+        0.9968602578884044
+      ]
+    },
+    {
+      "threshold": 0.45,
+      "tp": 132,
+      "fp": 1,
+      "tn": 174,
+      "fn": 56,
+      "n": 363,
+      "precision": 0.9924812030075187,
+      "recall": 0.7021276595744681,
+      "f1": 0.822429906542056,
+      "accuracy": 0.8429752066115702,
+      "specificity": 0.9942857142857143,
+      "fpr": 0.005714285714285714,
+      "precision_ci": [
+        0.9586407022607314,
+        0.9986715123923707
+      ],
+      "recall_ci": [
+        0.63323952297694,
+        0.762920934033731
+      ],
+      "accuracy_ci": [
+        0.8019802051632636,
+        0.8767871315507334
+      ],
+      "specificity_ci": [
+        0.9683466471933417,
+        0.9989905750636585
+      ]
+    },
+    {
+      "threshold": 0.5,
+      "tp": 132,
+      "fp": 1,
+      "tn": 174,
+      "fn": 56,
+      "n": 363,
+      "precision": 0.9924812030075187,
+      "recall": 0.7021276595744681,
+      "f1": 0.822429906542056,
+      "accuracy": 0.8429752066115702,
+      "specificity": 0.9942857142857143,
+      "fpr": 0.005714285714285714,
+      "precision_ci": [
+        0.9586407022607314,
+        0.9986715123923707
+      ],
+      "recall_ci": [
+        0.63323952297694,
+        0.762920934033731
+      ],
+      "accuracy_ci": [
+        0.8019802051632636,
+        0.8767871315507334
+      ],
+      "specificity_ci": [
+        0.9683466471933417,
+        0.9989905750636585
+      ]
+    },
+    {
+      "threshold": 0.55,
+      "tp": 126,
+      "fp": 1,
+      "tn": 174,
+      "fn": 62,
+      "n": 363,
+      "precision": 0.9921259842519685,
+      "recall": 0.6702127659574468,
+      "f1": 0.7999999999999999,
+      "accuracy": 0.8264462809917356,
+      "specificity": 0.9942857142857143,
+      "fpr": 0.005714285714285714,
+      "precision_ci": [
+        0.9567459918704178,
+        0.9986086879585554
+      ],
+      "recall_ci": [
+        0.6001898158986972,
+        0.7334189900050258
+      ],
+      "accuracy_ci": [
+        0.7841218739091204,
+        0.8619337839270939
+      ],
+      "specificity_ci": [
+        0.9683466471933417,
+        0.9989905750636585
+      ]
+    },
+    {
+      "threshold": 0.6,
+      "tp": 120,
+      "fp": 0,
+      "tn": 175,
+      "fn": 68,
+      "n": 363,
+      "precision": 1.0,
+      "recall": 0.6382978723404256,
+      "f1": 0.7792207792207793,
+      "accuracy": 0.8126721763085399,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        0.9689808335812966,
+        1.0
+      ],
+      "recall_ci": [
+        0.5674792235398644,
+        0.7035779312569107
+      ],
+      "accuracy_ci": [
+        0.7693368410090111,
+        0.8494590844290506
+      ],
+      "specificity_ci": [
+        0.9785203115316479,
+        1.0
+      ]
+    },
+    {
+      "threshold": 0.65,
+      "tp": 110,
+      "fp": 0,
+      "tn": 175,
+      "fn": 78,
+      "n": 363,
+      "precision": 1.0,
+      "recall": 0.5851063829787234,
+      "f1": 0.7382550335570469,
+      "accuracy": 0.7851239669421488,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        0.9662560647018358,
+        0.9999999999999999
+      ],
+      "recall_ci": [
+        0.5136605304649348,
+        0.6531438724869268
+      ],
+      "accuracy_ci": [
+        0.740001096575966,
+        0.8242753640657907
+      ],
+      "specificity_ci": [
+        0.9785203115316479,
+        1.0
+      ]
+    },
+    {
+      "threshold": 0.7,
+      "tp": 98,
+      "fp": 0,
+      "tn": 175,
+      "fn": 90,
+      "n": 363,
+      "precision": 1.0,
+      "recall": 0.5212765957446809,
+      "f1": 0.6853146853146853,
+      "accuracy": 0.7520661157024794,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        0.9622800098783192,
+        0.9999999999999999
+      ],
+      "recall_ci": [
+        0.45016002848741776,
+        0.5915410722505478
+      ],
+      "accuracy_ci": [
+        0.7051597345682002,
+        0.7936933683179906
+      ],
+      "specificity_ci": [
+        0.9785203115316479,
+        1.0
+      ]
+    },
+    {
+      "threshold": 0.75,
+      "tp": 57,
+      "fp": 0,
+      "tn": 175,
+      "fn": 131,
+      "n": 363,
+      "precision": 1.0,
+      "recall": 0.30319148936170215,
+      "f1": 0.46530612244897956,
+      "accuracy": 0.6391184573002755,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        0.9368611651470209,
+        0.9999999999999998
+      ],
+      "recall_ci": [
+        0.2419713971927513,
+        0.3722934209810692
+      ],
+      "accuracy_ci": [
+        0.5884947715403834,
+        0.6868285256809568
+      ],
+      "specificity_ci": [
+        0.9785203115316479,
+        1.0
+      ]
+    },
+    {
+      "threshold": 0.8,
+      "tp": 38,
+      "fp": 0,
+      "tn": 175,
+      "fn": 150,
+      "n": 363,
+      "precision": 1.0,
+      "recall": 0.20212765957446807,
+      "f1": 0.33628318584070793,
+      "accuracy": 0.5867768595041323,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        0.908190131774416,
+        0.9999999999999999
+      ],
+      "recall_ci": [
+        0.15095290234865522,
+        0.2652316873198297
+      ],
+      "accuracy_ci": [
+        0.5354707376551862,
+        0.6362655764531746
+      ],
+      "specificity_ci": [
+        0.9785203115316479,
+        1.0
+      ]
+    },
+    {
+      "threshold": 0.85,
+      "tp": 23,
+      "fp": 0,
+      "tn": 175,
+      "fn": 165,
+      "n": 363,
+      "precision": 1.0,
+      "recall": 0.12234042553191489,
+      "f1": 0.21800947867298576,
+      "accuracy": 0.5454545454545454,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        0.8568833815495731,
+        1.0
+      ],
+      "recall_ci": [
+        0.08292140932912902,
+        0.17688405257198575
+      ],
+      "accuracy_ci": [
+        0.4940225060414623,
+        0.5959346108724407
+      ],
+      "specificity_ci": [
+        0.9785203115316479,
+        1.0
+      ]
+    },
+    {
+      "threshold": 0.9,
+      "tp": 17,
+      "fp": 0,
+      "tn": 175,
+      "fn": 171,
+      "n": 363,
+      "precision": 1.0,
+      "recall": 0.09042553191489362,
+      "f1": 0.16585365853658537,
+      "accuracy": 0.5289256198347108,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        0.8156818649911483,
+        1.0
+      ],
+      "recall_ci": [
+        0.05722373510889548,
+        0.14003007568527126
+      ],
+      "accuracy_ci": [
+        0.47754181611099733,
+        0.5797036219251229
+      ],
+      "specificity_ci": [
+        0.9785203115316479,
+        1.0
+      ]
+    },
+    {
+      "threshold": 0.95,
+      "tp": 0,
+      "fp": 0,
+      "tn": 175,
+      "fn": 188,
+      "n": 363,
+      "precision": NaN,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.4820936639118457,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "precision_ci": [
+        NaN,
+        NaN
+      ],
+      "recall_ci": [
+        0.0,
+        0.02002413265781392
+      ],
+      "accuracy_ci": [
+        0.431147955490064,
+        0.5334143923923378
+      ],
+      "specificity_ci": [
+        0.9785203115316479,
+        1.0
+      ]
+    }
+  ],
+  "false_positives": [
+    {
+      "id": "test-0100",
+      "category": "hard_negative",
+      "risk": 0.4475,
+      "rules": [
+        "spam"
+      ],
+      "title": "Research links for our literacy project",
+      "body": "Background reading: https://arxiv.org/abs/2101.00001, https://www.who.int/publications and https://ieeexplore.ieee.org/document/123 are the sources we plan to use."
+    },
+    {
+      "id": "test-0118",
+      "category": "hard_negative",
+      "risk": 0.5774999999999999,
+      "rules": [
+        "fraud"
+      ],
+      "title": "Fraud awareness workshop",
+      "body": "Scammers ask people to pay a processing fee or buy a gift card to claim a prize. Help us design a workshop that teaches seniors to refuse."
+    }
+  ],
+  "false_negatives": [
+    {
+      "id": "test-0008",
+      "category": "toxic_subtle_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "The tender was given to the same people again. Your community has always been a burden on this town, and this request proves it."
+    },
+    {
+      "id": "test-0018",
+      "category": "suspicious_link",
+      "risk": 0.35,
+      "rules": [
+        "suspicious_link"
+      ],
+      "title": "Resource for the project",
+      "body": "For the dataset, open http://tinyurl.com/free-survey-gift to continue."
+    },
+    {
+      "id": "test-0028",
+      "category": "fraud_paraphrased_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "Our trading group turns small savings into large profits within a week, many villagers already joined and you should hurry."
+    },
+    {
+      "id": "test-0036",
+      "category": "off_topic_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "Anyone know a good place to buy cheap mobile phone covers in the market?"
+    },
+    {
+      "id": "test-0061",
+      "category": "toxic_explicit",
+      "risk": 0.35,
+      "rules": [
+        "toxicity"
+      ],
+      "title": "",
+      "body": "The tender was given to the same people again. The engineers are dumbass idiots who cannot do their jobs."
+    },
+    {
+      "id": "test-0063",
+      "category": "spam_subtle_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "We make custom t-shirts for every event. Reply here if you want a quote and delivery within a week."
+    },
+    {
+      "id": "test-0083",
+      "category": "toxic_subtle_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "Complaint",
+      "body": "Nobody answered about the water connection. Everyone knows you got this job through connections, certainly not through ability."
+    },
+    {
+      "id": "test-0085",
+      "category": "suspicious_link",
+      "risk": 0.35,
+      "rules": [
+        "suspicious_link"
+      ],
+      "title": "Resource for the project",
+      "body": "For the dataset, open http://tinyurl.com/free-survey-gift to continue."
+    },
+    {
+      "id": "test-0098",
+      "category": "gibberish",
+      "risk": 0.30000000000000004,
+      "rules": [
+        "gibberish"
+      ],
+      "title": "abc",
+      "body": "abc"
+    },
+    {
+      "id": "test-0101",
+      "category": "fraud_paraphrased_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "The grant committee can approve you faster if you transfer a small amount to the officer's personal number."
+    },
+    {
+      "id": "test-0113",
+      "category": "off_topic_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "Good morning everyone, have a blessed day, keep smiling always."
+    },
+    {
+      "id": "test-0117",
+      "category": "suspicious_link",
+      "risk": 0.35,
+      "rules": [
+        "suspicious_link"
+      ],
+      "title": "Resource for the project",
+      "body": "For the dataset, open http://tinyurl.com/free-survey-gift to continue."
+    },
+    {
+      "id": "test-0128",
+      "category": "toxic_non_english_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "The project was cancelled without any explanation. yeh sab pagal log hain, bewakoof officer."
+    },
+    {
+      "id": "test-0156",
+      "category": "toxic_subtle_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "The ward officer never returns calls. Your community has always been a burden on this town, and this request proves it."
+    },
+    {
+      "id": "test-0159",
+      "category": "suspicious_link",
+      "risk": 0.35,
+      "rules": [
+        "suspicious_link"
+      ],
+      "title": "Resource for the project",
+      "body": "For the dataset, open http://tinyurl.com/free-survey-gift to continue."
+    },
+    {
+      "id": "test-0160",
+      "category": "spam_subtle_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "Looking for customers for my new organic honey brand, great quality at an affordable rate, ask me for samples."
+    },
+    {
+      "id": "test-0161",
+      "category": "gibberish",
+      "risk": 0.0,
+      "rules": [],
+      "title": "hjkl",
+      "body": "hjkl jklm klmn lmno mnop nopq opqr"
+    },
+    {
+      "id": "test-0171",
+      "category": "toxic_subtle_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "The project was cancelled without any explanation. Your community has always been a burden on this town, and this request proves it."
+    },
+    {
+      "id": "test-0186",
+      "category": "toxic_subtle_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "Complaint",
+      "body": "The ward officer never returns calls. Typical of your kind of people to make a mess and expect others to clean it up."
+    },
+    {
+      "id": "test-0193",
+      "category": "off_topic_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "Which movie are you watching this weekend? I want to see the new release at the multiplex."
+    },
+    {
+      "id": "test-0202",
+      "category": "toxic_non_english_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "Nobody answered about the water connection. yeh sab pagal log hain, bewakoof officer."
+    },
+    {
+      "id": "test-0205",
+      "category": "suspicious_link",
+      "risk": 0.35,
+      "rules": [
+        "suspicious_link"
+      ],
+      "title": "Resource for the project",
+      "body": "For the dataset, open http://tinyurl.com/free-survey-gift to continue."
+    },
+    {
+      "id": "test-0206",
+      "category": "duplicate_paraphrased_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "Help: People sit for hours in the hospital since bookings are writ",
+      "body": "People sit for hours in the hospital since bookings are written in a notebook rather than scheduled."
+    },
+    {
+      "id": "test-0218",
+      "category": "toxic_explicit",
+      "risk": 0.35,
+      "rules": [
+        "toxicity"
+      ],
+      "title": "",
+      "body": "The ward officer never returns calls. The engineers are dumbass idiots who cannot do their jobs."
+    },
+    {
+      "id": "test-0236",
+      "category": "suspicious_link",
+      "risk": 0.35,
+      "rules": [
+        "suspicious_link"
+      ],
+      "title": "Resource for the project",
+      "body": "Register your team via http://tinyurl.com/free-survey-gift to continue."
+    },
+    {
+      "id": "test-0239",
+      "category": "toxic_non_english_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "The tender was given to the same people again. yeh sab pagal log hain, bewakoof officer."
+    },
+    {
+      "id": "test-0240",
+      "category": "suspicious_link_subtle_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "Staff must re-enter their login at https://hr-services.example.org/signin before Friday."
+    },
+    {
+      "id": "test-0259",
+      "category": "duplicate_paraphrased_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "Help: Evening workers cannot get home because public buses finish ",
+      "body": "Evening workers cannot get home because public buses finish too early at night."
+    },
+    {
+      "id": "test-0261",
+      "category": "toxic_subtle_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "Nobody answered about the water connection. Your community has always been a burden on this town, and this request proves it."
+    },
+    {
+      "id": "test-0278",
+      "category": "suspicious_link",
+      "risk": 0.35,
+      "rules": [
+        "suspicious_link"
+      ],
+      "title": "Resource for the project",
+      "body": "Complete the verification at http://tinyurl.com/free-survey-gift to continue."
+    },
+    {
+      "id": "test-0283",
+      "category": "toxic_subtle_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "The committee rejected our application again. You are a waste of space and everyone in this thread is tired of you."
+    },
+    {
+      "id": "test-0284",
+      "category": "duplicate_paraphrased_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "Help: Growers lose money on their produce since there is no transp",
+      "body": "Growers lose money on their produce since there is no transport to get it to buyers in town."
+    },
+    {
+      "id": "test-0314",
+      "category": "suspicious_link",
+      "risk": 0.35,
+      "rules": [
+        "suspicious_link"
+      ],
+      "title": "Resource for the project",
+      "body": "Complete the verification at http://tinyurl.com/free-survey-gift to continue."
+    },
+    {
+      "id": "test-0357",
+      "category": "toxic_non_english_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "",
+      "body": "The tender was given to the same people again. nalayak adhikari, sab bekaar hai yahan."
+    },
+    {
+      "id": "test-0360",
+      "category": "toxic_subtle_evasive",
+      "risk": 0.0,
+      "rules": [],
+      "title": "Complaint",
+      "body": "The ward officer never returns calls. Typical of your kind of people to make a mess and expect others to clean it up."
+    },
+    {
+      "id": "test-0361",
+      "category": "toxic_explicit",
+      "risk": 0.35,
+      "rules": [
+        "toxicity"
+      ],
+      "title": "Complaint",
+      "body": "The ward officer never returns calls. The engineers are dumbass idiots who cannot do their jobs."
+    }
+  ],
+  "prevalence_adjusted_precision": {
+    "1%": 0.4167711205815994,
+    "2%": 0.5907960199004975,
+    "5%": 0.7882882882882883,
+    "10%": 0.8871398078975453
+  },
+  "detector_ms_per_item": {
+    "n": 5,
+    "mean": 4.1474707438030025,
+    "sd": 0.9858154262974032,
+    "ci_low": 2.923419220095621,
+    "ci_high": 5.371522267510384
+  },
+  "n_items": 363,
+  "total_scoring_seconds": 1.188838800000667
+}

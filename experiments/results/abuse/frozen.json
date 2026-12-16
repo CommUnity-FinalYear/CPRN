@@ -1,0 +1,9 @@
+{
+  "frozen_at_utc": "2026-11-18T17:03:53+00:00",
+  "threshold": 0.4,
+  "chosen_on": "dev: highest threshold with F1 within 0.01 of the best dev F1",
+  "detector_sha256": "9ba12d68d0eb8a13f8c7bba889cca2761f24ae6d56cf170f6ad2484e18359153",
+  "test_file_sha256": "cb1b51699a9d878c91590312ca46616d935580fcac933a505199bbf43db815ba",
+  "dev_file_sha256": "33acdd1267f94c02e6fc75b4814c9268bf173839b6cffc9f1964cf445bad0764",
+  "dev_f1_at_threshold": 0.8700564971751413
+}

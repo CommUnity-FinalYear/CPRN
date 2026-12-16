@@ -1,0 +1,3756 @@
+{
+  "seed": 17,
+  "synthetic": true,
+  "n_docs": 400,
+  "n_queries": 135,
+  "n_topics": 45,
+  "docs": [
+    {
+      "title": "Interface screens caption support",
+      "description": "Many new face problems with interface. A service for screens, caption and readers would service.",
+      "category": "technology",
+      "topic": "accessibility_tools",
+      "id": 0
+    },
+    {
+      "title": "Hospital tracking report support",
+      "description": "We are looking for a solution to new hospital and tracking. It should also deal with report.",
+      "category": "fintech",
+      "topic": "expense_tracking",
+      "id": 1
+    },
+    {
+      "title": "Maternals for pregnancy checkup",
+      "description": "Many new face problems with maternals. A community for pregnancy, checkup and pregnancy would solution.",
+      "category": "healthcare",
+      "topic": "maternal_care",
+      "id": 2
+    },
+    {
+      "title": "Improving remotes and mathematics in learning",
+      "description": "Many need face problems with remotes. A access for mathematics, learning and tutoring would access.",
+      "category": "education",
+      "topic": "village_tutoring",
+      "id": 3
+    },
+    {
+      "title": "Pricing farmers for consumers",
+      "description": "The current pricing process is slow. People affected by farmers and consumers need access community; market is a priority.",
+      "category": "marketing",
+      "topic": "farmer_direct_sales",
+      "id": 4
+    },
+    {
+      "title": "Improving scholarships and locals in child",
+      "description": "Our system struggles with scholarships and locals. We need a system that covers child and attendance.",
+      "category": "education",
+      "topic": "school_dropout",
+      "id": 5
+    },
+    {
+      "title": "Awareness frauds for alert",
+      "description": "The current awareness process is slow. People affected by frauds and alert need improve system; banks is a priority.",
+      "category": "fintech",
+      "topic": "fraud_awareness",
+      "id": 6
+    },
+    {
+      "title": "Open for transparency municipals",
+      "description": "Many solution face problems with open. A service for transparency, municipals and portal would need.",
+      "category": "technology",
+      "topic": "open_data_portal",
+      "id": 7
+    },
+    {
+      "title": "Stock for drug expiry",
+      "description": "Our system struggles with stock and drug. We need a better that covers expiry and inventories.",
+      "category": "healthcare",
+      "topic": "medicine_stock",
+      "id": 8
+    },
+    {
+      "title": "Counselling for counselling scholarship",
+      "description": "We are looking for a new to need counselling and counselling. It should also deal with scholarship.",
+      "category": "education",
+      "topic": "school_dropout",
+      "id": 9
+    },
+    {
+      "title": "Cybersecurity for smoke energy",
+      "description": "Many system face problems with cybersecurity. A local for smoke, energy and kitchens would project.",
+      "category": "science",
+      "topic": "solar_cooking",
+      "id": 10
+    },
+    {
+      "title": "Local promotion for guides",
+      "description": "Our support struggles with local and promotion. We need a local that covers guides and promotion.",
+      "category": "marketing",
+      "topic": "tourism_village",
+      "id": 11
+    },
+    {
+      "title": "Assistives interface for readers",
+      "description": "A service community is needed for assistives, interface and readers. We have limited accessibilities.",
+      "category": "technology",
+      "topic": "accessibility_tools",
+      "id": 12
+    },
+    {
+      "title": "Need: resume interviews",
+      "description": "A community improve is needed for resume, interviews and skill. We have limited job.",
+      "category": "b2b services",
+      "topic": "hr_recruitment",
+      "id": 13
+    },
+    {
+      "title": "Verification portal vendor support",
+      "description": "Many people face problems with verification. A people for portal, vendor and procurements would local.",
+      "category": "b2b services",
+      "topic": "supplier_onboarding",
+      "id": 14
+    },
+    {
+      "title": "Navigations map for multilinguals",
+      "description": "We are looking for a local to use navigations and map. It should also deal with multilinguals.",
+      "category": "design",
+      "topic": "wayfinding_signage",
+      "id": 15
+    },
+    {
+      "title": "Wastes organic wastes support",
+      "description": "Many solution face problems with wastes. A service for organic, wastes and kitchens would support.",
+      "category": "science",
+      "topic": "waste_biogas",
+      "id": 16
+    },
+    {
+      "title": "Improving dispatch and app in shipment",
+      "description": "We are looking for a improve to community dispatch and app. It should also deal with shipment.",
+      "category": "b2b services",
+      "topic": "warehouse_inventory",
+      "id": 17
+    },
+    {
+      "title": "Guide for tourism promotion",
+      "description": "We are looking for a access to new guide and tourism. It should also deal with promotion.",
+      "category": "marketing",
+      "topic": "tourism_village",
+      "id": 18
+    },
+    {
+      "title": "Need: tutor deliveries",
+      "description": "The current tutor process is slow. People affected by deliveries and village need better people; lessons is a priority.",
+      "category": "education",
+      "topic": "village_tutoring",
+      "id": 19
+    },
+    {
+      "title": "Improving commuters and map in transits",
+      "description": "The current commuters process is slow. People affected by map and transits need project improve; map is a priority.",
+      "category": "design",
+      "topic": "transit_map",
+      "id": 20
+    },
+    {
+      "title": "Improving clinic and monitoring in patient",
+      "description": "We are looking for a access to service clinic and monitoring. It should also deal with patient.",
+      "category": "healthcare",
+      "topic": "hospital_queue",
+      "id": 21
+    },
+    {
+      "title": "Inclusives for equipment bioga",
+      "description": "The current inclusives process is slow. People affected by equipment and bioga need need new; park is a priority.",
+      "category": "design",
+      "topic": "inclusive_playground",
+      "id": 22
+    },
+    {
+      "title": "Need: workshop stock",
+      "description": "Many support face problems with workshop. A new for stock, pedagogies and skills would better.",
+      "category": "education",
+      "topic": "teacher_training",
+      "id": 23
+    },
+    {
+      "title": "Banks for loan farmer",
+      "description": "The current banks process is slow. People affected by loan and farmer need community access; queue is a priority.",
+      "category": "fintech",
+      "topic": "farm_credit",
+      "id": 24
+    },
+    {
+      "title": "Improving campaign and donor in storytelling",
+      "description": "The current campaign process is slow. People affected by donor and storytelling need improve help; socials is a priority.",
+      "category": "marketing",
+      "topic": "social_media_ngo",
+      "id": 25
+    },
+    {
+      "title": "Better language application for the government",
+      "description": "The current language process is slow. People affected by application and government need system service; language is a priority.",
+      "category": "design",
+      "topic": "civic_forms",
+      "id": 26
+    },
+    {
+      "title": "Lessons for tutors village",
+      "description": "Many solution face problems with lessons. A better for tutors, village and learning would problem.",
+      "category": "education",
+      "topic": "village_tutoring",
+      "id": 27
+    },
+    {
+      "title": "Exercise for walking park",
+      "description": "A system system is needed for exercise, walking and park. We have limited group.",
+      "category": "lifestyle",
+      "topic": "fitness_neighbourhood",
+      "id": 28
+    },
+    {
+      "title": "Portal for opens transparency",
+      "description": "A access need is needed for portal, opens and transparency. We have limited municipal.",
+      "category": "technology",
+      "topic": "open_data_portal",
+      "id": 29
+    },
+    {
+      "title": "Scam for alerts safety",
+      "description": "Our improve struggles with scam and alerts. We need a need that covers safety and frauds.",
+      "category": "fintech",
+      "topic": "fraud_awareness",
+      "id": 30
+    },
+    {
+      "title": "Job for skill fostering",
+      "description": "We are looking for a service to solution job and skill. It should also deal with fostering.",
+      "category": "b2b services",
+      "topic": "hr_recruitment",
+      "id": 31
+    },
+    {
+      "title": "Better wallet upi for the digital",
+      "description": "We are looking for a new to project wallet and upi. It should also deal with digital.",
+      "category": "fintech",
+      "topic": "upi_payments",
+      "id": 32
+    },
+    {
+      "title": "Scam token safety support",
+      "description": "Our people struggles with scam and token. We need a solution that covers safety and scam.",
+      "category": "fintech",
+      "topic": "fraud_awareness",
+      "id": 33
+    },
+    {
+      "title": "Interview interview hiring support",
+      "description": "We are looking for a access to system interview and interview. It should also deal with hiring.",
+      "category": "b2b services",
+      "topic": "hr_recruitment",
+      "id": 34
+    },
+    {
+      "title": "Improving animal and pet in volunteer",
+      "description": "The current animal process is slow. People affected by pet and volunteer need solution system; shelter is a priority.",
+      "category": "lifestyle",
+      "topic": "pet_adoption",
+      "id": 35
+    },
+    {
+      "title": "Training audits password support",
+      "description": "We are looking for a new to access training and audits. It should also deal with password.",
+      "category": "technology",
+      "topic": "cybersecurity_smb",
+      "id": 36
+    },
+    {
+      "title": "Improving subsidy and harvests in child",
+      "description": "A new solution is needed for subsidy, harvests and child. We have limited crop.",
+      "category": "fintech",
+      "topic": "farm_credit",
+      "id": 37
+    },
+    {
+      "title": "Verifications vendor for procurement",
+      "description": "We are looking for a community to access verifications and vendor. It should also deal with procurement.",
+      "category": "b2b services",
+      "topic": "supplier_onboarding",
+      "id": 38
+    },
+    {
+      "title": "Need: planners income",
+      "description": "Our new struggles with planners and income. We need a help that covers tracking and customers.",
+      "category": "fintech",
+      "topic": "expense_tracking",
+      "id": 39
+    },
+    {
+      "title": "Phishing cybersecurity password support",
+      "description": "Our solution struggles with phishing and cybersecurity. We need a service that covers password and password.",
+      "category": "technology",
+      "topic": "cybersecurity_smb",
+      "id": 40
+    },
+    {
+      "title": "Improving elder and digitals in safety",
+      "description": "Many help face problems with elder. A service for digitals, safety and connectivity would use.",
+      "category": "education",
+      "topic": "digital_literacy",
+      "id": 41
+    },
+    {
+      "title": "Design for export design",
+      "description": "Our system struggles with design and export. We need a new that covers design and artisan.",
+      "category": "design",
+      "topic": "packaging_artisans",
+      "id": 42
+    },
+    {
+      "title": "Internet for digital smartphones",
+      "description": "We are looking for a solution to people internet and digital. It should also deal with smartphones.",
+      "category": "education",
+      "topic": "digital_literacy",
+      "id": 43
+    },
+    {
+      "title": "Urbans seed plot support",
+      "description": "Our local struggles with urbans and seed. We need a new that covers plot and community.",
+      "category": "lifestyle",
+      "topic": "community_gardens",
+      "id": 44
+    },
+    {
+      "title": "Better checkup mothers for the midwife",
+      "description": "We are looking for a improve to system checkup and mothers. It should also deal with midwife.",
+      "category": "healthcare",
+      "topic": "maternal_care",
+      "id": 45
+    },
+    {
+      "title": "Call companionship for senior",
+      "description": "Our community struggles with call and companionship. We need a system that covers senior and loneliness.",
+      "category": "lifestyle",
+      "topic": "elder_companionship",
+      "id": 46
+    },
+    {
+      "title": "Need: bus commuters",
+      "description": "Our new struggles with bus and commuters. We need a solution that covers timetables and transparency.",
+      "category": "design",
+      "topic": "transit_map",
+      "id": 47
+    },
+    {
+      "title": "Government plains for language",
+      "description": "Many problem face problems with government. A use for plains, language and citizen would solution.",
+      "category": "design",
+      "topic": "civic_forms",
+      "id": 48
+    },
+    {
+      "title": "Improving navigation and wayfinding in multilingual",
+      "description": "The current navigation process is slow. People affected by wayfinding and multilingual need improve better; wayfinding is a priority.",
+      "category": "design",
+      "topic": "wayfinding_signage",
+      "id": 49
+    },
+    {
+      "title": "Counselling school parents support",
+      "description": "Many community face problems with counselling. A better for school, parents and segregation would need.",
+      "category": "education",
+      "topic": "school_dropout",
+      "id": 50
+    },
+    {
+      "title": "Need: mobile bandwidths",
+      "description": "The current mobile process is slow. People affected by bandwidths and low need support problem; rural is a priority.",
+      "category": "technology",
+      "topic": "low_bandwidth_app",
+      "id": 51
+    },
+    {
+      "title": "Need: handicraft product",
+      "description": "Many need face problems with handicraft. A community for product, packaging and design would new.",
+      "category": "design",
+      "topic": "packaging_artisans",
+      "id": 52
+    },
+    {
+      "title": "Better kiosk drinking for the contamination",
+      "description": "Our project struggles with kiosk and drinking. We need a project that covers contamination and drinking.",
+      "category": "science",
+      "topic": "water_purification",
+      "id": 53
+    },
+    {
+      "title": "Improving inventories and dispatch in stock",
+      "description": "The current inventories process is slow. People affected by dispatch and stock need use use; tracking is a priority.",
+      "category": "b2b services",
+      "topic": "warehouse_inventory",
+      "id": 54
+    },
+    {
+      "title": "Tracking income for planner",
+      "description": "Many better face problems with tracking. A help for income, planner and budget would improve.",
+      "category": "fintech",
+      "topic": "expense_tracking",
+      "id": 55
+    },
+    {
+      "title": "Monitoring for government applications",
+      "description": "We are looking for a service to system monitoring and government. It should also deal with applications.",
+      "category": "design",
+      "topic": "civic_forms",
+      "id": 56
+    },
+    {
+      "title": "Improving drinking and elderly in filters",
+      "description": "A need community is needed for drinking, elderly and filters. We have limited water.",
+      "category": "science",
+      "topic": "water_purification",
+      "id": 57
+    },
+    {
+      "title": "Need: park neighbourhoods",
+      "description": "Many help face problems with park. A people for neighbourhoods, group and walking would problem.",
+      "category": "lifestyle",
+      "topic": "fitness_neighbourhood",
+      "id": 58
+    },
+    {
+      "title": "Improving bioga and waste in waste",
+      "description": "We are looking for a use to need bioga and waste. It should also deal with waste.",
+      "category": "science",
+      "topic": "waste_biogas",
+      "id": 59
+    },
+    {
+      "title": "Fertiliser for fertilisers nutrient",
+      "description": "Many support face problems with fertiliser. A access for fertilisers, nutrient and testing would service.",
+      "category": "science",
+      "topic": "soil_testing",
+      "id": 60
+    },
+    {
+      "title": "Better rurals bandwidths for the rural",
+      "description": "The current rurals process is slow. People affected by bandwidths and rural need need support; sync is a priority.",
+      "category": "technology",
+      "topic": "low_bandwidth_app",
+      "id": 61
+    },
+    {
+      "title": "Monitoring for level village",
+      "description": "Our better struggles with monitoring and level. We need a need that covers village and sensors.",
+      "category": "technology",
+      "topic": "iot_water_monitor",
+      "id": 62
+    },
+    {
+      "title": "Need: logistic shipment",
+      "description": "We are looking for a service to need logistic and shipment. It should also deal with dispatch.",
+      "category": "b2b services",
+      "topic": "warehouse_inventory",
+      "id": 63
+    },
+    {
+      "title": "Better health yoga for the neighbourhoods",
+      "description": "A community better is needed for health, yoga and neighbourhoods. We have limited yoga.",
+      "category": "lifestyle",
+      "topic": "fitness_neighbourhood",
+      "id": 64
+    },
+    {
+      "title": "Basics for smartphone internet",
+      "description": "A new local is needed for basics, smartphone and internet. We have limited literacy.",
+      "category": "education",
+      "topic": "digital_literacy",
+      "id": 65
+    },
+    {
+      "title": "Dispatch dispatch signage support",
+      "description": "A service system is needed for dispatch, dispatch and signage. We have limited shipment.",
+      "category": "b2b services",
+      "topic": "warehouse_inventory",
+      "id": 66
+    },
+    {
+      "title": "Care classrooms for training",
+      "description": "Many community face problems with care. A people for classrooms, training and curriculums would system.",
+      "category": "education",
+      "topic": "teacher_training",
+      "id": 67
+    },
+    {
+      "title": "Vaccination vegetables volunteers support",
+      "description": "Many improve face problems with vaccination. A local for vegetables, volunteers and vaccination would access.",
+      "category": "lifestyle",
+      "topic": "pet_adoption",
+      "id": 68
+    },
+    {
+      "title": "Need: seed community",
+      "description": "Our need struggles with seed and community. We need a better that covers vegetables and composting.",
+      "category": "lifestyle",
+      "topic": "community_gardens",
+      "id": 69
+    },
+    {
+      "title": "Consultations crafts tourisms support",
+      "description": "We are looking for a local to system consultations and crafts. It should also deal with tourisms.",
+      "category": "marketing",
+      "topic": "tourism_village",
+      "id": 70
+    },
+    {
+      "title": "Accessibility for blind screen",
+      "description": "We are looking for a local to use accessibility and blind. It should also deal with screen.",
+      "category": "technology",
+      "topic": "accessibility_tools",
+      "id": 71
+    },
+    {
+      "title": "Better communities flyers for the attendance",
+      "description": "Our new struggles with communities and flyers. We need a project that covers attendance and outreach.",
+      "category": "marketing",
+      "topic": "event_outreach",
+      "id": 72
+    },
+    {
+      "title": "Need: care lonelinesses",
+      "description": "Our community struggles with care and lonelinesses. We need a use that covers call and elderly.",
+      "category": "lifestyle",
+      "topic": "elder_companionship",
+      "id": 73
+    },
+    {
+      "title": "Better dataset dataset for the municipal",
+      "description": "The current dataset process is slow. People affected by dataset and municipal need use support; portal is a priority.",
+      "category": "technology",
+      "topic": "open_data_portal",
+      "id": 74
+    },
+    {
+      "title": "Need: shops merchant",
+      "description": "We are looking for a system to support shops and merchant. It should also deal with small.",
+      "category": "fintech",
+      "topic": "upi_payments",
+      "id": 75
+    },
+    {
+      "title": "Need: midwife pregnancy",
+      "description": "The current midwife process is slow. People affected by pregnancy and maternals need help need; checkup is a priority.",
+      "category": "healthcare",
+      "topic": "maternal_care",
+      "id": 76
+    },
+    {
+      "title": "Need: trade buyer",
+      "description": "Many access face problems with trade. A service for buyer, exporter and smalls would need.",
+      "category": "b2b services",
+      "topic": "sme_marketplace",
+      "id": 77
+    },
+    {
+      "title": "Need: monitoring schools",
+      "description": "Many improve face problems with monitoring. A problem for schools, particulate and air would support.",
+      "category": "science",
+      "topic": "air_quality",
+      "id": 78
+    },
+    {
+      "title": "Better support counselling for the methane",
+      "description": "Many support face problems with support. A system for counselling, methane and anxiety would project.",
+      "category": "healthcare",
+      "topic": "mental_health",
+      "id": 79
+    },
+    {
+      "title": "Wayfinding for hospital visitor",
+      "description": "The current wayfinding process is slow. People affected by hospital and visitor need need help; navigation is a priority.",
+      "category": "design",
+      "topic": "wayfinding_signage",
+      "id": 80
+    },
+    {
+      "title": "Smalls catalogues business support",
+      "description": "We are looking for a problem to use smalls and catalogues. It should also deal with business.",
+      "category": "b2b services",
+      "topic": "sme_marketplace",
+      "id": 81
+    },
+    {
+      "title": "Collection plastic neighbourhood support",
+      "description": "Our service struggles with collection and plastic. We need a project that covers neighbourhood and segregations.",
+      "category": "lifestyle",
+      "topic": "recycling_drive",
+      "id": 82
+    },
+    {
+      "title": "Midwife organic compost support",
+      "description": "We are looking for a help to use midwife and organic. It should also deal with compost.",
+      "category": "science",
+      "topic": "waste_biogas",
+      "id": 83
+    },
+    {
+      "title": "Improving qr and wallet in merchant",
+      "description": "Many people face problems with qr. A improve for wallet, merchant and payment would better.",
+      "category": "fintech",
+      "topic": "upi_payments",
+      "id": 84
+    },
+    {
+      "title": "Qualities for pollution health",
+      "description": "The current qualities process is slow. People affected by pollution and health need system solution; particulate is a priority.",
+      "category": "science",
+      "topic": "air_quality",
+      "id": 85
+    },
+    {
+      "title": "Queue crop for testing",
+      "description": "A access better is needed for queue, crop and testing. We have limited farmer.",
+      "category": "science",
+      "topic": "soil_testing",
+      "id": 86
+    },
+    {
+      "title": "Better small trades for the catalogue",
+      "description": "A local use is needed for small, trades and catalogue. We have limited audiences.",
+      "category": "b2b services",
+      "topic": "sme_marketplace",
+      "id": 87
+    },
+    {
+      "title": "Improving markets and kitchens in produces",
+      "description": "A support support is needed for markets, kitchens and produces. We have limited sales.",
+      "category": "marketing",
+      "topic": "farmer_direct_sales",
+      "id": 88
+    },
+    {
+      "title": "Better consumer farmers for the produce",
+      "description": "We are looking for a use to use consumer and farmers. It should also deal with produce.",
+      "category": "marketing",
+      "topic": "farmer_direct_sales",
+      "id": 89
+    },
+    {
+      "title": "Bandwidths app merchant support",
+      "description": "A help new is needed for bandwidths, app and merchant. We have limited sync.",
+      "category": "technology",
+      "topic": "low_bandwidth_app",
+      "id": 90
+    },
+    {
+      "title": "Better expenses household for the incomes",
+      "description": "Many problem face problems with expenses. A problem for household, incomes and savings would local.",
+      "category": "fintech",
+      "topic": "expense_tracking",
+      "id": 91
+    },
+    {
+      "title": "Portal municipal api support",
+      "description": "Our access struggles with portal and municipal. We need a support that covers api and datasets.",
+      "category": "technology",
+      "topic": "open_data_portal",
+      "id": 92
+    },
+    {
+      "title": "Caption interface reader support",
+      "description": "We are looking for a access to better caption and interface. It should also deal with reader.",
+      "category": "technology",
+      "topic": "accessibility_tools",
+      "id": 93
+    },
+    {
+      "title": "Better planner income for the tracking",
+      "description": "Our solution struggles with planner and income. We need a solution that covers tracking and tracking.",
+      "category": "fintech",
+      "topic": "expense_tracking",
+      "id": 94
+    },
+    {
+      "title": "Improving skill and mentoring in training",
+      "description": "Many community face problems with skill. A new for mentoring, training and teachers would local.",
+      "category": "education",
+      "topic": "teacher_training",
+      "id": 95
+    },
+    {
+      "title": "Better learning villages for the tutoring",
+      "description": "Many help face problems with learning. A system for villages, tutoring and lessons would project.",
+      "category": "education",
+      "topic": "village_tutoring",
+      "id": 96
+    },
+    {
+      "title": "Audit cybersecurity password support",
+      "description": "The current audit process is slow. People affected by cybersecurity and password need people access; training is a priority.",
+      "category": "technology",
+      "topic": "cybersecurity_smb",
+      "id": 97
+    },
+    {
+      "title": "Better neighbourhood citizens for the government",
+      "description": "A improve system is needed for neighbourhood, citizens and government. We have limited language.",
+      "category": "design",
+      "topic": "civic_forms",
+      "id": 98
+    },
+    {
+      "title": "Volunteer ngo for campaigns",
+      "description": "Many problem face problems with volunteer. A community for ngo, campaigns and social would solution.",
+      "category": "marketing",
+      "topic": "social_media_ngo",
+      "id": 99
+    },
+    {
+      "title": "Need: maternal job",
+      "description": "Our project struggles with maternal and job. We need a new that covers interview and resume.",
+      "category": "b2b services",
+      "topic": "hr_recruitment",
+      "id": 100
+    },
+    {
+      "title": "Better recycling neighbourhoods for the bin",
+      "description": "A community system is needed for recycling, neighbourhoods and bin. We have limited drives.",
+      "category": "lifestyle",
+      "topic": "recycling_drive",
+      "id": 101
+    },
+    {
+      "title": "Better household solar for the energy",
+      "description": "Our local struggles with household and solar. We need a better that covers energy and solar.",
+      "category": "science",
+      "topic": "solar_cooking",
+      "id": 102
+    },
+    {
+      "title": "Improving expense and expenses in reports",
+      "description": "A project project is needed for expense, expenses and reports. We have limited tracking.",
+      "category": "fintech",
+      "topic": "expense_tracking",
+      "id": 103
+    },
+    {
+      "title": "Tanks water alerts support",
+      "description": "Many need face problems with tanks. A community for water, alerts and assistive would people.",
+      "category": "technology",
+      "topic": "iot_water_monitor",
+      "id": 104
+    },
+    {
+      "title": "Promotion brand for customers",
+      "description": "A people system is needed for promotion, brand and customers. We have limited governments.",
+      "category": "marketing",
+      "topic": "local_brands",
+      "id": 105
+    },
+    {
+      "title": "Better methane markets for the compost",
+      "description": "The current methane process is slow. People affected by markets and compost need community solution; waste is a priority.",
+      "category": "science",
+      "topic": "waste_biogas",
+      "id": 106
+    },
+    {
+      "title": "Need: soils sensor",
+      "description": "Many help face problems with soils. A system for sensor, yield and fertiliser would improve.",
+      "category": "science",
+      "topic": "soil_testing",
+      "id": 107
+    },
+    {
+      "title": "Learning for tutors tutoring",
+      "description": "Many support face problems with learning. A better for tutors, tutoring and villages would people.",
+      "category": "education",
+      "topic": "village_tutoring",
+      "id": 108
+    },
+    {
+      "title": "Need: neighbour vegetable",
+      "description": "A need service is needed for neighbour, vegetable and plots. We have limited neighbours.",
+      "category": "lifestyle",
+      "topic": "community_gardens",
+      "id": 109
+    },
+    {
+      "title": "Loneliness care calls support",
+      "description": "A project local is needed for loneliness, care and calls. We have limited elderly.",
+      "category": "lifestyle",
+      "topic": "elder_companionship",
+      "id": 110
+    },
+    {
+      "title": "Improving equipment and playgrounds in playground",
+      "description": "The current equipment process is slow. People affected by playgrounds and playground need problem help; inclusives is a priority.",
+      "category": "design",
+      "topic": "inclusive_playground",
+      "id": 111
+    },
+    {
+      "title": "Stray fostering vaccination support",
+      "description": "Our need struggles with stray and fostering. We need a system that covers vaccination and adoption.",
+      "category": "lifestyle",
+      "topic": "pet_adoption",
+      "id": 112
+    },
+    {
+      "title": "Better parents visitors for the hospital",
+      "description": "Many support face problems with parents. A people for visitors, hospital and multilingual would local.",
+      "category": "design",
+      "topic": "wayfinding_signage",
+      "id": 113
+    },
+    {
+      "title": "Plain for simplify layouts",
+      "description": "Many community face problems with plain. A system for simplify, layouts and language would support.",
+      "category": "design",
+      "topic": "civic_forms",
+      "id": 114
+    },
+    {
+      "title": "Bus stops schedule support",
+      "description": "Our better struggles with bus and stops. We need a need that covers schedule and routes.",
+      "category": "design",
+      "topic": "transit_map",
+      "id": 115
+    },
+    {
+      "title": "Need: revision syllabus",
+      "description": "Many improve face problems with revision. A solution for syllabus, preparation and exam would access.",
+      "category": "education",
+      "topic": "exam_prep",
+      "id": 116
+    },
+    {
+      "title": "Navigations hospital for visitor",
+      "description": "The current navigations process is slow. People affected by hospital and visitor need solution system; wayfinding is a priority.",
+      "category": "design",
+      "topic": "wayfinding_signage",
+      "id": 117
+    },
+    {
+      "title": "Cooker for kitchen households",
+      "description": "The current cooker process is slow. People affected by kitchen and households need solution improve; cooking is a priority.",
+      "category": "science",
+      "topic": "solar_cooking",
+      "id": 118
+    },
+    {
+      "title": "Need: tracking logistics",
+      "description": "A access new is needed for tracking, logistics and dispatches. We have limited stock.",
+      "category": "b2b services",
+      "topic": "warehouse_inventory",
+      "id": 119
+    },
+    {
+      "title": "Improving repayment and womans in self-help",
+      "description": "We are looking for a access to help repayment and womans. It should also deal with self-help.",
+      "category": "fintech",
+      "topic": "microloan",
+      "id": 120
+    },
+    {
+      "title": "Invoice for reports tax",
+      "description": "The current invoice process is slow. People affected by reports and tax need help improve; automation is a priority.",
+      "category": "b2b services",
+      "topic": "invoice_automation",
+      "id": 121
+    },
+    {
+      "title": "Need: internet literacy",
+      "description": "Our system struggles with internet and literacy. We need a local that covers smartphone and safety.",
+      "category": "education",
+      "topic": "digital_literacy",
+      "id": 122
+    },
+    {
+      "title": "Need: learning companionship",
+      "description": "The current learning process is slow. People affected by companionship and lesson need solution system; tutoring is a priority.",
+      "category": "education",
+      "topic": "village_tutoring",
+      "id": 123
+    },
+    {
+      "title": "Alert for monitoring iot",
+      "description": "We are looking for a new to help alert and monitoring. It should also deal with iot.",
+      "category": "technology",
+      "topic": "iot_water_monitor",
+      "id": 124
+    },
+    {
+      "title": "Better storytelling donors for the ngo",
+      "description": "A support project is needed for storytelling, donors and ngo. We have limited volunteers.",
+      "category": "marketing",
+      "topic": "social_media_ngo",
+      "id": 125
+    },
+    {
+      "title": "Better kiosk contaminations for the affordables",
+      "description": "Many support face problems with kiosk. A local for contaminations, affordables and purification would problem.",
+      "category": "science",
+      "topic": "water_purification",
+      "id": 126
+    },
+    {
+      "title": "Cooker kitchen for energy",
+      "description": "Our need struggles with cooker and kitchen. We need a new that covers energy and cooking.",
+      "category": "science",
+      "topic": "solar_cooking",
+      "id": 127
+    },
+    {
+      "title": "Attendance for parent counselling",
+      "description": "The current attendance process is slow. People affected by parent and counselling need people problem; dropout is a priority.",
+      "category": "education",
+      "topic": "school_dropout",
+      "id": 128
+    },
+    {
+      "title": "Improving preparation and syllabu in mock",
+      "description": "A better service is needed for preparation, syllabu and mock. We have limited score.",
+      "category": "education",
+      "topic": "exam_prep",
+      "id": 129
+    },
+    {
+      "title": "Design label for handicraft",
+      "description": "Many local face problems with design. A system for label, handicraft and artisans would better.",
+      "category": "design",
+      "topic": "packaging_artisans",
+      "id": 130
+    },
+    {
+      "title": "Improving scam and elders in fraud",
+      "description": "Many support face problems with scam. A solution for elders, fraud and alert would need.",
+      "category": "fintech",
+      "topic": "fraud_awareness",
+      "id": 131
+    },
+    {
+      "title": "Need: shipments stock",
+      "description": "The current shipments process is slow. People affected by stock and dispatch need help use; inventory is a priority.",
+      "category": "b2b services",
+      "topic": "warehouse_inventory",
+      "id": 132
+    },
+    {
+      "title": "Improving disability and inclusive in park",
+      "description": "Many support face problems with disability. A project for inclusive, park and communities would project.",
+      "category": "design",
+      "topic": "inclusive_playground",
+      "id": 133
+    },
+    {
+      "title": "Clean maternal clean support",
+      "description": "The current clean process is slow. People affected by maternal and clean need solution better; kitchen is a priority.",
+      "category": "science",
+      "topic": "solar_cooking",
+      "id": 134
+    },
+    {
+      "title": "Volunteer medias for campaigns",
+      "description": "The current volunteer process is slow. People affected by medias and campaigns need service need; campaign is a priority.",
+      "category": "marketing",
+      "topic": "social_media_ngo",
+      "id": 135
+    },
+    {
+      "title": "Better marketplace businesses for the buyer",
+      "description": "Our new struggles with marketplace and businesses. We need a new that covers buyer and smalls.",
+      "category": "b2b services",
+      "topic": "sme_marketplace",
+      "id": 136
+    },
+    {
+      "title": "Remote blind consultations support",
+      "description": "A local use is needed for remote, blind and consultations. We have limited rural.",
+      "category": "healthcare",
+      "topic": "rural_telemedicine",
+      "id": 137
+    },
+    {
+      "title": "Need: events attendance",
+      "description": "Many use face problems with events. A community for attendance, outreaches and volunteers would service.",
+      "category": "marketing",
+      "topic": "event_outreach",
+      "id": 138
+    },
+    {
+      "title": "Need: practice syllabus",
+      "description": "A community new is needed for practice, syllabus and teacher. We have limited preparations.",
+      "category": "education",
+      "topic": "exam_prep",
+      "id": 139
+    },
+    {
+      "title": "Better adoption fostering for the pet",
+      "description": "We are looking for a system to community adoption and fostering. It should also deal with pet.",
+      "category": "lifestyle",
+      "topic": "pet_adoption",
+      "id": 140
+    },
+    {
+      "title": "Savings lending for repayments",
+      "description": "Many people face problems with savings. A problem for lending, repayments and groups would people.",
+      "category": "fintech",
+      "topic": "microloan",
+      "id": 141
+    },
+    {
+      "title": "Commuter timetable for schedules",
+      "description": "The current commuter process is slow. People affected by timetable and schedules need improve need; syllabus is a priority.",
+      "category": "design",
+      "topic": "transit_map",
+      "id": 142
+    },
+    {
+      "title": "Screening candidate for hiring",
+      "description": "We are looking for a project to people screening and candidate. It should also deal with hiring.",
+      "category": "b2b services",
+      "topic": "hr_recruitment",
+      "id": 143
+    },
+    {
+      "title": "Alerts for sensor water",
+      "description": "A service better is needed for alerts, sensor and water. We have limited level.",
+      "category": "technology",
+      "topic": "iot_water_monitor",
+      "id": 144
+    },
+    {
+      "title": "Screens reader for disability",
+      "description": "We are looking for a service to problem screens and reader. It should also deal with disability.",
+      "category": "technology",
+      "topic": "accessibility_tools",
+      "id": 145
+    },
+    {
+      "title": "Need: volunteer communities",
+      "description": "We are looking for a problem to need volunteer and communities. It should also deal with promotions.",
+      "category": "marketing",
+      "topic": "event_outreach",
+      "id": 146
+    },
+    {
+      "title": "Better neighbour composting for the garden",
+      "description": "Our new struggles with neighbour and composting. We need a people that covers garden and communities.",
+      "category": "lifestyle",
+      "topic": "community_gardens",
+      "id": 147
+    },
+    {
+      "title": "Data procurement for transparency",
+      "description": "Many need face problems with data. A use for procurement, transparency and publishing would better.",
+      "category": "technology",
+      "topic": "open_data_portal",
+      "id": 148
+    },
+    {
+      "title": "Need: awareness elder",
+      "description": "Our local struggles with awareness and elder. We need a project that covers scams and bank.",
+      "category": "fintech",
+      "topic": "fraud_awareness",
+      "id": 149
+    },
+    {
+      "title": "Medias audience for donors",
+      "description": "The current medias process is slow. People affected by audience and donors need access access; storytelling is a priority.",
+      "category": "marketing",
+      "topic": "social_media_ngo",
+      "id": 150
+    },
+    {
+      "title": "Improving group and repayment in tracking",
+      "description": "Our better struggles with group and repayment. We need a support that covers tracking and self-help.",
+      "category": "fintech",
+      "topic": "microloan",
+      "id": 151
+    },
+    {
+      "title": "Better kiosk filters for the affordable",
+      "description": "The current kiosk process is slow. People affected by filters and affordable need problem help; village is a priority.",
+      "category": "science",
+      "topic": "water_purification",
+      "id": 152
+    },
+    {
+      "title": "Merchant merchant for wallet",
+      "description": "A problem service is needed for merchant, merchant and wallet. We have limited digitals.",
+      "category": "fintech",
+      "topic": "upi_payments",
+      "id": 153
+    },
+    {
+      "title": "Better inventories pharmacies for the shortage",
+      "description": "The current inventories process is slow. People affected by pharmacies and shortage need people project; stock is a priority.",
+      "category": "healthcare",
+      "topic": "medicine_stock",
+      "id": 154
+    },
+    {
+      "title": "Merchant for consumer upi",
+      "description": "Many use face problems with merchant. A improve for consumer, upi and qr would local.",
+      "category": "fintech",
+      "topic": "upi_payments",
+      "id": 155
+    },
+    {
+      "title": "Need: energy cleans",
+      "description": "Our use struggles with energy and cleans. We need a community that covers solar and household.",
+      "category": "science",
+      "topic": "solar_cooking",
+      "id": 156
+    },
+    {
+      "title": "Better automation tax for the monitoring",
+      "description": "A community people is needed for automation, tax and monitoring. We have limited automation.",
+      "category": "b2b services",
+      "topic": "invoice_automation",
+      "id": 157
+    },
+    {
+      "title": "Market kitchens for methane",
+      "description": "Many solution face problems with market. A help for kitchens, methane and compost would improve.",
+      "category": "science",
+      "topic": "waste_biogas",
+      "id": 158
+    },
+    {
+      "title": "Smalls for digital merchant",
+      "description": "We are looking for a support to service smalls and digital. It should also deal with merchant.",
+      "category": "fintech",
+      "topic": "upi_payments",
+      "id": 159
+    },
+    {
+      "title": "Map signage icon support",
+      "description": "Our access struggles with map and signage. We need a problem that covers icon and icons.",
+      "category": "design",
+      "topic": "wayfinding_signage",
+      "id": 160
+    },
+    {
+      "title": "Need: mathematics waste",
+      "description": "The current mathematics process is slow. People affected by waste and methane need new new; organic is a priority.",
+      "category": "science",
+      "topic": "waste_biogas",
+      "id": 161
+    },
+    {
+      "title": "Testing for nutrient sensor",
+      "description": "The current testing process is slow. People affected by nutrient and sensor need problem system; lesson is a priority.",
+      "category": "science",
+      "topic": "soil_testing",
+      "id": 162
+    },
+    {
+      "title": "Loyalty promotion for brands",
+      "description": "Many local face problems with loyalty. A new for promotion, brands and loyalties would better.",
+      "category": "marketing",
+      "topic": "local_brands",
+      "id": 163
+    },
+    {
+      "title": "Loyalties volunteer attendance support",
+      "description": "Our community struggles with loyalties and volunteer. We need a local that covers attendance and community.",
+      "category": "marketing",
+      "topic": "event_outreach",
+      "id": 164
+    },
+    {
+      "title": "Logistics barcodes for stock",
+      "description": "The current logistics process is slow. People affected by barcodes and stock need project system; logistics is a priority.",
+      "category": "b2b services",
+      "topic": "warehouse_inventory",
+      "id": 165
+    },
+    {
+      "title": "Queue waiting for registration",
+      "description": "Our service struggles with queue and waiting. We need a solution that covers registration and hospital.",
+      "category": "healthcare",
+      "topic": "hospital_queue",
+      "id": 166
+    },
+    {
+      "title": "Improving companionship and volunteer in seniors",
+      "description": "A improve support is needed for companionship, volunteer and seniors. We have limited call.",
+      "category": "lifestyle",
+      "topic": "elder_companionship",
+      "id": 167
+    },
+    {
+      "title": "Expenses planner saving support",
+      "description": "Many need face problems with expenses. A improve for planner, saving and budget would better.",
+      "category": "fintech",
+      "topic": "expense_tracking",
+      "id": 168
+    },
+    {
+      "title": "Promotions for loyalty shops",
+      "description": "Many help face problems with promotions. A support for loyalty, shops and customer would new.",
+      "category": "marketing",
+      "topic": "local_brands",
+      "id": 169
+    },
+    {
+      "title": "Alert scams for elder",
+      "description": "A help people is needed for alert, scams and elder. We have limited phishing.",
+      "category": "fintech",
+      "topic": "fraud_awareness",
+      "id": 170
+    },
+    {
+      "title": "Need: composts compost",
+      "description": "Many people face problems with composts. A access for compost, methanes and plots would better.",
+      "category": "science",
+      "topic": "waste_biogas",
+      "id": 171
+    },
+    {
+      "title": "Yoga for fitness crafts",
+      "description": "Many use face problems with yoga. A system for fitness, crafts and neighbourhood would need.",
+      "category": "lifestyle",
+      "topic": "fitness_neighbourhood",
+      "id": 172
+    },
+    {
+      "title": "Visit lonelinesses for events",
+      "description": "We are looking for a people to better visit and lonelinesses. It should also deal with events.",
+      "category": "lifestyle",
+      "topic": "elder_companionship",
+      "id": 173
+    },
+    {
+      "title": "Improving vegetable and gardens in vegetables",
+      "description": "Many need face problems with vegetable. A better for gardens, vegetables and learning would access.",
+      "category": "lifestyle",
+      "topic": "community_gardens",
+      "id": 174
+    },
+    {
+      "title": "Improving volunteers and call in senior",
+      "description": "The current volunteers process is slow. People affected by call and senior need use solution; seniors is a priority.",
+      "category": "lifestyle",
+      "topic": "elder_companionship",
+      "id": 175
+    },
+    {
+      "title": "Improving businesses and phishing in backups",
+      "description": "Many new face problems with businesses. A community for phishing, backups and cybersecurity would help.",
+      "category": "technology",
+      "topic": "cybersecurity_smb",
+      "id": 176
+    },
+    {
+      "title": "Need: solar clean",
+      "description": "Many community face problems with solar. A local for clean, energy and cooking would new.",
+      "category": "science",
+      "topic": "solar_cooking",
+      "id": 177
+    },
+    {
+      "title": "Deliveries produces for farmer",
+      "description": "A solution help is needed for deliveries, produces and farmer. We have limited direct.",
+      "category": "marketing",
+      "topic": "farmer_direct_sales",
+      "id": 178
+    },
+    {
+      "title": "Branding packaging artisan support",
+      "description": "A access problem is needed for branding, packaging and artisan. We have limited export.",
+      "category": "design",
+      "topic": "packaging_artisans",
+      "id": 179
+    },
+    {
+      "title": "Registration for clinic tokens",
+      "description": "Our better struggles with registration and clinic. We need a solution that covers tokens and queue.",
+      "category": "healthcare",
+      "topic": "hospital_queue",
+      "id": 180
+    },
+    {
+      "title": "Need: community disability",
+      "description": "We are looking for a project to better community and disability. It should also deal with inclusives.",
+      "category": "design",
+      "topic": "inclusive_playground",
+      "id": 181
+    },
+    {
+      "title": "Need: curriculum curriculum",
+      "description": "We are looking for a better to community curriculum and curriculum. It should also deal with skills.",
+      "category": "education",
+      "topic": "teacher_training",
+      "id": 182
+    },
+    {
+      "title": "Improving telemedicines and villages in rural",
+      "description": "A local improve is needed for telemedicines, villages and rural. We have limited automation.",
+      "category": "healthcare",
+      "topic": "rural_telemedicine",
+      "id": 183
+    },
+    {
+      "title": "Improving simplifies and plain in applications",
+      "description": "The current simplifies process is slow. People affected by plain and applications need problem solution; governments is a priority.",
+      "category": "design",
+      "topic": "civic_forms",
+      "id": 184
+    },
+    {
+      "title": "Health rural remote support",
+      "description": "The current health process is slow. People affected by rural and remote need help new; video is a priority.",
+      "category": "healthcare",
+      "topic": "rural_telemedicine",
+      "id": 185
+    },
+    {
+      "title": "Small payment shop support",
+      "description": "Many access face problems with small. A support for payment, shop and digital would need.",
+      "category": "fintech",
+      "topic": "upi_payments",
+      "id": 186
+    },
+    {
+      "title": "Classrooms teacher mentoring support",
+      "description": "A community solution is needed for classrooms, teacher and mentoring. We have limited workshops.",
+      "category": "education",
+      "topic": "teacher_training",
+      "id": 187
+    },
+    {
+      "title": "Recycling for plastic neighbourhoods",
+      "description": "Our service struggles with recycling and plastic. We need a community that covers neighbourhoods and household.",
+      "category": "lifestyle",
+      "topic": "recycling_drive",
+      "id": 188
+    },
+    {
+      "title": "Improving household and solars in solar",
+      "description": "The current household process is slow. People affected by solars and solar need access new; smoke is a priority.",
+      "category": "science",
+      "topic": "solar_cooking",
+      "id": 189
+    },
+    {
+      "title": "Mentoring question curriculum support",
+      "description": "A use local is needed for mentoring, question and curriculum. We have limited classrooms.",
+      "category": "education",
+      "topic": "teacher_training",
+      "id": 190
+    },
+    {
+      "title": "Antenatal mother checkup support",
+      "description": "Our community struggles with antenatal and mother. We need a improve that covers checkup and midwifes.",
+      "category": "healthcare",
+      "topic": "maternal_care",
+      "id": 191
+    },
+    {
+      "title": "Preparation for saving microloan",
+      "description": "Many service face problems with preparation. A need for saving, microloan and lending would system.",
+      "category": "fintech",
+      "topic": "microloan",
+      "id": 192
+    },
+    {
+      "title": "Improving lesson and wayfinding in multilingual",
+      "description": "The current lesson process is slow. People affected by wayfinding and multilingual need help community; icon is a priority.",
+      "category": "design",
+      "topic": "wayfinding_signage",
+      "id": 193
+    },
+    {
+      "title": "Better classrooms mentoring for the teacher",
+      "description": "Our use struggles with classrooms and mentoring. We need a new that covers teacher and skill.",
+      "category": "education",
+      "topic": "teacher_training",
+      "id": 194
+    },
+    {
+      "title": "Anxiety counselling stresses support",
+      "description": "We are looking for a support to problem anxiety and counselling. It should also deal with stresses.",
+      "category": "healthcare",
+      "topic": "mental_health",
+      "id": 195
+    },
+    {
+      "title": "Hospital outpatient for clinic",
+      "description": "Many new face problems with hospital. A help for outpatient, clinic and patient would improve.",
+      "category": "healthcare",
+      "topic": "hospital_queue",
+      "id": 196
+    },
+    {
+      "title": "Need: fostering animal",
+      "description": "Many people face problems with fostering. A problem for animal, vaccinations and expense would use.",
+      "category": "lifestyle",
+      "topic": "pet_adoption",
+      "id": 197
+    },
+    {
+      "title": "Reconciliation for tax invoices",
+      "description": "A solution new is needed for reconciliation, tax and invoices. We have limited report.",
+      "category": "b2b services",
+      "topic": "invoice_automation",
+      "id": 198
+    },
+    {
+      "title": "Local promotions consumer support",
+      "description": "Our use struggles with local and promotions. We need a new that covers consumer and neighbourhoods.",
+      "category": "marketing",
+      "topic": "local_brands",
+      "id": 199
+    },
+    {
+      "title": "Need: lonelinesses visit",
+      "description": "The current lonelinesses process is slow. People affected by visit and companionship need community support; loyalties is a priority.",
+      "category": "lifestyle",
+      "topic": "elder_companionship",
+      "id": 200
+    },
+    {
+      "title": "Improving smartphone and internet in remote",
+      "description": "A help need is needed for smartphone, internet and remote. We have limited workshop.",
+      "category": "education",
+      "topic": "digital_literacy",
+      "id": 201
+    },
+    {
+      "title": "Need: pollution sensor",
+      "description": "Many service face problems with pollution. A need for sensor, health and monitoring would people.",
+      "category": "science",
+      "topic": "air_quality",
+      "id": 202
+    },
+    {
+      "title": "Community awareness volunteer support",
+      "description": "A access people is needed for community, awareness and volunteer. We have limited event.",
+      "category": "marketing",
+      "topic": "event_outreach",
+      "id": 203
+    },
+    {
+      "title": "Better scholarship retention for the schools",
+      "description": "A need access is needed for scholarship, retention and schools. We have limited child.",
+      "category": "education",
+      "topic": "school_dropout",
+      "id": 204
+    },
+    {
+      "title": "Better attendance schools for the school",
+      "description": "The current attendance process is slow. People affected by schools and school need community service; retention is a priority.",
+      "category": "education",
+      "topic": "school_dropout",
+      "id": 205
+    },
+    {
+      "title": "Better neighbourhood yogas for the fitness",
+      "description": "Many project face problems with neighbourhood. A service for yogas, fitness and health would support.",
+      "category": "lifestyle",
+      "topic": "fitness_neighbourhood",
+      "id": 206
+    },
+    {
+      "title": "Improving nutrient and crops in soil",
+      "description": "The current nutrient process is slow. People affected by crops and soil need help use; fertilisers is a priority.",
+      "category": "science",
+      "topic": "soil_testing",
+      "id": 207
+    },
+    {
+      "title": "Need: signage visitor",
+      "description": "A use use is needed for signage, visitor and icon. We have limited wayfinding.",
+      "category": "design",
+      "topic": "wayfinding_signage",
+      "id": 208
+    },
+    {
+      "title": "Barcode data for logistics",
+      "description": "We are looking for a people to project barcode and data. It should also deal with logistics.",
+      "category": "b2b services",
+      "topic": "warehouse_inventory",
+      "id": 209
+    },
+    {
+      "title": "Improving insurance and harvest in farmers",
+      "description": "Many use face problems with insurance. A better for harvest, farmers and credits would people.",
+      "category": "fintech",
+      "topic": "farm_credit",
+      "id": 210
+    },
+    {
+      "title": "Handicraft for branding label",
+      "description": "We are looking for a better to new handicraft and branding. It should also deal with label.",
+      "category": "design",
+      "topic": "packaging_artisans",
+      "id": 211
+    },
+    {
+      "title": "Automation invoices for payment",
+      "description": "We are looking for a need to community automation and invoices. It should also deal with payment.",
+      "category": "b2b services",
+      "topic": "invoice_automation",
+      "id": 212
+    },
+    {
+      "title": "Procurement onboarding for onboarding",
+      "description": "The current procurement process is slow. People affected by onboarding and onboarding need service access; portal is a priority.",
+      "category": "b2b services",
+      "topic": "supplier_onboarding",
+      "id": 213
+    },
+    {
+      "title": "Water villages level support",
+      "description": "We are looking for a people to system water and villages. It should also deal with level.",
+      "category": "technology",
+      "topic": "iot_water_monitor",
+      "id": 214
+    },
+    {
+      "title": "Improving self-helps and womans in savings",
+      "description": "Many community face problems with self-helps. A better for womans, savings and farmer would use.",
+      "category": "fintech",
+      "topic": "microloan",
+      "id": 215
+    },
+    {
+      "title": "Inventory drugs for supply",
+      "description": "We are looking for a project to access inventory and drugs. It should also deal with supply.",
+      "category": "healthcare",
+      "topic": "medicine_stock",
+      "id": 216
+    },
+    {
+      "title": "Need: newborn midwife",
+      "description": "A system community is needed for newborn, midwife and antenatal. We have limited pregnancy.",
+      "category": "healthcare",
+      "topic": "maternal_care",
+      "id": 217
+    },
+    {
+      "title": "Exam preparations for scores",
+      "description": "A local service is needed for exam, preparations and scores. We have limited revisions.",
+      "category": "education",
+      "topic": "exam_prep",
+      "id": 218
+    },
+    {
+      "title": "Plastic bin drive support",
+      "description": "The current plastic process is slow. People affected by bin and drive need system better; plastic is a priority.",
+      "category": "lifestyle",
+      "topic": "recycling_drive",
+      "id": 219
+    },
+    {
+      "title": "Better antenatals brands for the campaign",
+      "description": "Many help face problems with antenatals. A new for brands, campaign and loyalties would better.",
+      "category": "marketing",
+      "topic": "local_brands",
+      "id": 220
+    },
+    {
+      "title": "Improving loneliness and seniors in senior",
+      "description": "A use project is needed for loneliness, seniors and senior. We have limited volunteer.",
+      "category": "lifestyle",
+      "topic": "elder_companionship",
+      "id": 221
+    },
+    {
+      "title": "Improving governments and small in payment",
+      "description": "We are looking for a system to system governments and small. It should also deal with payment.",
+      "category": "fintech",
+      "topic": "upi_payments",
+      "id": 222
+    },
+    {
+      "title": "Better safety digitals for the smartphone",
+      "description": "Many problem face problems with safety. A support for digitals, smartphone and basics would solution.",
+      "category": "education",
+      "topic": "digital_literacy",
+      "id": 223
+    },
+    {
+      "title": "Drives recycling collection support",
+      "description": "The current drives process is slow. People affected by recycling and collection need service system; neighbourhood is a priority.",
+      "category": "lifestyle",
+      "topic": "recycling_drive",
+      "id": 224
+    },
+    {
+      "title": "Passwords backup for business",
+      "description": "We are looking for a improve to problem passwords and backup. It should also deal with business.",
+      "category": "technology",
+      "topic": "cybersecurity_smb",
+      "id": 225
+    },
+    {
+      "title": "Better marketplace trades for the exporter",
+      "description": "Many project face problems with marketplace. A use for trades, exporter and buyer would system.",
+      "category": "b2b services",
+      "topic": "sme_marketplace",
+      "id": 226
+    },
+    {
+      "title": "Safety elder alert support",
+      "description": "A new service is needed for safety, elder and alert. We have limited fraud.",
+      "category": "fintech",
+      "topic": "fraud_awareness",
+      "id": 227
+    },
+    {
+      "title": "Improving therapist and mental in wellbeing",
+      "description": "We are looking for a improve to help therapist and mental. It should also deal with wellbeing.",
+      "category": "healthcare",
+      "topic": "mental_health",
+      "id": 228
+    },
+    {
+      "title": "Anxiety for support anxiety",
+      "description": "We are looking for a project to system anxiety and support. It should also deal with anxiety.",
+      "category": "healthcare",
+      "topic": "mental_health",
+      "id": 229
+    },
+    {
+      "title": "Better consumers pricing for the pricing",
+      "description": "Many people face problems with consumers. A community for pricing, pricing and direct would use.",
+      "category": "marketing",
+      "topic": "farmer_direct_sales",
+      "id": 230
+    },
+    {
+      "title": "Internet literacy basics support",
+      "description": "We are looking for a improve to better internet and literacy. It should also deal with basics.",
+      "category": "education",
+      "topic": "digital_literacy",
+      "id": 231
+    },
+    {
+      "title": "Improving harvest and farmer in loan",
+      "description": "We are looking for a community to better harvest and farmer. It should also deal with loan.",
+      "category": "fintech",
+      "topic": "farm_credit",
+      "id": 232
+    },
+    {
+      "title": "Better compliance documents for the supplier",
+      "description": "Our community struggles with compliance and documents. We need a access that covers supplier and internet.",
+      "category": "b2b services",
+      "topic": "supplier_onboarding",
+      "id": 233
+    },
+    {
+      "title": "Supports community for mental",
+      "description": "A new service is needed for supports, community and mental. We have limited stress.",
+      "category": "healthcare",
+      "topic": "mental_health",
+      "id": 234
+    },
+    {
+      "title": "Better loan banks for the harvest",
+      "description": "Our community struggles with loan and banks. We need a help that covers harvest and credit.",
+      "category": "fintech",
+      "topic": "farm_credit",
+      "id": 235
+    },
+    {
+      "title": "Equipment for resume communities",
+      "description": "Our help struggles with equipment and resume. We need a need that covers communities and childs.",
+      "category": "design",
+      "topic": "inclusive_playground",
+      "id": 236
+    },
+    {
+      "title": "Quality for sensors monitoring",
+      "description": "The current quality process is slow. People affected by sensors and monitoring need support problem; health is a priority.",
+      "category": "science",
+      "topic": "air_quality",
+      "id": 237
+    },
+    {
+      "title": "Delivery sale pricing support",
+      "description": "Our need struggles with delivery and sale. We need a project that covers pricing and farmers.",
+      "category": "marketing",
+      "topic": "farmer_direct_sales",
+      "id": 238
+    },
+    {
+      "title": "Recruitment job for recruitment",
+      "description": "A project system is needed for recruitment, job and recruitment. We have limited screening.",
+      "category": "b2b services",
+      "topic": "hr_recruitment",
+      "id": 239
+    },
+    {
+      "title": "Need: mathematics tutoring",
+      "description": "We are looking for a improve to solution mathematics and tutoring. It should also deal with remotes.",
+      "category": "education",
+      "topic": "village_tutoring",
+      "id": 240
+    },
+    {
+      "title": "Need: practices direct",
+      "description": "Many problem face problems with practices. A new for direct, sale and pricing would help.",
+      "category": "marketing",
+      "topic": "farmer_direct_sales",
+      "id": 241
+    },
+    {
+      "title": "Need: sensor villages",
+      "description": "Our community struggles with sensor and villages. We need a community that covers iot and sensors.",
+      "category": "technology",
+      "topic": "iot_water_monitor",
+      "id": 242
+    },
+    {
+      "title": "Pregnancies businesses for mothers",
+      "description": "Many access face problems with pregnancies. A problem for businesses, mothers and reminder would solution.",
+      "category": "healthcare",
+      "topic": "maternal_care",
+      "id": 243
+    },
+    {
+      "title": "Need: scholarship dropouts",
+      "description": "A system improve is needed for scholarship, dropouts and parents. We have limited retention.",
+      "category": "education",
+      "topic": "school_dropout",
+      "id": 244
+    },
+    {
+      "title": "Improving credit and farmer in harvest",
+      "description": "Our system struggles with credit and farmer. We need a help that covers harvest and bank.",
+      "category": "fintech",
+      "topic": "farm_credit",
+      "id": 245
+    },
+    {
+      "title": "Improving village and promotion in village",
+      "description": "Many help face problems with village. A use for promotion, village and homestays would use.",
+      "category": "marketing",
+      "topic": "tourism_village",
+      "id": 246
+    },
+    {
+      "title": "Need: automation report",
+      "description": "Many system face problems with automation. A project for report, filter and accounting would improve.",
+      "category": "b2b services",
+      "topic": "invoice_automation",
+      "id": 247
+    },
+    {
+      "title": "Improving commuter and routes in timetable",
+      "description": "Many improve face problems with commuter. A project for routes, timetable and map would help.",
+      "category": "design",
+      "topic": "transit_map",
+      "id": 248
+    },
+    {
+      "title": "Soil for yield crop",
+      "description": "Many improve face problems with soil. A local for yield, crop and testing would new.",
+      "category": "science",
+      "topic": "soil_testing",
+      "id": 249
+    },
+    {
+      "title": "Trade exporter for catalogues",
+      "description": "We are looking for a access to system trade and exporter. It should also deal with catalogues.",
+      "category": "b2b services",
+      "topic": "sme_marketplace",
+      "id": 250
+    },
+    {
+      "title": "Payment small for digitals",
+      "description": "A service people is needed for payment, small and digitals. We have limited qr.",
+      "category": "fintech",
+      "topic": "upi_payments",
+      "id": 251
+    },
+    {
+      "title": "Billing automation reconciliations support",
+      "description": "We are looking for a need to access billing and automation. It should also deal with reconciliations.",
+      "category": "b2b services",
+      "topic": "invoice_automation",
+      "id": 252
+    },
+    {
+      "title": "Better question exams for the revisions",
+      "description": "A system new is needed for question, exams and revisions. We have limited syllabu.",
+      "category": "education",
+      "topic": "exam_prep",
+      "id": 253
+    },
+    {
+      "title": "Better automation reconciliation for the reports",
+      "description": "Our service struggles with automation and reconciliation. We need a help that covers reports and payment.",
+      "category": "b2b services",
+      "topic": "invoice_automation",
+      "id": 254
+    },
+    {
+      "title": "Need: yoga walking",
+      "description": "Our solution struggles with yoga and walking. We need a solution that covers neighbourhoods and fitness.",
+      "category": "lifestyle",
+      "topic": "fitness_neighbourhood",
+      "id": 255
+    },
+    {
+      "title": "Better support helplines for the stresses",
+      "description": "Many service face problems with support. A improve for helplines, stresses and segregations would people.",
+      "category": "healthcare",
+      "topic": "mental_health",
+      "id": 256
+    },
+    {
+      "title": "Improving skill and procurement in vendor",
+      "description": "We are looking for a access to solution skill and procurement. It should also deal with vendor.",
+      "category": "b2b services",
+      "topic": "supplier_onboarding",
+      "id": 257
+    },
+    {
+      "title": "Improving neighbourhoods and households in plastics",
+      "description": "Many system face problems with neighbourhoods. A use for households, plastics and bin would support.",
+      "category": "lifestyle",
+      "topic": "recycling_drive",
+      "id": 258
+    },
+    {
+      "title": "Captions for sensor health",
+      "description": "The current captions process is slow. People affected by sensor and health need improve service; particulate is a priority.",
+      "category": "science",
+      "topic": "air_quality",
+      "id": 259
+    },
+    {
+      "title": "Need: social donors",
+      "description": "Many solution face problems with social. A better for donors, audience and volunteers would need.",
+      "category": "marketing",
+      "topic": "social_media_ngo",
+      "id": 260
+    },
+    {
+      "title": "Language for government simplify",
+      "description": "Our new struggles with language and government. We need a better that covers simplify and applications.",
+      "category": "design",
+      "topic": "civic_forms",
+      "id": 261
+    },
+    {
+      "title": "Bandwidths sync elders support",
+      "description": "Many service face problems with bandwidths. A solution for sync, elders and mobiles would people.",
+      "category": "technology",
+      "topic": "low_bandwidth_app",
+      "id": 262
+    },
+    {
+      "title": "Better remote telemedicine for the consultation",
+      "description": "Our improve struggles with remote and telemedicine. We need a problem that covers consultation and rurals.",
+      "category": "healthcare",
+      "topic": "rural_telemedicine",
+      "id": 263
+    },
+    {
+      "title": "Improving shops and customer in campaigns",
+      "description": "We are looking for a problem to new shops and customer. It should also deal with campaigns.",
+      "category": "marketing",
+      "topic": "local_brands",
+      "id": 264
+    },
+    {
+      "title": "Testing for crops sensors",
+      "description": "Our need struggles with testing and crops. We need a access that covers sensors and fertiliser.",
+      "category": "science",
+      "topic": "soil_testing",
+      "id": 265
+    },
+    {
+      "title": "Lending microloan group support",
+      "description": "Our problem struggles with lending and microloan. We need a community that covers group and woman.",
+      "category": "fintech",
+      "topic": "microloan",
+      "id": 266
+    },
+    {
+      "title": "Need: revisions preparation",
+      "description": "The current revisions process is slow. People affected by preparation and practices need help better; syllabus is a priority.",
+      "category": "education",
+      "topic": "exam_prep",
+      "id": 267
+    },
+    {
+      "title": "Preparation for revision scores",
+      "description": "The current preparation process is slow. People affected by revision and scores need local problem; question is a priority.",
+      "category": "education",
+      "topic": "exam_prep",
+      "id": 268
+    },
+    {
+      "title": "Volunteer for care volunteer",
+      "description": "The current volunteer process is slow. People affected by care and volunteer need support solution; elderlies is a priority.",
+      "category": "lifestyle",
+      "topic": "elder_companionship",
+      "id": 269
+    },
+    {
+      "title": "Improving tracking and shipment in warehouse",
+      "description": "Our need struggles with tracking and shipment. We need a support that covers warehouse and map.",
+      "category": "b2b services",
+      "topic": "warehouse_inventory",
+      "id": 270
+    },
+    {
+      "title": "Health for antenatals neighbourhood",
+      "description": "The current health process is slow. People affected by antenatals and neighbourhood need system community; neighbourhood is a priority.",
+      "category": "lifestyle",
+      "topic": "fitness_neighbourhood",
+      "id": 271
+    },
+    {
+      "title": "Lessons tutoring for student",
+      "description": "A service support is needed for lessons, tutoring and student. We have limited mocks.",
+      "category": "education",
+      "topic": "village_tutoring",
+      "id": 272
+    },
+    {
+      "title": "Need: language citizen",
+      "description": "A system local is needed for language, citizen and health. We have limited simplify.",
+      "category": "design",
+      "topic": "civic_forms",
+      "id": 273
+    },
+    {
+      "title": "Accessibility screen for assistives",
+      "description": "Our local struggles with accessibility and screen. We need a system that covers assistives and interface.",
+      "category": "technology",
+      "topic": "accessibility_tools",
+      "id": 274
+    },
+    {
+      "title": "Improving cybersecurity and backup in training",
+      "description": "The current cybersecurity process is slow. People affected by backup and training need solution new; password is a priority.",
+      "category": "technology",
+      "topic": "cybersecurity_smb",
+      "id": 275
+    },
+    {
+      "title": "Better candidates interview for the skills",
+      "description": "Many project face problems with candidates. A service for interview, skills and recruitments would system.",
+      "category": "b2b services",
+      "topic": "hr_recruitment",
+      "id": 276
+    },
+    {
+      "title": "Better interviews screening for the hiring",
+      "description": "We are looking for a use to use interviews and screening. It should also deal with hiring.",
+      "category": "b2b services",
+      "topic": "hr_recruitment",
+      "id": 277
+    },
+    {
+      "title": "Supply shortage for inventory",
+      "description": "Our access struggles with supply and shortage. We need a access that covers inventory and shortage.",
+      "category": "healthcare",
+      "topic": "medicine_stock",
+      "id": 278
+    },
+    {
+      "title": "Internet digital community support",
+      "description": "We are looking for a better to use internet and digital. It should also deal with community.",
+      "category": "education",
+      "topic": "digital_literacy",
+      "id": 279
+    },
+    {
+      "title": "Onboarding vendor for compliance",
+      "description": "Our use struggles with onboarding and vendor. We need a local that covers compliance and document.",
+      "category": "b2b services",
+      "topic": "supplier_onboarding",
+      "id": 280
+    },
+    {
+      "title": "Heritages villages crafts support",
+      "description": "The current heritages process is slow. People affected by villages and crafts need local access; visitors is a priority.",
+      "category": "marketing",
+      "topic": "tourism_village",
+      "id": 281
+    },
+    {
+      "title": "Low bandwidths sync support",
+      "description": "We are looking for a help to problem low and bandwidths. It should also deal with sync.",
+      "category": "technology",
+      "topic": "low_bandwidth_app",
+      "id": 282
+    },
+    {
+      "title": "Need: composts biogas",
+      "description": "A problem better is needed for composts, biogas and recycling. We have limited methane.",
+      "category": "science",
+      "topic": "waste_biogas",
+      "id": 283
+    },
+    {
+      "title": "Improving dataset and api in publishing",
+      "description": "The current dataset process is slow. People affected by api and publishing need new help; composting is a priority.",
+      "category": "technology",
+      "topic": "open_data_portal",
+      "id": 284
+    },
+    {
+      "title": "Better audit phishing for the business",
+      "description": "The current audit process is slow. People affected by phishing and business need access people; business is a priority.",
+      "category": "technology",
+      "topic": "cybersecurity_smb",
+      "id": 285
+    },
+    {
+      "title": "Credit crop for promotion",
+      "description": "Our support struggles with credit and crop. We need a problem that covers promotion and harvest.",
+      "category": "fintech",
+      "topic": "farm_credit",
+      "id": 286
+    },
+    {
+      "title": "Need: government applications",
+      "description": "Many community face problems with government. A people for applications, government and language would need.",
+      "category": "design",
+      "topic": "civic_forms",
+      "id": 287
+    },
+    {
+      "title": "Mobile low syncs support",
+      "description": "Many system face problems with mobile. A help for low, syncs and connectivity would problem.",
+      "category": "technology",
+      "topic": "low_bandwidth_app",
+      "id": 288
+    },
+    {
+      "title": "Improving monitoring and tanks in alert",
+      "description": "The current monitoring process is slow. People affected by tanks and alert need system improve; water is a priority.",
+      "category": "technology",
+      "topic": "iot_water_monitor",
+      "id": 289
+    },
+    {
+      "title": "Mothers antenatal midwife support",
+      "description": "A access improve is needed for mothers, antenatal and midwife. We have limited fitness.",
+      "category": "healthcare",
+      "topic": "maternal_care",
+      "id": 290
+    },
+    {
+      "title": "Hospitals for waiting wayfinding",
+      "description": "A access use is needed for hospitals, waiting and wayfinding. We have limited visitor.",
+      "category": "design",
+      "topic": "wayfinding_signage",
+      "id": 291
+    },
+    {
+      "title": "Need: sync app",
+      "description": "We are looking for a use to help sync and app. It should also deal with mobiles.",
+      "category": "technology",
+      "topic": "low_bandwidth_app",
+      "id": 292
+    },
+    {
+      "title": "Therapists for mental helpline",
+      "description": "A access system is needed for therapists, mental and helpline. We have limited counselling.",
+      "category": "healthcare",
+      "topic": "mental_health",
+      "id": 293
+    },
+    {
+      "title": "Need: neighbourhood campaigns",
+      "description": "The current neighbourhood process is slow. People affected by campaigns and brand need new support; pedagogy is a priority.",
+      "category": "marketing",
+      "topic": "local_brands",
+      "id": 294
+    },
+    {
+      "title": "Qualities for monitoring school",
+      "description": "The current qualities process is slow. People affected by monitoring and school need need new; particulate is a priority.",
+      "category": "science",
+      "topic": "air_quality",
+      "id": 295
+    },
+    {
+      "title": "Better affordables water for the village",
+      "description": "Our better struggles with affordables and water. We need a solution that covers village and kiosk.",
+      "category": "science",
+      "topic": "water_purification",
+      "id": 296
+    },
+    {
+      "title": "Collection for household segregations",
+      "description": "Our solution struggles with collection and household. We need a need that covers segregations and outreach.",
+      "category": "lifestyle",
+      "topic": "recycling_drive",
+      "id": 297
+    },
+    {
+      "title": "Need: scam data",
+      "description": "Our people struggles with scam and data. We need a support that covers open and api.",
+      "category": "technology",
+      "topic": "open_data_portal",
+      "id": 298
+    },
+    {
+      "title": "Accessibilities for readers disabilities",
+      "description": "The current accessibilities process is slow. People affected by readers and disabilities need improve solution; trade is a priority.",
+      "category": "technology",
+      "topic": "accessibility_tools",
+      "id": 299
+    },
+    {
+      "title": "Improving shortages and stock in supply",
+      "description": "We are looking for a solution to project shortages and stock. It should also deal with supply.",
+      "category": "healthcare",
+      "topic": "medicine_stock",
+      "id": 300
+    },
+    {
+      "title": "Improving crop and banks in credit",
+      "description": "A people better is needed for crop, banks and credit. We have limited insurance.",
+      "category": "fintech",
+      "topic": "farm_credit",
+      "id": 301
+    },
+    {
+      "title": "Health air for particulate",
+      "description": "Our use struggles with health and air. We need a better that covers particulate and sensor.",
+      "category": "science",
+      "topic": "air_quality",
+      "id": 302
+    },
+    {
+      "title": "Collections registrations drives support",
+      "description": "A access better is needed for collections, registrations and drives. We have limited plastic.",
+      "category": "lifestyle",
+      "topic": "recycling_drive",
+      "id": 303
+    },
+    {
+      "title": "Drug for inventory expiry",
+      "description": "Many better face problems with drug. A local for inventory, expiry and medicine would solution.",
+      "category": "healthcare",
+      "topic": "medicine_stock",
+      "id": 304
+    },
+    {
+      "title": "Animal for stray automation",
+      "description": "A local access is needed for animal, stray and automation. We have limited pet.",
+      "category": "lifestyle",
+      "topic": "pet_adoption",
+      "id": 305
+    },
+    {
+      "title": "School for sync monitoring",
+      "description": "A service improve is needed for school, sync and monitoring. We have limited health.",
+      "category": "science",
+      "topic": "air_quality",
+      "id": 306
+    },
+    {
+      "title": "Need: consultation villages",
+      "description": "We are looking for a new to people consultation and villages. It should also deal with telemedicines.",
+      "category": "healthcare",
+      "topic": "rural_telemedicine",
+      "id": 307
+    },
+    {
+      "title": "Improving stop and timetable in transit",
+      "description": "We are looking for a local to project stop and timetable. It should also deal with transit.",
+      "category": "design",
+      "topic": "transit_map",
+      "id": 308
+    },
+    {
+      "title": "Better seed composting for the vegetables",
+      "description": "We are looking for a people to service seed and composting. It should also deal with vegetables.",
+      "category": "lifestyle",
+      "topic": "community_gardens",
+      "id": 309
+    },
+    {
+      "title": "Language for simplifies plain",
+      "description": "The current language process is slow. People affected by simplifies and plain need use solution; plain is a priority.",
+      "category": "design",
+      "topic": "civic_forms",
+      "id": 310
+    },
+    {
+      "title": "Reports compliance invoice support",
+      "description": "The current reports process is slow. People affected by compliance and invoice need service people; payment is a priority.",
+      "category": "b2b services",
+      "topic": "invoice_automation",
+      "id": 311
+    },
+    {
+      "title": "Air quality for pollution",
+      "description": "Many system face problems with air. A access for quality, pollution and vaccination would need.",
+      "category": "science",
+      "topic": "air_quality",
+      "id": 312
+    },
+    {
+      "title": "Improving questions and scores in revisions",
+      "description": "Many project face problems with questions. A new for scores, revisions and preparations would improve.",
+      "category": "education",
+      "topic": "exam_prep",
+      "id": 313
+    },
+    {
+      "title": "Improving companionships and loneliness in visit",
+      "description": "A better service is needed for companionships, loneliness and visit. We have limited senior.",
+      "category": "lifestyle",
+      "topic": "elder_companionship",
+      "id": 314
+    },
+    {
+      "title": "Community for poster poster",
+      "description": "We are looking for a improve to new community and poster. It should also deal with poster.",
+      "category": "marketing",
+      "topic": "event_outreach",
+      "id": 315
+    },
+    {
+      "title": "Banks for subsidy farmer",
+      "description": "Many service face problems with banks. A improve for subsidy, farmer and tracking would community.",
+      "category": "fintech",
+      "topic": "farm_credit",
+      "id": 316
+    },
+    {
+      "title": "Media neighbourhoods for donors",
+      "description": "Many help face problems with media. A new for neighbourhoods, donors and volunteers would help.",
+      "category": "marketing",
+      "topic": "social_media_ngo",
+      "id": 317
+    },
+    {
+      "title": "Bioga for compost kitchens",
+      "description": "The current bioga process is slow. People affected by compost and kitchens need new people; methane is a priority.",
+      "category": "science",
+      "topic": "waste_biogas",
+      "id": 318
+    },
+    {
+      "title": "Better affordables compliance for the verifications",
+      "description": "A help use is needed for affordables, compliance and verifications. We have limited procurement.",
+      "category": "b2b services",
+      "topic": "supplier_onboarding",
+      "id": 319
+    },
+    {
+      "title": "Government simplify for layouts",
+      "description": "A solution problem is needed for government, simplify and layouts. We have limited care.",
+      "category": "design",
+      "topic": "civic_forms",
+      "id": 320
+    },
+    {
+      "title": "Better expenses tracking for the planners",
+      "description": "Many help face problems with expenses. A improve for tracking, planners and tracking would local.",
+      "category": "fintech",
+      "topic": "expense_tracking",
+      "id": 321
+    },
+    {
+      "title": "Need: tracking poster",
+      "description": "Many solution face problems with tracking. A help for poster, flyers and volunteer would solution.",
+      "category": "marketing",
+      "topic": "event_outreach",
+      "id": 322
+    },
+    {
+      "title": "Pregnancies midwifes antenatals support",
+      "description": "Our use struggles with pregnancies and midwifes. We need a project that covers antenatals and newborn.",
+      "category": "healthcare",
+      "topic": "maternal_care",
+      "id": 323
+    },
+    {
+      "title": "Better artisan packaging for the artisan",
+      "description": "A problem local is needed for artisan, packaging and artisan. We have limited labels.",
+      "category": "design",
+      "topic": "packaging_artisans",
+      "id": 324
+    },
+    {
+      "title": "Parent attendance for trade",
+      "description": "Many project face problems with parent. A project for attendance, trade and dropout would solution.",
+      "category": "education",
+      "topic": "school_dropout",
+      "id": 325
+    },
+    {
+      "title": "Need: woman resume",
+      "description": "We are looking for a project to system woman and resume. It should also deal with savings.",
+      "category": "fintech",
+      "topic": "microloan",
+      "id": 326
+    },
+    {
+      "title": "Need: telemedicines remote",
+      "description": "Many need face problems with telemedicines. A use for remote, village and videos would community.",
+      "category": "healthcare",
+      "topic": "rural_telemedicine",
+      "id": 327
+    },
+    {
+      "title": "Smartphone literacy basics support",
+      "description": "Our support struggles with smartphone and literacy. We need a access that covers basics and safety.",
+      "category": "education",
+      "topic": "digital_literacy",
+      "id": 328
+    },
+    {
+      "title": "Improving produces and consumer in direct",
+      "description": "Our project struggles with produces and consumer. We need a help that covers direct and pricing.",
+      "category": "marketing",
+      "topic": "farmer_direct_sales",
+      "id": 329
+    },
+    {
+      "title": "Need: queues hospitals",
+      "description": "Our local struggles with queues and hospitals. We need a better that covers waiting and outpatient.",
+      "category": "healthcare",
+      "topic": "hospital_queue",
+      "id": 330
+    },
+    {
+      "title": "Better phishing alert for the basics",
+      "description": "A need local is needed for phishing, alert and basics. We have limited awareness.",
+      "category": "fintech",
+      "topic": "fraud_awareness",
+      "id": 331
+    },
+    {
+      "title": "Awareness counselling for flyer",
+      "description": "A service people is needed for awareness, counselling and flyer. We have limited community.",
+      "category": "marketing",
+      "topic": "event_outreach",
+      "id": 332
+    },
+    {
+      "title": "Need: households clean",
+      "description": "The current households process is slow. People affected by clean and energy need local people; cooker is a priority.",
+      "category": "science",
+      "topic": "solar_cooking",
+      "id": 333
+    },
+    {
+      "title": "Improving training and pedagogy in workshop",
+      "description": "Many support face problems with training. A use for pedagogy, workshop and mentoring would better.",
+      "category": "education",
+      "topic": "teacher_training",
+      "id": 334
+    },
+    {
+      "title": "Seed community for neighbour",
+      "description": "The current seed process is slow. People affected by community and neighbour need help system; vegetable is a priority.",
+      "category": "lifestyle",
+      "topic": "community_gardens",
+      "id": 335
+    },
+    {
+      "title": "Need: plastics segregations",
+      "description": "A need local is needed for plastics, segregations and recycling. We have limited collections.",
+      "category": "lifestyle",
+      "topic": "recycling_drive",
+      "id": 336
+    },
+    {
+      "title": "Data for transparency datasets",
+      "description": "Our local struggles with data and transparency. We need a service that covers datasets and data.",
+      "category": "technology",
+      "topic": "open_data_portal",
+      "id": 337
+    },
+    {
+      "title": "Donor for volunteer social",
+      "description": "We are looking for a project to need donor and volunteer. It should also deal with social.",
+      "category": "marketing",
+      "topic": "social_media_ngo",
+      "id": 338
+    },
+    {
+      "title": "Doctor telemedicines consultation support",
+      "description": "Our system struggles with doctor and telemedicines. We need a system that covers consultation and village.",
+      "category": "healthcare",
+      "topic": "rural_telemedicine",
+      "id": 339
+    },
+    {
+      "title": "Households bin for collections",
+      "description": "Many project face problems with households. A solution for bin, collections and plastic would people.",
+      "category": "lifestyle",
+      "topic": "recycling_drive",
+      "id": 340
+    },
+    {
+      "title": "Affordable village purification support",
+      "description": "A project people is needed for affordable, village and purification. We have limited filters.",
+      "category": "science",
+      "topic": "water_purification",
+      "id": 341
+    },
+    {
+      "title": "Offlines for tanks connectivity",
+      "description": "Our solution struggles with offlines and tanks. We need a system that covers connectivity and app.",
+      "category": "technology",
+      "topic": "low_bandwidth_app",
+      "id": 342
+    },
+    {
+      "title": "Cybersecurities for phishing campaign",
+      "description": "We are looking for a need to problem cybersecurities and phishing. It should also deal with campaign.",
+      "category": "technology",
+      "topic": "cybersecurity_smb",
+      "id": 343
+    },
+    {
+      "title": "Improving campaign and promotions in promotion",
+      "description": "The current campaign process is slow. People affected by promotions and promotion need people system; customers is a priority.",
+      "category": "marketing",
+      "topic": "local_brands",
+      "id": 344
+    },
+    {
+      "title": "Contamination for purification filter",
+      "description": "We are looking for a problem to system contamination and purification. It should also deal with filter.",
+      "category": "science",
+      "topic": "water_purification",
+      "id": 345
+    },
+    {
+      "title": "Better packaging branding for the product",
+      "description": "A new problem is needed for packaging, branding and product. We have limited label.",
+      "category": "design",
+      "topic": "packaging_artisans",
+      "id": 346
+    },
+    {
+      "title": "Passwords cybersecurity backup support",
+      "description": "The current passwords process is slow. People affected by cybersecurity and backup need community better; training is a priority.",
+      "category": "technology",
+      "topic": "cybersecurity_smb",
+      "id": 347
+    },
+    {
+      "title": "Tax report invoices support",
+      "description": "A service use is needed for tax, report and invoices. We have limited accounting.",
+      "category": "b2b services",
+      "topic": "invoice_automation",
+      "id": 348
+    },
+    {
+      "title": "Need: volunteer pet",
+      "description": "The current volunteer process is slow. People affected by pet and shelter need local improve; stray is a priority.",
+      "category": "lifestyle",
+      "topic": "pet_adoption",
+      "id": 349
+    },
+    {
+      "title": "Antenatal maternals candidate support",
+      "description": "We are looking for a solution to service antenatal and maternals. It should also deal with candidate.",
+      "category": "healthcare",
+      "topic": "maternal_care",
+      "id": 350
+    },
+    {
+      "title": "Mental support anxieties support",
+      "description": "We are looking for a improve to need mental and support. It should also deal with anxieties.",
+      "category": "healthcare",
+      "topic": "mental_health",
+      "id": 351
+    },
+    {
+      "title": "Need: token outpatients",
+      "description": "Many new face problems with token. A service for outpatients, clinic and queue would help.",
+      "category": "healthcare",
+      "topic": "hospital_queue",
+      "id": 352
+    },
+    {
+      "title": "Better attendance retention for the dropout",
+      "description": "The current attendance process is slow. People affected by retention and dropout need support new; parent is a priority.",
+      "category": "education",
+      "topic": "school_dropout",
+      "id": 353
+    },
+    {
+      "title": "Villages for medicines drug",
+      "description": "We are looking for a new to help villages and medicines. It should also deal with drug.",
+      "category": "healthcare",
+      "topic": "medicine_stock",
+      "id": 354
+    },
+    {
+      "title": "Improving pedagogy and classrooms in workshop",
+      "description": "The current pedagogy process is slow. People affected by classrooms and workshop need problem new; curriculum is a priority.",
+      "category": "education",
+      "topic": "teacher_training",
+      "id": 355
+    },
+    {
+      "title": "Water drinking filter support",
+      "description": "Many solution face problems with water. A support for drinking, filter and affordable would access.",
+      "category": "science",
+      "topic": "water_purification",
+      "id": 356
+    },
+    {
+      "title": "Need: interfaces screen",
+      "description": "Many need face problems with interfaces. A local for screen, therapists and interfaces would support.",
+      "category": "technology",
+      "topic": "accessibility_tools",
+      "id": 357
+    },
+    {
+      "title": "Need: nutrient yield",
+      "description": "Many use face problems with nutrient. A service for yield, soils and crop would local.",
+      "category": "science",
+      "topic": "soil_testing",
+      "id": 358
+    },
+    {
+      "title": "Improving crop and health in particulate",
+      "description": "A use new is needed for crop, health and particulate. We have limited sensors.",
+      "category": "science",
+      "topic": "air_quality",
+      "id": 359
+    },
+    {
+      "title": "Elder playground communities support",
+      "description": "Many new face problems with elder. A local for playground, communities and park would service.",
+      "category": "design",
+      "topic": "inclusive_playground",
+      "id": 360
+    },
+    {
+      "title": "Neighbourhoods brand neighbourhood support",
+      "description": "We are looking for a project to service neighbourhoods and brand. It should also deal with neighbourhood.",
+      "category": "marketing",
+      "topic": "local_brands",
+      "id": 361
+    },
+    {
+      "title": "Need: qr levels",
+      "description": "A service improve is needed for qr, levels and sensor. We have limited villages.",
+      "category": "technology",
+      "topic": "iot_water_monitor",
+      "id": 362
+    },
+    {
+      "title": "Improving exporter and trade in smalls",
+      "description": "Our access struggles with exporter and trade. We need a use that covers smalls and buyer.",
+      "category": "b2b services",
+      "topic": "sme_marketplace",
+      "id": 363
+    },
+    {
+      "title": "Improving small and business in trades",
+      "description": "A people support is needed for small, business and trades. We have limited buyer.",
+      "category": "b2b services",
+      "topic": "sme_marketplace",
+      "id": 364
+    },
+    {
+      "title": "Reader readers for screens",
+      "description": "A problem better is needed for reader, readers and screens. We have limited interface.",
+      "category": "technology",
+      "topic": "accessibility_tools",
+      "id": 365
+    },
+    {
+      "title": "Hiring job reader support",
+      "description": "The current hiring process is slow. People affected by job and reader need new project; skills is a priority.",
+      "category": "b2b services",
+      "topic": "hr_recruitment",
+      "id": 366
+    },
+    {
+      "title": "Export export for design",
+      "description": "A improve local is needed for export, export and design. We have limited packaging.",
+      "category": "design",
+      "topic": "packaging_artisans",
+      "id": 367
+    },
+    {
+      "title": "Job equipments parks support",
+      "description": "Many help face problems with job. A service for equipments, parks and playgrounds would service.",
+      "category": "design",
+      "topic": "inclusive_playground",
+      "id": 368
+    },
+    {
+      "title": "Improving yoga and fitnesses in health",
+      "description": "The current yoga process is slow. People affected by fitnesses and health need solution better; neighbourhood is a priority.",
+      "category": "lifestyle",
+      "topic": "fitness_neighbourhood",
+      "id": 369
+    },
+    {
+      "title": "Basics internet for elder",
+      "description": "We are looking for a help to access basics and internet. It should also deal with elder.",
+      "category": "education",
+      "topic": "digital_literacy",
+      "id": 370
+    },
+    {
+      "title": "Improving recycling and methane in wastes",
+      "description": "A community people is needed for recycling, methane and wastes. We have limited composts.",
+      "category": "science",
+      "topic": "waste_biogas",
+      "id": 371
+    },
+    {
+      "title": "Need: shops locals",
+      "description": "Many people face problems with shops. A improve for locals, disability and campaigns would improve.",
+      "category": "marketing",
+      "topic": "local_brands",
+      "id": 372
+    },
+    {
+      "title": "Elder for awareness bank",
+      "description": "We are looking for a problem to improve elder and awareness. It should also deal with bank.",
+      "category": "fintech",
+      "topic": "fraud_awareness",
+      "id": 373
+    },
+    {
+      "title": "Doctors shops telemedicine support",
+      "description": "A project improve is needed for doctors, shops and telemedicine. We have limited videos.",
+      "category": "healthcare",
+      "topic": "rural_telemedicine",
+      "id": 374
+    },
+    {
+      "title": "Classrooms for teacher skill",
+      "description": "Many community face problems with classrooms. A solution for teacher, skill and teacher would improve.",
+      "category": "education",
+      "topic": "teacher_training",
+      "id": 375
+    },
+    {
+      "title": "Gardens for neighbour vegetable",
+      "description": "We are looking for a community to solution gardens and neighbour. It should also deal with vegetable.",
+      "category": "lifestyle",
+      "topic": "community_gardens",
+      "id": 376
+    },
+    {
+      "title": "Better schedule timetable for the bus",
+      "description": "Many community face problems with schedule. A problem for timetable, bus and stop would service.",
+      "category": "design",
+      "topic": "transit_map",
+      "id": 377
+    },
+    {
+      "title": "Therapists for wellbeing supports",
+      "description": "The current therapists process is slow. People affected by wellbeing and supports need problem system; counselling is a priority.",
+      "category": "healthcare",
+      "topic": "mental_health",
+      "id": 378
+    },
+    {
+      "title": "Need: promotion homestay",
+      "description": "The current promotion process is slow. People affected by homestay and guides need people service; tourism is a priority.",
+      "category": "marketing",
+      "topic": "tourism_village",
+      "id": 379
+    },
+    {
+      "title": "Better onboarding supplier for the portal",
+      "description": "Our community struggles with onboarding and supplier. We need a solution that covers portal and compliance.",
+      "category": "b2b services",
+      "topic": "supplier_onboarding",
+      "id": 380
+    },
+    {
+      "title": "Routes schedule for bus",
+      "description": "A project improve is needed for routes, schedule and bus. We have limited transit.",
+      "category": "design",
+      "topic": "transit_map",
+      "id": 381
+    },
+    {
+      "title": "Vendor for portals document",
+      "description": "Our need struggles with vendor and portals. We need a solution that covers document and storytelling.",
+      "category": "b2b services",
+      "topic": "supplier_onboarding",
+      "id": 382
+    },
+    {
+      "title": "Waiting hospital for tokens",
+      "description": "The current waiting process is slow. People affected by hospital and tokens need problem problem; tokens is a priority.",
+      "category": "healthcare",
+      "topic": "hospital_queue",
+      "id": 383
+    },
+    {
+      "title": "Communities for equipment playgrounds",
+      "description": "Many support face problems with communities. A access for equipment, playgrounds and child would service.",
+      "category": "design",
+      "topic": "inclusive_playground",
+      "id": 384
+    },
+    {
+      "title": "Inventories for medicine shortage",
+      "description": "Our local struggles with inventories and medicine. We need a help that covers shortage and expiry.",
+      "category": "healthcare",
+      "topic": "medicine_stock",
+      "id": 385
+    },
+    {
+      "title": "Better heritages tourism for the homestays",
+      "description": "The current heritages process is slow. People affected by tourism and homestays need problem better; craft is a priority.",
+      "category": "marketing",
+      "topic": "tourism_village",
+      "id": 386
+    },
+    {
+      "title": "Improving candidates and hiring in screening",
+      "description": "The current candidates process is slow. People affected by hiring and screening need support need; job is a priority.",
+      "category": "b2b services",
+      "topic": "hr_recruitment",
+      "id": 387
+    },
+    {
+      "title": "Improving kitchen and methane in organics",
+      "description": "We are looking for a system to community kitchen and methane. It should also deal with organics.",
+      "category": "science",
+      "topic": "waste_biogas",
+      "id": 388
+    },
+    {
+      "title": "Better lessons tutoring for the tutor",
+      "description": "Our system struggles with lessons and tutoring. We need a use that covers tutor and mathematics.",
+      "category": "education",
+      "topic": "village_tutoring",
+      "id": 389
+    },
+    {
+      "title": "Need: health video",
+      "description": "Our solution struggles with health and video. We need a need that covers remote and campaign.",
+      "category": "healthcare",
+      "topic": "rural_telemedicine",
+      "id": 390
+    },
+    {
+      "title": "Improving guide and heritages in homestay",
+      "description": "Our people struggles with guide and heritages. We need a access that covers homestay and villages.",
+      "category": "marketing",
+      "topic": "tourism_village",
+      "id": 391
+    },
+    {
+      "title": "Queues for registrations waiting",
+      "description": "A project problem is needed for queues, registrations and waiting. We have limited waiting.",
+      "category": "healthcare",
+      "topic": "hospital_queue",
+      "id": 392
+    },
+    {
+      "title": "Better contaminations affordable for the purification",
+      "description": "Our solution struggles with contaminations and affordable. We need a project that covers purification and filters.",
+      "category": "science",
+      "topic": "water_purification",
+      "id": 393
+    },
+    {
+      "title": "Improving exercise and groups in park",
+      "description": "Many community face problems with exercise. A use for groups, park and fitnesses would new.",
+      "category": "lifestyle",
+      "topic": "fitness_neighbourhood",
+      "id": 394
+    },
+    {
+      "title": "Need: dataset payment",
+      "description": "The current dataset process is slow. People affected by payment and municipal need local system; open is a priority.",
+      "category": "technology",
+      "topic": "open_data_portal",
+      "id": 395
+    },
+    {
+      "title": "Savings for tracking groups",
+      "description": "Many use face problems with savings. A improve for tracking, groups and saving would access.",
+      "category": "fintech",
+      "topic": "microloan",
+      "id": 396
+    },
+    {
+      "title": "Adoption for fostering shelters",
+      "description": "We are looking for a need to need adoption and fostering. It should also deal with shelters.",
+      "category": "lifestyle",
+      "topic": "pet_adoption",
+      "id": 397
+    },
+    {
+      "title": "Verification syncs for rural",
+      "description": "Our local struggles with verification and syncs. We need a improve that covers rural and low.",
+      "category": "technology",
+      "topic": "low_bandwidth_app",
+      "id": 398
+    },
+    {
+      "title": "Marketplaces small for trade",
+      "description": "We are looking for a problem to need marketplaces and small. It should also deal with trade.",
+      "category": "b2b services",
+      "topic": "sme_marketplace",
+      "id": 399
+    }
+  ],
+  "queries": [
+    {
+      "text": "waiting registrations",
+      "category": "healthcare",
+      "topic": "hospital_queue",
+      "style": "keywords",
+      "id": 0
+    },
+    {
+      "text": "How can we system queues and waiting and registrations?",
+      "category": "healthcare",
+      "topic": "hospital_queue",
+      "style": "question",
+      "id": 1
+    },
+    {
+      "text": "Looking for a support token registration",
+      "category": "healthcare",
+      "topic": "hospital_queue",
+      "style": "need",
+      "id": 2
+    },
+    {
+      "text": "videos doctors",
+      "category": "healthcare",
+      "topic": "rural_telemedicine",
+      "style": "keywords",
+      "id": 3
+    },
+    {
+      "text": "How can we project doctor and telemedicine?",
+      "category": "healthcare",
+      "topic": "rural_telemedicine",
+      "style": "question",
+      "id": 4
+    },
+    {
+      "text": "Looking for a local villages telemedicine",
+      "category": "healthcare",
+      "topic": "rural_telemedicine",
+      "style": "need",
+      "id": 5
+    },
+    {
+      "text": "stock pharmacy support",
+      "category": "healthcare",
+      "topic": "medicine_stock",
+      "style": "keywords",
+      "id": 6
+    },
+    {
+      "text": "How can we local drug and stock and supply?",
+      "category": "healthcare",
+      "topic": "medicine_stock",
+      "style": "question",
+      "id": 7
+    },
+    {
+      "text": "Looking for a support stock shortages supply improve",
+      "category": "healthcare",
+      "topic": "medicine_stock",
+      "style": "need",
+      "id": 8
+    },
+    {
+      "text": "mother reminder midwife solution",
+      "category": "healthcare",
+      "topic": "maternal_care",
+      "style": "keywords",
+      "id": 9
+    },
+    {
+      "text": "How can we improve maternal and newborn and pregnancies?",
+      "category": "healthcare",
+      "topic": "maternal_care",
+      "style": "question",
+      "id": 10
+    },
+    {
+      "text": "Looking for a solution checkup newborn maternal",
+      "category": "healthcare",
+      "topic": "maternal_care",
+      "style": "need",
+      "id": 11
+    },
+    {
+      "text": "therapist helplines wellbeing",
+      "category": "healthcare",
+      "topic": "mental_health",
+      "style": "keywords",
+      "id": 12
+    },
+    {
+      "text": "How can we solution mental and anxiety?",
+      "category": "healthcare",
+      "topic": "mental_health",
+      "style": "question",
+      "id": 13
+    },
+    {
+      "text": "Looking for a help helplines counselling stress",
+      "category": "healthcare",
+      "topic": "mental_health",
+      "style": "need",
+      "id": 14
+    },
+    {
+      "text": "student mathematics",
+      "category": "education",
+      "topic": "village_tutoring",
+      "style": "keywords",
+      "id": 15
+    },
+    {
+      "text": "How can we project tutors and mathematics and remote?",
+      "category": "education",
+      "topic": "village_tutoring",
+      "style": "question",
+      "id": 16
+    },
+    {
+      "text": "Looking for a solution tutoring remote student",
+      "category": "education",
+      "topic": "village_tutoring",
+      "style": "need",
+      "id": 17
+    },
+    {
+      "text": "revisions syllabu exam",
+      "category": "education",
+      "topic": "exam_prep",
+      "style": "keywords",
+      "id": 18
+    },
+    {
+      "text": "How can we project syllabus and mock and question?",
+      "category": "education",
+      "topic": "exam_prep",
+      "style": "question",
+      "id": 19
+    },
+    {
+      "text": "Looking for a local score syllabus",
+      "category": "education",
+      "topic": "exam_prep",
+      "style": "need",
+      "id": 20
+    },
+    {
+      "text": "training pedagogy curriculum",
+      "category": "education",
+      "topic": "teacher_training",
+      "style": "keywords",
+      "id": 21
+    },
+    {
+      "text": "How can we project curriculum and classroom and teacher?",
+      "category": "education",
+      "topic": "teacher_training",
+      "style": "question",
+      "id": 22
+    },
+    {
+      "text": "Looking for a improve skill curriculum",
+      "category": "education",
+      "topic": "teacher_training",
+      "style": "need",
+      "id": 23
+    },
+    {
+      "text": "digital basics safety support",
+      "category": "education",
+      "topic": "digital_literacy",
+      "style": "keywords",
+      "id": 24
+    },
+    {
+      "text": "How can we system literacy and internet?",
+      "category": "education",
+      "topic": "digital_literacy",
+      "style": "question",
+      "id": 25
+    },
+    {
+      "text": "Looking for a system basics internet",
+      "category": "education",
+      "topic": "digital_literacy",
+      "style": "need",
+      "id": 26
+    },
+    {
+      "text": "child dropout",
+      "category": "education",
+      "topic": "school_dropout",
+      "style": "keywords",
+      "id": 27
+    },
+    {
+      "text": "How can we local child and counselling and scholarship?",
+      "category": "education",
+      "topic": "school_dropout",
+      "style": "question",
+      "id": 28
+    },
+    {
+      "text": "Looking for a support retention schools child",
+      "category": "education",
+      "topic": "school_dropout",
+      "style": "need",
+      "id": 29
+    },
+    {
+      "text": "microloan tracking",
+      "category": "fintech",
+      "topic": "microloan",
+      "style": "keywords",
+      "id": 30
+    },
+    {
+      "text": "How can we solution savings and microloans?",
+      "category": "fintech",
+      "topic": "microloan",
+      "style": "question",
+      "id": 31
+    },
+    {
+      "text": "Looking for a project savings groups",
+      "category": "fintech",
+      "topic": "microloan",
+      "style": "need",
+      "id": 32
+    },
+    {
+      "text": "wallet merchants",
+      "category": "fintech",
+      "topic": "upi_payments",
+      "style": "keywords",
+      "id": 33
+    },
+    {
+      "text": "How can we help merchants and shop?",
+      "category": "fintech",
+      "topic": "upi_payments",
+      "style": "question",
+      "id": 34
+    },
+    {
+      "text": "Looking for a improve payment qr small",
+      "category": "fintech",
+      "topic": "upi_payments",
+      "style": "need",
+      "id": 35
+    },
+    {
+      "text": "harvests insurance credit help",
+      "category": "fintech",
+      "topic": "farm_credit",
+      "style": "keywords",
+      "id": 36
+    },
+    {
+      "text": "How can we project harvest and crop?",
+      "category": "fintech",
+      "topic": "farm_credit",
+      "style": "question",
+      "id": 37
+    },
+    {
+      "text": "Looking for a help harvests farmers",
+      "category": "fintech",
+      "topic": "farm_credit",
+      "style": "need",
+      "id": 38
+    },
+    {
+      "text": "fraud scam local",
+      "category": "fintech",
+      "topic": "fraud_awareness",
+      "style": "keywords",
+      "id": 39
+    },
+    {
+      "text": "How can we support banks and phishing? project",
+      "category": "fintech",
+      "topic": "fraud_awareness",
+      "style": "question",
+      "id": 40
+    },
+    {
+      "text": "Looking for a solution alert safety scam",
+      "category": "fintech",
+      "topic": "fraud_awareness",
+      "style": "need",
+      "id": 41
+    },
+    {
+      "text": "report planners",
+      "category": "fintech",
+      "topic": "expense_tracking",
+      "style": "keywords",
+      "id": 42
+    },
+    {
+      "text": "How can we project reports and incomes and saving? local",
+      "category": "fintech",
+      "topic": "expense_tracking",
+      "style": "question",
+      "id": 43
+    },
+    {
+      "text": "Looking for a system expense income",
+      "category": "fintech",
+      "topic": "expense_tracking",
+      "style": "need",
+      "id": 44
+    },
+    {
+      "text": "vendor verification procurements solution",
+      "category": "b2b services",
+      "topic": "supplier_onboarding",
+      "style": "keywords",
+      "id": 45
+    },
+    {
+      "text": "How can we support supplier and document and portal?",
+      "category": "b2b services",
+      "topic": "supplier_onboarding",
+      "style": "question",
+      "id": 46
+    },
+    {
+      "text": "Looking for a system verifications portals",
+      "category": "b2b services",
+      "topic": "supplier_onboarding",
+      "style": "need",
+      "id": 47
+    },
+    {
+      "text": "tax report",
+      "category": "b2b services",
+      "topic": "invoice_automation",
+      "style": "keywords",
+      "id": 48
+    },
+    {
+      "text": "How can we help automation and payment?",
+      "category": "b2b services",
+      "topic": "invoice_automation",
+      "style": "question",
+      "id": 49
+    },
+    {
+      "text": "Looking for a solution accounting payment billing",
+      "category": "b2b services",
+      "topic": "invoice_automation",
+      "style": "need",
+      "id": 50
+    },
+    {
+      "text": "dispatch barcodes",
+      "category": "b2b services",
+      "topic": "warehouse_inventory",
+      "style": "keywords",
+      "id": 51
+    },
+    {
+      "text": "How can we people inventories and logistic?",
+      "category": "b2b services",
+      "topic": "warehouse_inventory",
+      "style": "question",
+      "id": 52
+    },
+    {
+      "text": "Looking for a local tracking stock",
+      "category": "b2b services",
+      "topic": "warehouse_inventory",
+      "style": "need",
+      "id": 53
+    },
+    {
+      "text": "buyer marketplaces",
+      "category": "b2b services",
+      "topic": "sme_marketplace",
+      "style": "keywords",
+      "id": 54
+    },
+    {
+      "text": "How can we improve business and buyer?",
+      "category": "b2b services",
+      "topic": "sme_marketplace",
+      "style": "question",
+      "id": 55
+    },
+    {
+      "text": "Looking for a support business trade",
+      "category": "b2b services",
+      "topic": "sme_marketplace",
+      "style": "need",
+      "id": 56
+    },
+    {
+      "text": "screening hiring",
+      "category": "b2b services",
+      "topic": "hr_recruitment",
+      "style": "keywords",
+      "id": 57
+    },
+    {
+      "text": "How can we improve screening and recruitment and interview? help",
+      "category": "b2b services",
+      "topic": "hr_recruitment",
+      "style": "question",
+      "id": 58
+    },
+    {
+      "text": "Looking for a people job resume screening",
+      "category": "b2b services",
+      "topic": "hr_recruitment",
+      "style": "need",
+      "id": 59
+    },
+    {
+      "text": "api publishing improve",
+      "category": "technology",
+      "topic": "open_data_portal",
+      "style": "keywords",
+      "id": 60
+    },
+    {
+      "text": "How can we project open and transparency and portal?",
+      "category": "technology",
+      "topic": "open_data_portal",
+      "style": "question",
+      "id": 61
+    },
+    {
+      "text": "Looking for a people data api solution",
+      "category": "technology",
+      "topic": "open_data_portal",
+      "style": "need",
+      "id": 62
+    },
+    {
+      "text": "phishing audit",
+      "category": "technology",
+      "topic": "cybersecurity_smb",
+      "style": "keywords",
+      "id": 63
+    },
+    {
+      "text": "How can we local audit and phishing?",
+      "category": "technology",
+      "topic": "cybersecurity_smb",
+      "style": "question",
+      "id": 64
+    },
+    {
+      "text": "Looking for a system smalls password",
+      "category": "technology",
+      "topic": "cybersecurity_smb",
+      "style": "need",
+      "id": 65
+    },
+    {
+      "text": "tank water iot",
+      "category": "technology",
+      "topic": "iot_water_monitor",
+      "style": "keywords",
+      "id": 66
+    },
+    {
+      "text": "How can we help level and water and monitoring? solution",
+      "category": "technology",
+      "topic": "iot_water_monitor",
+      "style": "question",
+      "id": 67
+    },
+    {
+      "text": "Looking for a support sensors tanks help",
+      "category": "technology",
+      "topic": "iot_water_monitor",
+      "style": "need",
+      "id": 68
+    },
+    {
+      "text": "syncs app connectivity solution",
+      "category": "technology",
+      "topic": "low_bandwidth_app",
+      "style": "keywords",
+      "id": 69
+    },
+    {
+      "text": "How can we solution sync and bandwidths?",
+      "category": "technology",
+      "topic": "low_bandwidth_app",
+      "style": "question",
+      "id": 70
+    },
+    {
+      "text": "Looking for a system sync app connectivities",
+      "category": "technology",
+      "topic": "low_bandwidth_app",
+      "style": "need",
+      "id": 71
+    },
+    {
+      "text": "caption blind",
+      "category": "technology",
+      "topic": "accessibility_tools",
+      "style": "keywords",
+      "id": 72
+    },
+    {
+      "text": "How can we local assistives and caption and accessibility?",
+      "category": "technology",
+      "topic": "accessibility_tools",
+      "style": "question",
+      "id": 73
+    },
+    {
+      "text": "Looking for a support assistive reader disability",
+      "category": "technology",
+      "topic": "accessibility_tools",
+      "style": "need",
+      "id": 74
+    },
+    {
+      "text": "icon navigations",
+      "category": "design",
+      "topic": "wayfinding_signage",
+      "style": "keywords",
+      "id": 75
+    },
+    {
+      "text": "How can we people hospitals and visitors and map?",
+      "category": "design",
+      "topic": "wayfinding_signage",
+      "style": "question",
+      "id": 76
+    },
+    {
+      "text": "Looking for a improve wayfinding visitors map",
+      "category": "design",
+      "topic": "wayfinding_signage",
+      "style": "need",
+      "id": 77
+    },
+    {
+      "text": "forms language",
+      "category": "design",
+      "topic": "civic_forms",
+      "style": "keywords",
+      "id": 78
+    },
+    {
+      "text": "How can we project language and citizen and simplify? local",
+      "category": "design",
+      "topic": "civic_forms",
+      "style": "question",
+      "id": 79
+    },
+    {
+      "text": "Looking for a support governments application",
+      "category": "design",
+      "topic": "civic_forms",
+      "style": "need",
+      "id": 80
+    },
+    {
+      "text": "export design labels",
+      "category": "design",
+      "topic": "packaging_artisans",
+      "style": "keywords",
+      "id": 81
+    },
+    {
+      "text": "How can we people branding and label?",
+      "category": "design",
+      "topic": "packaging_artisans",
+      "style": "question",
+      "id": 82
+    },
+    {
+      "text": "Looking for a project label branding people",
+      "category": "design",
+      "topic": "packaging_artisans",
+      "style": "need",
+      "id": 83
+    },
+    {
+      "text": "communities child",
+      "category": "design",
+      "topic": "inclusive_playground",
+      "style": "keywords",
+      "id": 84
+    },
+    {
+      "text": "How can we support park and child?",
+      "category": "design",
+      "topic": "inclusive_playground",
+      "style": "question",
+      "id": 85
+    },
+    {
+      "text": "Looking for a local inclusives playground improve",
+      "category": "design",
+      "topic": "inclusive_playground",
+      "style": "need",
+      "id": 86
+    },
+    {
+      "text": "route bus transit support",
+      "category": "design",
+      "topic": "transit_map",
+      "style": "keywords",
+      "id": 87
+    },
+    {
+      "text": "How can we help route and stops and map? project",
+      "category": "design",
+      "topic": "transit_map",
+      "style": "question",
+      "id": 88
+    },
+    {
+      "text": "Looking for a improve timetable transit",
+      "category": "design",
+      "topic": "transit_map",
+      "style": "need",
+      "id": 89
+    },
+    {
+      "text": "drinking village",
+      "category": "science",
+      "topic": "water_purification",
+      "style": "keywords",
+      "id": 90
+    },
+    {
+      "text": "How can we solution water and village?",
+      "category": "science",
+      "topic": "water_purification",
+      "style": "question",
+      "id": 91
+    },
+    {
+      "text": "Looking for a solution purification affordable village",
+      "category": "science",
+      "topic": "water_purification",
+      "style": "need",
+      "id": 92
+    },
+    {
+      "text": "farmer crop soils",
+      "category": "science",
+      "topic": "soil_testing",
+      "style": "keywords",
+      "id": 93
+    },
+    {
+      "text": "How can we system sensor and crop?",
+      "category": "science",
+      "topic": "soil_testing",
+      "style": "question",
+      "id": 94
+    },
+    {
+      "text": "Looking for a improve testing yield crop",
+      "category": "science",
+      "topic": "soil_testing",
+      "style": "need",
+      "id": 95
+    },
+    {
+      "text": "quality sensor",
+      "category": "science",
+      "topic": "air_quality",
+      "style": "keywords",
+      "id": 96
+    },
+    {
+      "text": "How can we improve health and monitoring?",
+      "category": "science",
+      "topic": "air_quality",
+      "style": "question",
+      "id": 97
+    },
+    {
+      "text": "Looking for a solution monitoring pollution health",
+      "category": "science",
+      "topic": "air_quality",
+      "style": "need",
+      "id": 98
+    },
+    {
+      "text": "smoke households",
+      "category": "science",
+      "topic": "solar_cooking",
+      "style": "keywords",
+      "id": 99
+    },
+    {
+      "text": "How can we project solars and cooking?",
+      "category": "science",
+      "topic": "solar_cooking",
+      "style": "question",
+      "id": 100
+    },
+    {
+      "text": "Looking for a help solars kitchen household",
+      "category": "science",
+      "topic": "solar_cooking",
+      "style": "need",
+      "id": 101
+    },
+    {
+      "text": "markets organic",
+      "category": "science",
+      "topic": "waste_biogas",
+      "style": "keywords",
+      "id": 102
+    },
+    {
+      "text": "How can we project organic and waste? system",
+      "category": "science",
+      "topic": "waste_biogas",
+      "style": "question",
+      "id": 103
+    },
+    {
+      "text": "Looking for a solution wastes compost",
+      "category": "science",
+      "topic": "waste_biogas",
+      "style": "need",
+      "id": 104
+    },
+    {
+      "text": "shop brand",
+      "category": "marketing",
+      "topic": "local_brands",
+      "style": "keywords",
+      "id": 105
+    },
+    {
+      "text": "How can we people campaigns and local and loyalty? help",
+      "category": "marketing",
+      "topic": "local_brands",
+      "style": "question",
+      "id": 106
+    },
+    {
+      "text": "Looking for a project promotion campaign brands",
+      "category": "marketing",
+      "topic": "local_brands",
+      "style": "need",
+      "id": 107
+    },
+    {
+      "text": "donors audience campaigns",
+      "category": "marketing",
+      "topic": "social_media_ngo",
+      "style": "keywords",
+      "id": 108
+    },
+    {
+      "text": "How can we help campaign and media?",
+      "category": "marketing",
+      "topic": "social_media_ngo",
+      "style": "question",
+      "id": 109
+    },
+    {
+      "text": "Looking for a help socials audience",
+      "category": "marketing",
+      "topic": "social_media_ngo",
+      "style": "need",
+      "id": 110
+    },
+    {
+      "text": "delivery produces pricing",
+      "category": "marketing",
+      "topic": "farmer_direct_sales",
+      "style": "keywords",
+      "id": 111
+    },
+    {
+      "text": "How can we people deliveries and consumers and sale?",
+      "category": "marketing",
+      "topic": "farmer_direct_sales",
+      "style": "question",
+      "id": 112
+    },
+    {
+      "text": "Looking for a solution market pricing produce",
+      "category": "marketing",
+      "topic": "farmer_direct_sales",
+      "style": "need",
+      "id": 113
+    },
+    {
+      "text": "village homestay crafts help",
+      "category": "marketing",
+      "topic": "tourism_village",
+      "style": "keywords",
+      "id": 114
+    },
+    {
+      "text": "How can we solution guide and tourisms?",
+      "category": "marketing",
+      "topic": "tourism_village",
+      "style": "question",
+      "id": 115
+    },
+    {
+      "text": "Looking for a local promotion heritage village",
+      "category": "marketing",
+      "topic": "tourism_village",
+      "style": "need",
+      "id": 116
+    },
+    {
+      "text": "volunteer flyer poster",
+      "category": "marketing",
+      "topic": "event_outreach",
+      "style": "keywords",
+      "id": 117
+    },
+    {
+      "text": "How can we people flyer and volunteer and community? project",
+      "category": "marketing",
+      "topic": "event_outreach",
+      "style": "question",
+      "id": 118
+    },
+    {
+      "text": "Looking for a system awareness posters",
+      "category": "marketing",
+      "topic": "event_outreach",
+      "style": "need",
+      "id": 119
+    },
+    {
+      "text": "volunteer call",
+      "category": "lifestyle",
+      "topic": "elder_companionship",
+      "style": "keywords",
+      "id": 120
+    },
+    {
+      "text": "How can we improve loneliness and elderly?",
+      "category": "lifestyle",
+      "topic": "elder_companionship",
+      "style": "question",
+      "id": 121
+    },
+    {
+      "text": "Looking for a solution loneliness visit",
+      "category": "lifestyle",
+      "topic": "elder_companionship",
+      "style": "need",
+      "id": 122
+    },
+    {
+      "text": "community garden",
+      "category": "lifestyle",
+      "topic": "community_gardens",
+      "style": "keywords",
+      "id": 123
+    },
+    {
+      "text": "How can we help urbans and gardens and composting?",
+      "category": "lifestyle",
+      "topic": "community_gardens",
+      "style": "question",
+      "id": 124
+    },
+    {
+      "text": "Looking for a support plot neighbour urban",
+      "category": "lifestyle",
+      "topic": "community_gardens",
+      "style": "need",
+      "id": 125
+    },
+    {
+      "text": "fitness neighbourhood group",
+      "category": "lifestyle",
+      "topic": "fitness_neighbourhood",
+      "style": "keywords",
+      "id": 126
+    },
+    {
+      "text": "How can we solution exercise and health and fitnesses?",
+      "category": "lifestyle",
+      "topic": "fitness_neighbourhood",
+      "style": "question",
+      "id": 127
+    },
+    {
+      "text": "Looking for a project neighbourhood park",
+      "category": "lifestyle",
+      "topic": "fitness_neighbourhood",
+      "style": "need",
+      "id": 128
+    },
+    {
+      "text": "drives collection bin",
+      "category": "lifestyle",
+      "topic": "recycling_drive",
+      "style": "keywords",
+      "id": 129
+    },
+    {
+      "text": "How can we support bin and plastics?",
+      "category": "lifestyle",
+      "topic": "recycling_drive",
+      "style": "question",
+      "id": 130
+    },
+    {
+      "text": "Looking for a system households bin drives",
+      "category": "lifestyle",
+      "topic": "recycling_drive",
+      "style": "need",
+      "id": 131
+    },
+    {
+      "text": "adoption stray pet support",
+      "category": "lifestyle",
+      "topic": "pet_adoption",
+      "style": "keywords",
+      "id": 132
+    },
+    {
+      "text": "How can we system vaccination and fostering?",
+      "category": "lifestyle",
+      "topic": "pet_adoption",
+      "style": "question",
+      "id": 133
+    },
+    {
+      "text": "Looking for a help animals pet",
+      "category": "lifestyle",
+      "topic": "pet_adoption",
+      "style": "need",
+      "id": 134
+    }
+  ]
+}
